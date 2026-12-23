@@ -31,7 +31,7 @@ Setup once: in `one-in-a-hundred/` run `npm i playwright-core`; `pip install sou
 6. `epNN/snd.py`: starts with `import sys;sys.path.insert(0,'../kit')` and `from sndlib import *`, then effects, music (battle, bounce, pad), `finish()`. Copy ep01/snd.py's way of working.
 7. `bash ../kit/render.sh` in the background, wait for `finished`. Check: length 150 to 178.8 s, file under 95 MB, loudness near -15, peak below -1, and look at 6 frames from out.mp4.
    Clear speech matters most: the user complained that Episode 1 cut out. Voice speed must stay at or below 1.10 (voice.py prints it). Then prove it with `python3 ../kit/check_words.py` (free, runs offline; needs `pip install sherpa-onnx --break-system-packages`): every word should be heard correctly apart from numbers and spelling. Fix any real mishearing. Do NOT use ElevenLabs to transcribe anything except its own recordings: transcribing an uploaded file costs about 1,000 credits.
-8. Put out.mp4 in branch `videos` as `episodes/epNN.mp4`. Keep that branch small: one commit, only the newest 6 episode files (`git checkout --orphan`, force push to `videos` ONLY). Check the raw link gives 200 and the right size:
+8. Put out.mp4 in branch `videos` as `episodes/epNN.mp4`. Keep that branch small: one commit, keeping EVERY episode file that is not yet posted on all three platforms (including ep01-v2.mp4 until it is on YouTube); remove only files already posted everywhere (`git checkout --orphan`, force push to `videos` ONLY). Check the raw link gives 200 and the right size:
    `https://raw.githubusercontent.com/InDaTown66/in-this-town/videos/episodes/epNN.mp4`
 9. Commit canon.json, any kit changes, script.json, voices_used.json, shots.js, snd.py, lines.json to `town-kit` and add the episode to status.json with `"approved": false`, title, captions and `cover_ms`.
 Commits: `git -c user.name="Claude" -c user.email="noreply@anthropic.com"`. Never touch `main`.
@@ -46,6 +46,8 @@ The user watches each video in the chat that made it. Set `"approved": true` ONL
 Before posting, check get_action_history so nothing is ever posted twice. If a call times out, check the history before trying again. Record each result in status.json straight away.
 
 YouTube: on the free Windsor trial only 1 upload a day is allowed (resets 8am UK time). If YouTube refuses because of that limit, do not retry. Leave `youtube` empty for that episode and still post to Instagram and TikTok. Each run uploads to YouTube the OLDEST approved episode whose `youtube` is empty, so the order is always right.
+
+Each episode has `post_after` (UK time) in status.json. Never post it before then. The user asked for no double uploads: one post per episode number per platform. There is one Episode 2 file, ep02.mp4 (the smoother version). When the user approves later episodes, give each the next free 14:00 or 20:00 slot as `post_after`.
 
 ## Stock of episodes
 The user asked for episodes to be made ahead. Before starting one, add `"making":{"N":"started <UK time>"}` to status.json and push; remove it when done. If the next episode in order is marked by someone else less than 12 hours ago, make nothing new and stop: say the main chat is already making them. Always work in order, because each episode follows the last one's log.

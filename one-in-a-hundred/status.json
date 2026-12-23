@@ -29,7 +29,7 @@
   {
    "n": 2,
    "file": "ep02.mp4",
-   "approved": false,
+   "approved": true,
    "cover_ms": 81500,
    "title": "His legendary weapon has NO off switch | One in a Hundred Ep 2 #shorts",
    "tiktok_caption": "40 metal rats. One lightning ladle. Zero off switch ⚡ One in a Hundred, Episode 2 of 60. Made with AI. #animation #rpg #loot #gaming #story",
@@ -39,12 +39,13 @@
     "instagram": null,
     "tiktok": null,
     "youtube": null
-   }
+   },
+   "post_after": "2026-12-24 14:00"
   },
   {
    "n": 3,
    "file": "ep03.mp4",
-   "approved": false,
+   "approved": true,
    "cover_ms": 48000,
    "title": "A treasure chest ATE his only weapon | One in a Hundred Ep 3 #shorts",
    "tiktok_caption": "The treasure chest ate my only weapon. Then it said sorry. 📦 One in a Hundred, Episode 3 of 60. Made with AI. #animation #rpg #loot #gaming #story",
@@ -54,12 +55,13 @@
     "instagram": null,
     "tiktok": null,
     "youtube": null
-   }
+   },
+   "post_after": "2026-12-24 20:00"
   },
   {
    "n": 4,
    "file": "ep04.mp4",
-   "approved": false,
+   "approved": true,
    "cover_ms": 72500,
    "title": "200 people are queueing for ONE monster | One in a Hundred Ep 4 #shorts",
    "tiktok_caption": "One more kill until the drop. 200 people in front of him. 🐸 One in a Hundred, Episode 4 of 60. Made with AI. #animation #rpg #loot #gaming #story",
@@ -69,12 +71,13 @@
     "instagram": null,
     "tiktok": null,
     "youtube": null
-   }
+   },
+   "post_after": "2026-12-25 14:00"
   },
   {
    "n": 5,
    "file": "ep05.mp4",
-   "approved": false,
+   "approved": true,
    "cover_ms": 70000,
    "title": "30 fighters want to kill this tiny bat | One in a Hundred Ep 5 #shorts",
    "tiktok_caption": "One bat left on the whole floor. Thirty people want it. He hid it in his hat. 🦇 One in a Hundred, Episode 5 of 60. Made with AI. #animation #rpg #loot #gaming #story",
@@ -84,12 +87,13 @@
     "instagram": null,
     "tiktok": null,
     "youtube": null
-   }
+   },
+   "post_after": "2026-12-25 20:00"
   },
   {
    "n": 6,
    "file": "ep06.mp4",
-   "approved": false,
+   "approved": true,
    "cover_ms": 39500,
    "title": "He lost this fight in 4 SECONDS | One in a Hundred Ep 6 #shorts",
    "tiktok_caption": "How to lose a fight in four seconds, told slowly. ⏱️ One in a Hundred, Episode 6 of 60. Made with AI. #animation #rpg #loot #gaming #story",
@@ -99,12 +103,13 @@
     "instagram": null,
     "tiktok": null,
     "youtube": null
-   }
+   },
+   "post_after": "2026-12-26 14:00"
   },
   {
    "n": 7,
    "file": "ep07.mp4",
-   "approved": false,
+   "approved": true,
    "cover_ms": 42000,
    "title": "This floor is ONE giant monster | One in a Hundred Ep 7 #shorts",
    "tiktok_caption": "The mine has a tongue. 👅 One in a Hundred, Episode 7 of 60. Made with AI. #animation #rpg #loot #gaming #story",
@@ -114,7 +119,8 @@
     "instagram": null,
     "tiktok": null,
     "youtube": null
-   }
+   },
+   "post_after": "2026-12-26 20:00"
   }
  ]
 }
