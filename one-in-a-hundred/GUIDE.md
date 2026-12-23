@@ -49,3 +49,10 @@ YouTube: on the free Windsor trial only 1 upload a day is allowed (resets 8am UK
 
 ## Stock of episodes
 The user asked for episodes to be made ahead. Before starting one, add `"making":{"N":"started <UK time>"}` to status.json and push; remove it when done. Skip an episode someone else marked less than 6 hours ago. Always work in order, because each episode follows the last one's log.
+
+## Movement (the user said episode 2 looked "clunky")
+kit/life.js now makes everyone breathe, blink, talk in time with the voice and move with weight, and kit/tail.js adds camera moves and softer cuts. It works by itself, so keep to these rules:
+- Use tib/hero2/legs2, nib, guy and banker for characters, so they get it. New characters need the same: breathing, blinking, a mouth driven by `envAt('LETTER',TT)`, and parts that lag behind movement.
+- Nothing should slide or pop into place in a straight line. Use ss(), back() or a curve, with a small wind-up before big moves and a settle after them.
+- Draw functions must depend only on `t` (frames are replayed). No counters or random().
+- Shots can set a cut: `[start, draw, {cut:'hard'|'pop'|'push'|'whip', cam:0}]`. Use 'hard' on hits and punchlines.

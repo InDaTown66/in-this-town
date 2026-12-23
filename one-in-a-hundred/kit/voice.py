@@ -59,5 +59,12 @@ while 1:
 N=int(T*SR);m=np.zeros(N)
 for s,c in out:
     q=int(s*SR);c=c[:N-q];m[q:q+len(c)]+=c
-sf.write('voice.wav',np.clip(m,-1,1),SR);json.dump(dict(len=round(T,2),lines=J),open('lines.json','w'))
+sf.write('voice.wav',np.clip(m,-1,1),SR);# how open each speaker's mouth is, 30 times a second
+ENV={}
+for (st_,c),j in zip(out,J):
+    w=j['w'] if j['w']!='L' else 'T';v=ENV.setdefault(w,np.zeros(int(T*30)+3));n=int(len(c)/SR*30)
+    for f in range(n):
+        x=np.sqrt((c[int(f/30*SR):int((f+1)/30*SR)]**2).mean());i=int(round(st_*30))+f
+        if i<len(v):v[i]=min(1,max(0,(x-.02)/.16))
+json.dump(dict(len=round(T,2),lines=J,env={k:[round(float(x),2) for x in v] for k,v in ENV.items()}),open('lines.json','w'))
 for x in J:print(x['id'],x['s'],x['e'],end=' | ')

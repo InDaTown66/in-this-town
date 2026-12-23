@@ -57,6 +57,7 @@ def honk(a,g=.3):q=q_(.22);put(np.tanh(3*np.sin(2*np.pi*330*q)*(1+.4*np.sin(2*np
 def wood(a,g):
     q=q_(.6);put(r.randn(len(q))*np.exp(-q*40)+bp(r.randn(len(q)),200,2500)*np.exp(-q*9)*1.4,a,g);put(boom(80,.4,10),a,g)
 def finish():
+    for c in E.get('CUTS',[]):put(whoosh(.24,300,2600),c-.06,.20)
     ir=r.randn(int(S*1.1),2)*np.exp(-np.arange(int(S*1.1))/S*5)[:,None];ir/=np.sqrt((ir**2).sum(0));wet=np.stack([fftconvolve(fx[:,c],ir[:,c])[:N] for c in(0,1)],1)
     v,sr=sf.read('voice.wav');assert sr==S;V=np.zeros(N);V[:min(N,len(v))]=v[:N];V=sosfilt(butter(2,85,'high',fs=S,output='sos'),V);V=V+.35*sosfilt(butter(1,[2200,6500],'band',fs=S,output='sos'),V);V/=np.percentile(abs(V),99.97);V=np.clip(V*.86,-.97,.97)
     env=np.clip(sosfilt(butter(1,5,fs=S,output='sos'),(abs(V)>.02).astype(float))*1.6,0,1)
