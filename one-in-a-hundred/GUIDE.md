@@ -12,6 +12,14 @@ Story, characters and all 60 episode ideas: Claude Doc https://claude.ai/artifac
 Every episode: a hook in the first 3 seconds, one floor, one clear new enemy, at least two fights, running jokes, a cliffhanger line, then the end card (title, EPISODE N OF 60, "Floor N+1 is next").
 All characters, names, music and jokes must be original. No real brands, people, songs or known characters.
 
+## Keeping it consistent (the user asked for this specially)
+`canon.json` is the rulebook: fixed voices, looks, loot rules, what every weapon and skill does, facts, and a log of power, kills and gear for every episode. Read ALL of it, and the last two episodes' script.json, before writing a word.
+- Use ONLY the voice in canon.json for each character, always eleven_v4. Never swap a voice. If one stops working, do not record: tell the user.
+- An ability works exactly as written in canon.json. If an episode shows something new, add it there in the same run.
+- Before recording, fill in this episode's log entry, new gear, skills and facts. After building, run `python3 ../kit/check_canon.py NN`. It must say "follows on correctly" before you render. Never edit the log of an earlier episode to make it pass.
+- The start of each episode must pick up from the last line of the one before.
+- If the plan doc disagrees with canon.json, canon.json wins, because it records what viewers have already seen.
+
 ## Make epNN (about 40 shots; ep01 is the quality bar)
 Setup once: in `one-in-a-hundred/` run `npm i playwright-core`; `pip install soundfile scipy opencv-python-headless --break-system-packages` if missing. Poppins Bold must exist at the path in kit/run.cjs.
 1. `epNN/script.json`: `{"lines":[["h1","T","text",0.15],...]}` = id, who (T Levi, N Nib, D Tender, another letter for a guest), text, pause after. About 300 to 325 spoken words (Episode 1 had too many and sounded rushed). Say or show each new character's name with a name tag over THAT character only. Set a pause to null to leave out a line that was recorded. Short punchy sentences. Copy the shape of ep01/script.json.
@@ -19,13 +27,13 @@ Setup once: in `one-in-a-hundred/` run `npm i playwright-core`; `pip install sou
    Transcribe each with `eleven_scribe_v1` (connect_from = the node id), read it with creative_get_flow_run_status saved to a file, save that file as `takes/T1.json`, and download the mp3 (creative_get_generations preview_url) to `takes/T1.mp3`. Same for T2, T3, N1, D1. Do not commit takes/.
 3. `python3 ../kit/voice.py` makes voice.wav and lines.json with the time of every word. If a word check fails because the transcript spelled a word differently, fix the text in script.json to match the transcript (captions show the transcript spelling, so correct misspelt names in the take json instead).
 4. `epNN/shots.js`: must define `const CUES={}` first, `KV(t)` kill counter, `PV(t)` power, `showBar(t)`, `S=[[()=>startTime, t=>draw],...]`; put hit times you need for sound into CUES. `A.id`/`Z.id` = start/end of a line. Read the word times in lines.json so every gag lands on its word. Helpers are in kit/lib.js (tib = Levi, nib, banker = Tender, boy, guy, goose, slime, king, weapon, sword, cave, flat, rays, mash, banner, stamp, cardL, crowd, legs2, hero2, zoom, bolt, star, sparks, beam, rain). Study ep01/shots.js first. Draw NEW enemies, places and weapons for each episode; do not just recolour slimes. `cardL` is the ladle's card: draw a new card for new loot.
-5. `python3 ../kit/build.py && node ../kit/run.cjs ev`, then stills: `node ../kit/run.cjs still 1.2 5 ...` with 2 or more per shot, `python3 ../kit/sheet.py 8`, and LOOK at the sheets. Fix overlaps, captions covering faces, things off screen, wrong timing. The boxes at the top 60-230 px are the counter; captions sit at y 1610.
+5. `python3 ../kit/build.py && node ../kit/run.cjs ev`, then `python3 ../kit/check_canon.py NN`, then stills: `node ../kit/run.cjs still 1.2 5 ...` with 2 or more per shot, `python3 ../kit/sheet.py 8`, and LOOK at the sheets. Fix overlaps, captions covering faces, things off screen, wrong timing. The boxes at the top 60-230 px are the counter; captions sit at y 1610.
 6. `epNN/snd.py`: starts with `import sys;sys.path.insert(0,'../kit')` and `from sndlib import *`, then effects, music (battle, bounce, pad), `finish()`. Copy ep01/snd.py's way of working.
 7. `bash ../kit/render.sh` in the background, wait for `finished`. Check: length 165 to 178.8 s, file under 95 MB, loudness near -15, peak below -1, and look at 6 frames from out.mp4.
    Clear speech matters most: the user complained that Episode 1 cut out. Voice speed must stay at or below 1.10 (voice.py prints it). Then prove it with `python3 ../kit/check_words.py` (free, runs offline; needs `pip install sherpa-onnx --break-system-packages`): every word should be heard correctly apart from numbers and spelling. Fix any real mishearing. Do NOT use ElevenLabs to transcribe anything except its own recordings: transcribing an uploaded file costs about 1,000 credits.
 8. Put out.mp4 in branch `videos` as `episodes/epNN.mp4`. Keep that branch small: one commit, only the newest 6 episode files (`git checkout --orphan`, force push to `videos` ONLY). Check the raw link gives 200 and the right size:
    `https://raw.githubusercontent.com/InDaTown66/in-this-town/videos/episodes/epNN.mp4`
-9. Commit script.json, shots.js, snd.py, lines.json to `town-kit` and add the episode to status.json with `"approved": false`, title, captions and `cover_ms`.
+9. Commit canon.json, any kit changes, script.json, voices_used.json, shots.js, snd.py, lines.json to `town-kit` and add the episode to status.json with `"approved": false`, title, captions and `cover_ms`.
 Commits: `git -c user.name="Claude" -c user.email="noreply@anthropic.com"`. Never touch `main`.
 
 ## Approval
@@ -36,3 +44,5 @@ The user watches each video in the chat that made it. Set `"approved": true` ONL
 - TikTok `_000dse_CKK85K4ncgA9vc-GW1wmwO6e0Iw1`: tiktok_organic_create_video_post, caption must include "Made with AI"
 - YouTube `253229`: youtube_upload_video, public, made_for_kids false, category_id "1", description says made with AI
 Before posting, check get_action_history so nothing is ever posted twice. If a call times out, check the history before trying again. Record each result in status.json straight away.
+
+YouTube: on the free Windsor trial only 1 upload a day is allowed (resets 8am UK time). If YouTube refuses because of that limit, do not retry. Leave `youtube` empty for that episode and still post to Instagram and TikTok. Each run uploads to YouTube the OLDEST approved episode whose `youtube` is empty, so the order is always right.

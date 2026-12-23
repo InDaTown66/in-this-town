@@ -1,0 +1,49 @@
+{
+ "voice_model": "eleven_v4",
+ "voices": {
+  "T": {"name": "Levi", "id": "2mltbVQP21Fq8XgIfRQJ", "how": "British, dry, quick, honest. Funny because he is tired, never shouting jokes. Whispers when it is tense."},
+  "L": {"name": "Levi (extra recording)", "id": "2mltbVQP21Fq8XgIfRQJ", "how": "same as T"},
+  "N": {"name": "Nib", "id": "m2FyY53BxwLLDu7VNDFb", "how": "bored, grumpy, few words. Always says 'No drop.'"},
+  "D": {"name": "Mr Tender", "id": "WzVKtqQpTUUQ2JNx8YxI", "how": "quiet, slow, amused, polite. Never shouts."},
+  "C": {"name": "Latch", "id": "o7bn7T3k6h58H9hn9j3y", "how": "small, squeaky, worried, hungry. From episode 3."},
+  "M": {"name": "Mab", "id": "jUPSOpRcPt8GMPsWx5fy", "how": "warm and calm until she is called cute or sweet, then furious. From episode 8."},
+  "R": {"name": "Rook", "id": "Veg2qijYoJAS8VPKOOmi", "how": "low, calm, few words, always polite to Levi. From episode 6."},
+  "B": {"name": "The boy with two swords", "id": "NXaTw4ifg0LAguvKuIwZ", "how": "smug, posh, runs away first."}
+ },
+ "guest_letters": "E F G H for one-episode characters. Add them here with a voice id the first time they speak, and keep that voice for ever.",
+ "looks": {
+  "Levi": "always tib() from kit/lib.js: purple hat with cream bobble, red scarf, teal coat, yellow patch. New gear is drawn ON TOP and then stays on in every later episode until lost.",
+  "Nib": "always nib(). Flies on the left near Levi.",
+  "Mr Tender": "always banker(): gold coin face, top hat, dark suit.",
+  "The boy": "always boy(): spiky blond hair, red tunic, one blue sword and one red sword.",
+  "Latch, Mab, Rook": "draw once in their first episode, move the function into kit/lib.js in the same run, and reuse it for ever."
+ },
+ "rules": [
+  "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
+  "When Levi gets a drop it is Rare or better, and 1 in 10 is Legendary. Everyone else: 1 in 1,000 is Legendary.",
+  "The kill counter only goes up by real kills. Bosses count as 50. It goes to 0 when something drops, and leftover boss kills carry on from there.",
+  "Loot is never better than the enemy that dropped it.",
+  "Rarity colours: blue Rare, purple Epic, gold Legendary, red Mythic.",
+  "Power = Levi's own power (3) plus all the gear he is wearing plus skills. It only changes when gear is gained, lost or a skill is learned, and the number is shown when it happens.",
+  "Slots: weapon, hat, coat, gloves, boots, charm. One item in each.",
+  "An ability always works the same way and has the same limits. No new use without showing why.",
+  "An enemy's power is shown when it arrives. If Levi beats something stronger, the story must show how."
+ ],
+ "gear": {
+  "Thunder Ladle": {"rarity": "Legendary", "slot": "weapon", "power": 840, "from": 1, "to": null, "does": "Hums, and gets louder the tighter he holds it. One big swing calls down a lightning strike. It cannot be aimed gently or turned off (episode 2).", "looks": "weapon(1): gold ladle, blue bowl with a lightning bolt", "beats": "one hit killed the Slime King, power 800"},
+  "Soup spoon": {"rarity": "none", "slot": "weapon", "power": 0, "from": 1, "to": 1, "does": "Mum's wooden spoon. Cracked at slime 50. He still keeps it in his coat.", "looks": "weapon(0)"}
+ },
+ "skills": {},
+ "facts": [
+  "Levi is a delivery boy who tells the story. He is not a trained fighter.",
+  "His mum fell asleep 40 days before episode 1 and will not wake. The cure is in the chest at the bottom of the Stack, floor 60.",
+  "Nobody has ever come back from floor 59.",
+  "He was tested at age six. The paper with his result folded itself into Nib.",
+  "The Slime King had power 800 and counted as 50 kills.",
+  "Mr Tender knows Levi's name and that he is lucky. Levi does not know about Mr Tender until episode 9."
+ ],
+ "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly.",
+ "log": [
+  {"ep": 1, "power_start": 3, "power_end": 843, "counter_start": 0, "counter_end": 50, "kills": [100, 50], "drops": ["Thunder Ladle"], "gear_on": ["Thunder Ladle"]}
+ ]
+}
