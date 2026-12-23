@@ -40,6 +40,11 @@
    "name": "The boy with two swords",
    "id": "NXaTw4ifg0LAguvKuIwZ",
    "how": "smug, posh, runs away first."
+  },
+  "E": {
+   "name": "Penny (shopkeeper)",
+   "id": "aAsWcN5jdLdiYG7Hq0YL",
+   "how": "posh, polite, smooth old lady. Always selling. Never raises her voice. From episode 9."
   }
  },
  "guest_letters": "E F G H for one-episode characters. Add them here with a voice id the first time they speak, and keep that voice for ever.",
@@ -51,7 +56,9 @@
   "Latch, Mab, Rook": "draw once in their first episode, move the function into kit/lib.js in the same run, and reuse it for ever.",
   "Rook": "rook() in kit/more.js. Black hair with one red streak, sleepy eyes, black coat with red trim, red cape, red gloves and boots, two red swords on his back, usually a sandwich.",
   "Mab": "mab() in kit/more.js. Tiny, big eyes, long white hair with a pink, a blue and an orange flower, yellow dress. Drawn at about .62 of Levi's size.",
-  "The last bat": "batty() in kit/more.js, with its leaf blanket."
+  "The last bat": "batty() in kit/more.js, with its leaf blanket.",
+  "Penny": "penny() in kit/more.js. Tall thin old lady, grey bun with a pen through it, half-moon glasses, pearls, dark green dress. Shopkeeper on floor 9.",
+  "Mr Tender on coins": "coinface() in kit/more.js. Every coin in the Stack has his face, eyes shut and no smile until he is listening."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -99,6 +106,11 @@
    "from": 3,
    "power": 0,
    "does": "Whatever Latch SWALLOWS he can spit back once, as fast as a cannonball, and it comes out unharmed. Whatever he CHEWS is gone. He needs a moment to build up. He is about knee height, hops, bites when nervous, and is brave when friends are in danger."
+  },
+  "Mab: angry healing": {
+   "from": 8,
+   "power": 0,
+   "does": "Mab's magic ONLY works when she is properly angry. Whatever she hits then gets fixed: hurt people get better, broken things mend, sick monsters turn back into what they really are. It throws you as hard as a real punch and it hurts. When she is calm all she can make is one tiny sparkle. Being called cute, sweet or small sets her off, and so does touching her flowers. She cannot kill anything with it: whatever she hits ends up healthy."
   }
  },
  "facts": [
@@ -126,7 +138,18 @@
   "Levi's goal: next time he will last five seconds against Rook.",
   "Floor 7 'the mine' was one huge monster's mouth. Its teeth were little monsters with faces; Levi knocked out 63 of them. The big swing only tasted like a mint to it.",
   "They escaped by making it sneeze: Latch swallowed about a hundred years of dust and spat it at the back of its nose. Levi got the idea from the bat's sneeze in episode 5.",
-  "Episode 7 ends with them landing in soft grass by a tiny girl with flowers in her hair (Mab, not named yet). Nib says 'Don't say it', Levi says 'Sweet', and everything goes very quiet."
+  "Episode 7 ends with them landing in soft grass by a tiny girl with flowers in her hair (Mab, not named yet). Nib says 'Don't say it', Levi says 'Sweet', and everything goes very quiet.",
+  "Floor 8 is a sunny meadow. Levi called Mab 'sweet' and it cured the headache Rook gave him. That was the clue to how her magic works.",
+  "Briar Hounds (power 300 each) are dogs made of brambles that hold each other's tails. One strike killed all twelve because they were all touching.",
+  "The Bramble Stag (power 4,000) has roots for feet, so lightning goes straight through him into the ground. He threw Levi over a tree and bent his arm. Mab punched Levi better, then punched the stag: the thorns fell off and he was only a small fawn who had been poorly. He lives in the meadow. He does not count as a kill.",
+  "Mab now travels with Levi, Nib and Latch. Levi told her about his mum. She offered to hit his mum better: 'We're calling that plan B.'",
+  "Lightning on its way home is always drawn as bolty() with his little suitcase (kit/more.js). Levi's mum asleep is mum_().",
+  "Episode 8 ends at a shop at the bottom of the stairs with a WANTED picture of the ladle and a price tag: 1,000,000 coins.",
+  "Floor 9 is a shop with shelves up to the sky, where everything anyone ever dropped is sold. Penny runs it for Mr Tender.",
+  "Penny offered Levi 1,000,000 coins for the ladle. He picked up the pen, remembered Rook saying 'It's a good ladle', and Nib read the small print: 'or one sock, the shop decides'. He did not sell.",
+  "The Tills (power 900 each, ten of them) are metal cash registers that bite and stick a price on you: Levi 9 coins, Latch 3 coins, Nib free with any hat, Mab 'aw, cute, half price'. Lightning only makes them faster. Pressing the NO SALE button on top kills them: Levi stamped on nine. Mab punched the tenth and mended it, so it gave everyone their money back; it is not a kill.",
+  "Levi has now met Mr Tender, as a talking face on a coin. Mr Tender said 'I buy everything, in the end. Take your time. I can wait.' Levi had not told anyone his name.",
+  "Penny said the Hungry Mine from floor 7 was one of 'her' babies. Episode 9 ends with the shop floor cracking open, and breathing."
  ],
  "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly.",
  "log": [
@@ -236,6 +259,44 @@
    "counter_end": 68,
    "kills": [
     63
+   ],
+   "drops": [],
+   "gear_on": [
+    "Thunder Ladle",
+    "Bat Boots"
+   ]
+  },
+  {
+   "ep": 8,
+   "power_start": 1050,
+   "power_end": 1050,
+   "counter_start": 68,
+   "counter_end": 80,
+   "kills": [
+    12
+   ],
+   "drops": [],
+   "gear_on": [
+    "Thunder Ladle",
+    "Bat Boots"
+   ]
+  },
+  {
+   "ep": 9,
+   "power_start": 1050,
+   "power_end": 1050,
+   "counter_start": 80,
+   "counter_end": 89,
+   "kills": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
    ],
    "drops": [],
    "gear_on": [

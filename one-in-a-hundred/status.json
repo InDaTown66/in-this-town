@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 7,
+  "after_episode": 8,
   "power": 1050,
   "weapon": "Thunder Ladle (Legendary) + Bat Boots (Epic)",
-  "kills_since_drop": 68,
-  "next_floor": 8
+  "kills_since_drop": 80,
+  "next_floor": 9
  },
  "episodes": [
   {
@@ -121,9 +121,24 @@
     "youtube": null
    },
    "post_after": "2026-12-26 14:00"
+  },
+  {
+   "n": 8,
+   "file": "ep08.mp4",
+   "approved": false,
+   "cover_ms": 109900,
+   "title": "Never call this little girl CUTE | One in a Hundred Ep 8 #shorts",
+   "tiktok_caption": "She's a healer. But her magic only works when she's FURIOUS. 🌸👊 One in a Hundred, Episode 8 of 60. Made with AI. #animation #rpg #loot #gaming #story",
+   "instagram_caption": "She's a healer. But her magic only works when she's FURIOUS. 🌸👊\n\nOne in a Hundred – Episode 8 of 60\nLevi called her sweet. That was a mistake.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "youtube_description": "Mab is a healer, but her magic only works when she's furious. So Levi calls her cute. On purpose.\n\nOne in a Hundred, Episode 8 of 60. One floor every episode.\n\nAnimation and voices made with AI.\n\n#shorts #animation #rpg #gaming",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
  "making": {
-  "8": "started 2026-12-23 21:10"
+  "9": "started 2026-12-23 21:30"
  }
 }
