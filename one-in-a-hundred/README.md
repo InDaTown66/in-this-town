@@ -5,5 +5,5 @@
 - `epNN/shots.js`: every shot, timed to the lines
 - `epNN/snd.py`: original music and effects, mixed under the voice
 - Order: voice.py, build.py, `node run.cjs ev`, `node run.cjs still <times>`, all.sh, snd.py, then join with ffmpeg
-- Voices: Tib bm_fable, Nib bm_daniel pitched up, Mr Tender bm_lewis pitched down
+- Voices: Levi bm_fable, Nib bm_daniel pitched up, Mr Tender bm_lewis pitched down
 - Keep episodes under 3 minutes and files under 100 MB
