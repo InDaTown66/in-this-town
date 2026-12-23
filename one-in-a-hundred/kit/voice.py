@@ -1,9 +1,12 @@
+"""script.json: {"lines":[[id,who,text,pause_after],...]}  who = one letter: T Levi, N Nib, D Mr Tender, others for guests.
+takes/ holds one mp3 + one transcript json per recording: T1.mp3 T1.json T2.mp3 ... N1.mp3 D1.mp3 (first letter = who, in script order).
+The json is the saved creative_get_flow_run_status result (has transcripts[0].words). Writes voice.wav + lines.json, always under 177.2 s."""
 import json,glob,os,re,subprocess,numpy as np,soundfile as sf
-R='/tmp/claude-tool-results/e6a30736-e95e-5a04-8799-34b1766af84f/'
-F={'T1':'5c0a9df6','T2':'63dbdbae','T3':'6760b64e','N':'a0bfe597','D':'fa4e28f1'}
 SR=44100
+MP={os.path.basename(f)[:-4]:f for f in sorted(glob.glob('takes/*.mp3'))};TR={k:f'takes/{k}.json' for k in MP}
+L=json.load(open('script.json'))['lines']
 def words(k):
-    d=json.load(open(glob.glob(R+f'*{F[k]}.txt')[0]));o=[];b=0
+    d=json.load(open(TR[k]));o=[];b=0
     for w in d['transcripts'][0]['words']:
         if w['type']!='word':continue
         x=w['text']
@@ -11,17 +14,13 @@ def words(k):
         if not b:o.append((x,w['start'],w['end']))
         if ']' in x:b=0
     return o
-src=open('voice.py').read();ns={};exec(src[src.index('L=['):src.index("SR=24000")],ns);L=ns['L']
-fix={'s2':"Sixty floors. Every one is worse than the last. And nobody has ever come back from floor fifty-nine.",'k1':'Ninety-seven.','k3':'Ninety-eight.','k5':'Ninety-nine.','c2':'Floor one. Done. Fifty-nine to go.','v2':'Levi. Oh, how interesting.'}
-gap={'n1':.08,'h2':.12,'o2':1.05,'v2':.55,'d4':.80,'v3':2.5,'l1':.55,'w3':2.7,'q2':.95,'d1':.75}
-L=[(i,w,fix.get(i,s),gap.get(i,p)) for i,w,s,p in L]
 def load(k,tp):
-    subprocess.run(['ffmpeg','-y','-v','error','-i',f'el/{k}.mp3','-af',f'atempo={tp}','-ac','1','-ar',str(SR),f'el/{k}.wav'],check=True);return sf.read(f'el/{k}.wav')[0]
+    subprocess.run(['ffmpeg','-y','-v','error','-i',MP[k],'-af',f'atempo={tp}','-ac','1','-ar',str(SR),f'{k}.wav'],check=True);return sf.read(f'{k}.wav')[0]
 def build(tp):
     A={};W={}
-    for k in F:
-        q=tp if k[0]=='T' else 1.12 if k=='N' else 1.0;A[k]=load(k,q);W[k]=[(x,a/q,b/q) for x,a,b in words(k)]
-    st={'T':[('T1',i) for i in range(len(W['T1']))]+[('T2',i) for i in range(len(W['T2']))]+[('T3',i) for i in range(len(W['T3']))],'N':[('N',i) for i in range(len(W['N']))],'D':[('D',i) for i in range(len(W['D']))]};pos=dict(T=0,N=0,D=0)
+    for k in MP:
+        q=tp if k[0]=='T' else 1.12 if k[0]=='N' else 1.0;A[k]=load(k,q);W[k]=[(x,a/q,b/q) for x,a,b in words(k)]
+    st={w:[(k,i) for k in sorted(MP) if k[0]==w for i in range(len(W[k]))] for w in {l[1] for l in L}};pos={w:0 for w in st}
     t=.10;out=[];J=[]
     nm=lambda s:re.sub(r"[^a-z0-9']",'',s.lower())
     for i,w,s,p in L:

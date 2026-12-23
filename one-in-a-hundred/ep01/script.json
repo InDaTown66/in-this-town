@@ -1,0 +1,364 @@
+{
+"lines": [
+[
+"h1",
+"T",
+"I've killed ninety-nine slimes today. And I got nothing.",
+0.12
+],
+[
+"h2",
+"T",
+"Not a coin. Not a sock.",
+0.12
+],
+[
+"h3",
+"T",
+"And number one hundred is about to change my life.",
+0.55
+],
+[
+"n1",
+"T",
+"Here's how it works for normal people.",
+0.08
+],
+[
+"n2",
+"T",
+"You hit a monster. You hit about ten of them. Something falls out.",
+0.12
+],
+[
+"n3",
+"T",
+"A sword. A hat. It's a good system. Everyone loves it.",
+0.3
+],
+[
+"m1",
+"T",
+"Here's how it works for me.",
+0.25
+],
+[
+"m2",
+"N",
+"No drop.",
+0.16
+],
+[
+"m3",
+"N",
+"No drop.",
+0.12
+],
+[
+"m4",
+"N",
+"No drop.",
+0.12
+],
+[
+"m5",
+"N",
+"Still no drop.",
+0.35
+],
+[
+"b1",
+"T",
+"That's Nib. He's my test result.",
+0.18
+],
+[
+"b2",
+"T",
+"When I was six, they measured my drop rate. One in a hundred. Ten times worse than anyone alive.",
+0.15
+],
+[
+"b3",
+"T",
+"The man doing the test asked if I'd considered baking.",
+0.18
+],
+[
+"b4",
+"T",
+"Then the paper folded itself into a bird. And it's been disappointed in me ever since.",
+0.4
+],
+[
+"u1",
+"T",
+"I did consider baking. But then my mum fell asleep. And she didn't wake up.",
+0.3
+],
+[
+"u2",
+"T",
+"That was forty days ago.",
+0.45
+],
+[
+"s1",
+"T",
+"There's only one thing that can wake her. It's in a chest, at the bottom of the Stack.",
+0.15
+],
+[
+"s2",
+"T",
+"Sixty floors. Every one is worse than the last. And nobody has ever come back from floor fifty-nine.",
+0.4
+],
+[
+"p1",
+"T",
+"My power is three. A goose is four.",
+0.35
+],
+[
+"p2",
+"T",
+"So I took her soup spoon. And I went in.",
+0.45
+],
+[
+"g1",
+"T",
+"Slime one. Nothing. Slime ten. Nothing.",
+0.12
+],
+[
+"g2",
+"T",
+"The boy next to me got a sword on his second one. He already had a sword. He said it was the wrong colour.",
+0.3
+],
+[
+"g3",
+"T",
+"Slime fifty. My spoon cracked.",
+0.16
+],
+[
+"g4",
+"T",
+"Slime eighty. It started raining. We were indoors.",
+0.25
+],
+[
+"g5",
+"T",
+"By slime ninety, people had stopped to watch. Somebody was selling snacks.",
+0.35
+],
+[
+"k1",
+"T",
+"Ninety-seven.",
+0.14
+],
+[
+"k2",
+"N",
+"No drop.",
+0.14
+],
+[
+"k3",
+"T",
+"Ninety-eight.",
+0.14
+],
+[
+"k4",
+"N",
+"No drop.",
+0.14
+],
+[
+"k5",
+"T",
+"Ninety-nine.",
+0.55
+],
+[
+"o1",
+"T",
+"And then there was one left. It looked as tired as I was.",
+0.25
+],
+[
+"o2",
+"T",
+"I said sorry. And I swung.",
+1.05
+],
+[
+"d1",
+"T",
+"The whole floor went quiet.",
+0.75
+],
+[
+"d2",
+"T",
+"See, there's one thing nobody ever tested. Not how often I get loot. How good it is.",
+0.2
+],
+[
+"d3",
+"T",
+"For normal people, a legendary is one in a thousand.",
+0.14
+],
+[
+"d4",
+"T",
+"For me? It's one in ten.",
+0.8
+],
+[
+"l1",
+"T",
+"It was a ladle.",
+0.55
+],
+[
+"l2",
+"T",
+"It was a legendary ladle.",
+0.4
+],
+[
+"l3",
+"N",
+"Oh. Oh no.",
+0.4
+],
+[
+"e1",
+"T",
+"Plus eight hundred and forty power. My hair stood up. My hat stood up.",
+0.12
+],
+[
+"e2",
+"T",
+"Somewhere, a goose felt threatened.",
+0.5
+],
+[
+"q1",
+"T",
+"Then the ground moved.",
+0.45
+],
+[
+"q2",
+"T",
+"Because if you hit a hundred slimes in one afternoon, somebody comes to ask why.",
+0.95
+],
+[
+"q3",
+"T",
+"The Slime King. Power, eight hundred.",
+0.35
+],
+[
+"r1",
+"T",
+"The boy with two swords ran past me. Then back the other way. Then past me again.",
+0.35
+],
+[
+"f1",
+"T",
+"The King hit me once.",
+0.55
+],
+[
+"f2",
+"T",
+"I went through a tree. Then a second tree. I'd like to apologise to the second tree.",
+0.4
+],
+[
+"f3",
+"T",
+"He swallowed the path. He swallowed the snack stall. And then he looked at me.",
+0.45
+],
+[
+"w1",
+"T",
+"But the ladle was humming. And the tighter I held it, the louder it got.",
+0.3
+],
+[
+"w2",
+"T",
+"So I stopped running.",
+0.75
+],
+[
+"w3",
+"T",
+"I only swung it once.",
+2.7
+],
+[
+"a1",
+"T",
+"When I could see again, there was a hole where the King used to be. And stairs, going down.",
+0.35
+],
+[
+"a2",
+"T",
+"The boy offered me both his swords.",
+0.2
+],
+[
+"a3",
+"T",
+"I told him they were the wrong colour.",
+0.5
+],
+[
+"c1",
+"N",
+"The King counts as fifty. Fifty more, and you get another one.",
+0.3
+],
+[
+"c2",
+"T",
+"Floor one. Done. Fifty-nine to go.",
+0.65
+],
+[
+"v1",
+"T",
+"And a very long way below me, a man with a coin for a face put down his tea.",
+0.45
+],
+[
+"v2",
+"D",
+"Levi. Oh, how interesting.",
+0.55
+],
+[
+"v3",
+"D",
+"He's lucky.",
+2.5
+]
+]
+}

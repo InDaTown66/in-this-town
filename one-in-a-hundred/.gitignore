@@ -1,0 +1,13 @@
+node_modules
+__pycache__
+takes
+*.mp4
+*.wav
+*.jpg
+st/
+film.js
+ev.json
+finished
+*.log
+l.txt
+package-lock.json
