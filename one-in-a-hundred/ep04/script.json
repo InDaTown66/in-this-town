@@ -1,0 +1,256 @@
+{
+"lines": [
+[
+"h1",
+"T",
+"I need one more kill. Just one.",
+0.25
+],
+[
+"h2",
+"T",
+"And there are two hundred people in front of me.",
+0.7
+],
+[
+"n1",
+"T",
+"Floor four is a lake. One monster comes up every ten minutes. So everybody queues.",
+0.2
+],
+[
+"n2",
+"T",
+"There are tickets. There's a man selling tea.",
+0.25
+],
+[
+"n3",
+"T",
+"My ticket said, two hundred and six.",
+0.35
+],
+[
+"n4",
+"C",
+"I like it here. It's organised.",
+0.5
+],
+[
+"f1",
+"T",
+"And when you finally get to the front, it's a frog. Power, ninety. Very bad attitude.",
+0.3
+],
+[
+"f2",
+"T",
+"One swing. Well. One very small swing.",
+0.6
+],
+[
+"f3",
+"N",
+"Ninety-nine. No drop.",
+0.4
+],
+[
+"f4",
+"T",
+"Ninety-nine.",
+0.4
+],
+[
+"f5",
+"T",
+"The next thing I hit drops something. And with my luck, it could be anything.",
+0.3
+],
+[
+"f6",
+"T",
+"So I got back in the queue.",
+0.6
+],
+[
+"a1",
+"T",
+"Second go. I lifted my ladle. And an arrow went past my ear.",
+0.35
+],
+[
+"a2",
+"N",
+"Not yours.",
+0.35
+],
+[
+"a3",
+"T",
+"Third go. The boy with two swords.",
+0.2
+],
+[
+"a4",
+"B",
+"Oh. Were you using that?",
+0.25
+],
+[
+"a5",
+"N",
+"Not yours.",
+0.35
+],
+[
+"a6",
+"T",
+"Fourth go. A very old lady hit it with her handbag.",
+0.35
+],
+[
+"a7",
+"N",
+"Not yours.",
+0.25
+],
+[
+"a8",
+"T",
+"She got a crown. She said it was the wrong size.",
+0.7
+],
+[
+"t1",
+"T",
+"Then the lake went flat. And the queue went quiet.",
+0.3
+],
+[
+"t2",
+"T",
+"And something came up, that was not a frog.",
+1.7
+],
+[
+"t3",
+"T",
+"The Grandfather Toad. Power, two thousand.",
+0.35
+],
+[
+"t4",
+"T",
+"Two hundred people remembered they had somewhere to be.",
+0.5
+],
+[
+"t5",
+"T",
+"I'm only eight hundred and forty-three. But he was wet. He was very, very wet.",
+0.4
+],
+[
+"t6",
+"T",
+"So this time, I did the big swing.",
+1.9
+],
+[
+"t7",
+"T",
+"He lit up like a birthday cake. One more tap, and he was mine. My hundredth.",
+0.5
+],
+[
+"t8",
+"T",
+"And that's when I saw the boy. Hanging out of the toad's mouth, by one boot.",
+0.5
+],
+[
+"d1",
+"T",
+"Hit the toad, and I get my drop. But the lightning goes through both of them.",
+0.35
+],
+[
+"d2",
+"T",
+"I thought about it for, honestly, too long.",
+0.3
+],
+[
+"d3",
+"B",
+"Any time you like!",
+0.5
+],
+[
+"d4",
+"T",
+"So I grabbed the boy instead.",
+1.3
+],
+[
+"d5",
+"T",
+"And the toad sank back into the lake, to think about what he'd done.",
+0.5
+],
+[
+"p1",
+"N",
+"Ninety-nine.",
+0.3
+],
+[
+"p2",
+"T",
+"I know, Nib.",
+0.5
+],
+[
+"p3",
+"T",
+"The boy said thank you. Then he checked he still had both his swords.",
+0.4
+],
+[
+"p4",
+"C",
+"That was nice of you.",
+0.25
+],
+[
+"p5",
+"T",
+"It was stupid of me.",
+0.25
+],
+[
+"p6",
+"C",
+"Yes. But nice.",
+0.6
+],
+[
+"e1",
+"T",
+"They say the next floor has one monster left. One, on the whole floor.",
+0.3
+],
+[
+"e2",
+"T",
+"And thirty people already hunting it.",
+0.4
+],
+[
+"e3",
+"T",
+"It's a bat. It's about this big.",
+3.6
+]
+]
+}

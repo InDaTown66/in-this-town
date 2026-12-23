@@ -1,0 +1,256 @@
+{
+"lines": [
+[
+"h1",
+"T",
+"A treasure chest just ate my weapon.",
+0.15
+],
+[
+"h2",
+"T",
+"My only weapon. My legendary weapon.",
+0.35
+],
+[
+"h3",
+"C",
+"Sorry.",
+0.45
+],
+[
+"h4",
+"T",
+"It can talk.",
+0.7
+],
+[
+"n1",
+"T",
+"Let me go back a bit. Floor three. A big dark room, full of old furniture. And one treasure chest.",
+0.2
+],
+[
+"n2",
+"T",
+"Nib said it was a trap.",
+0.2
+],
+[
+"n3",
+"N",
+"It's a trap.",
+0.2
+],
+[
+"n4",
+"T",
+"I said, what if it isn't?",
+0.6
+],
+[
+"b1",
+"T",
+"It was a trap.",
+0.9
+],
+[
+"b2",
+"T",
+"It bit the ladle clean out of my hand, and swallowed it whole.",
+0.2
+],
+[
+"b3",
+"T",
+"You could still hear it humming, in there.",
+0.5
+],
+[
+"b4",
+"C",
+"Please don't hit me. I bite when I'm nervous.",
+0.3
+],
+[
+"b5",
+"T",
+"What are you nervous about?",
+0.35
+],
+[
+"b6",
+"C",
+"Them.",
+1.1
+],
+[
+"r1",
+"T",
+"Everything on floor three is pretending to be something else.",
+0.25
+],
+[
+"r2",
+"T",
+"That's not a chair. That's not a lamp. And that is definitely not a rug.",
+0.3
+],
+[
+"r3",
+"T",
+"Six of them. And all I had was my mum's old wooden spoon.",
+0.3
+],
+[
+"r4",
+"T",
+"So I hit the chair. With a spoon.",
+0.6
+],
+[
+"r5",
+"N",
+"Ninety-two. No drop.",
+0.25
+],
+[
+"r6",
+"T",
+"The lamp bit my sleeve. The rug tried to roll me up. I've had worse deliveries.",
+0.4
+],
+[
+"r7",
+"N",
+"Ninety-seven. No drop.",
+0.4
+],
+[
+"w1",
+"T",
+"Then the wardrobe opened its doors. Power, eleven hundred.",
+0.3
+],
+[
+"w2",
+"T",
+"And inside it, there was just more teeth.",
+0.7
+],
+[
+"w3",
+"T",
+"My spoon did nothing. It picked its teeth with my spoon.",
+0.5
+],
+[
+"w4",
+"T",
+"And the chest could have run away. Everyone else had.",
+0.3
+],
+[
+"w5",
+"T",
+"But he hopped in front of me, shaking so hard that his hinges rattled.",
+0.4
+],
+[
+"c1",
+"C",
+"Leave him alone!",
+0.4
+],
+[
+"c2",
+"T",
+"And he spat.",
+1.9
+],
+[
+"c3",
+"T",
+"My ladle came out faster than anything I have ever seen.",
+0.3
+],
+[
+"c4",
+"T",
+"It went through the wardrobe. And the wall. And somebody's lunch.",
+0.5
+],
+[
+"p1",
+"N",
+"Ninety-eight. No drop.",
+0.35
+],
+[
+"p2",
+"T",
+"It turns out, whatever he swallows, he can spit back. Like a cannon, with feelings.",
+0.4
+],
+[
+"p3",
+"C",
+"People always hit me first. And then they look inside.",
+0.3
+],
+[
+"p4",
+"T",
+"What's inside?",
+0.35
+],
+[
+"p5",
+"C",
+"Mostly socks.",
+0.6
+],
+[
+"p6",
+"T",
+"I have never wanted to be friends with a box so much in my life.",
+0.4
+],
+[
+"e1",
+"T",
+"I asked if he wanted to come with us. He said he'd have to think about it. He was already in front.",
+0.35
+],
+[
+"e2",
+"N",
+"It needs a name.",
+0.25
+],
+[
+"e3",
+"C",
+"It's Latch.",
+0.6
+],
+[
+"e4",
+"T",
+"Two more kills. Then something finally drops.",
+0.35
+],
+[
+"e5",
+"T",
+"There was only one problem with floor four.",
+0.55
+],
+[
+"e6",
+"T",
+"The queue.",
+3.4
+]
+]
+}

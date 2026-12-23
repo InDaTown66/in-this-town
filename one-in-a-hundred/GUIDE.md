@@ -48,7 +48,7 @@ Before posting, check get_action_history so nothing is ever posted twice. If a c
 YouTube: on the free Windsor trial only 1 upload a day is allowed (resets 8am UK time). If YouTube refuses because of that limit, do not retry. Leave `youtube` empty for that episode and still post to Instagram and TikTok. Each run uploads to YouTube the OLDEST approved episode whose `youtube` is empty, so the order is always right.
 
 ## Stock of episodes
-The user asked for episodes to be made ahead. Before starting one, add `"making":{"N":"started <UK time>"}` to status.json and push; remove it when done. Skip an episode someone else marked less than 6 hours ago. Always work in order, because each episode follows the last one's log.
+The user asked for episodes to be made ahead. Before starting one, add `"making":{"N":"started <UK time>"}` to status.json and push; remove it when done. If the next episode in order is marked by someone else less than 12 hours ago, make nothing new and stop: say the main chat is already making them. Always work in order, because each episode follows the last one's log.
 
 ## Movement (the user said episode 2 looked "clunky")
 kit/life.js now makes everyone breathe, blink, talk in time with the voice and move with weight, and kit/tail.js adds camera moves and softer cuts. It works by itself, so keep to these rules:
