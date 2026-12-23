@@ -32,4 +32,5 @@ for w,i in(used or{}).items():
 E=json.load(open('ev.json'))
 if E.get('END_K')!=e['counter_end']:bad.append(f"screen counter ends on {E.get('END_K')}, should be {e['counter_end']}")
 if E.get('END_P')!=e['power_end']:bad.append(f"screen power ends on {E.get('END_P')}, should be {e['power_end']}")
+if f'window.FLOOR={n};' not in open('shots.js').read() and n>1:bad.append(f'shots.js must set window.FLOOR={n};')
 print('\n'.join('PROBLEM: '+b for b in bad) or f'Episode {n} follows on correctly.');sys.exit(bool(bad))

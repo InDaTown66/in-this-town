@@ -16,7 +16,7 @@
 "h3",
 "T",
 "And I can't use it, because it makes them faster.",
-0.5
+0.9
 ],
 [
 "n1",
@@ -34,13 +34,13 @@
 "n3",
 "T",
 "And my ladle is a bit of a problem. It hums. It sparks. And it doesn't have an off switch.",
-0.2
+0.6
 ],
 [
 "b1",
 "T",
 "I tried shaking it. I tried asking nicely. I tried putting it in my hat.",
-0.3
+1.0
 ],
 [
 "b2",
@@ -64,7 +64,7 @@
 "r2",
 "T",
 "I trod on it by accident.",
-0.25
+0.5
 ],
 [
 "r3",
@@ -82,13 +82,13 @@
 "r5",
 "T",
 "Then the walls opened.",
-0.9
+1.6
 ],
 [
 "f1",
 "T",
 "Forty rats. So I did the big swing. The one that killed a King.",
-0.7
+1.6
 ],
 [
 "f2",
@@ -100,7 +100,7 @@
 "f3",
 "T",
 "And every single rat just stood there, and drank it.",
-0.35
+0.6
 ],
 [
 "f4",
@@ -136,13 +136,13 @@
 "c3",
 "T",
 "The ladle was pulling them in. And the more they drank, the harder it pulled.",
-0.4
+1.4
 ],
 [
 "g1",
 "T",
 "Then the rats stopped chasing me, and started climbing each other.",
-0.6
+1.4
 ],
 [
 "g2",
@@ -160,7 +160,7 @@
 "g4",
 "T",
 "It picked me up by one foot. Its breath smelled like batteries.",
-0.5
+0.8
 ],
 [
 "t1",
@@ -184,31 +184,31 @@
 "t4",
 "T",
 "And home is the ground.",
-0.6
+0.8
 ],
 [
 "a1",
 "T",
 "So I didn't swing it. I let go.",
-0.6
+1.3
 ],
 [
 "a2",
 "T",
 "The ladle hit a copper pipe. The pipe went into the floor. And all forty rats were holding hands.",
-0.55
+0.9
 ],
 [
 "a3",
 "T",
 "Every spark they ever drank went home at once.",
-2.1
+3.4
 ],
 [
 "p1",
 "T",
 "Then it rained rat, for quite a while.",
-0.3
+0.7
 ],
 [
 "p2",
@@ -226,7 +226,7 @@
 "p4",
 "T",
 "The boy next to me got a sock. He said it was itchy, and threw it away. I watched it land.",
-0.45
+0.8
 ],
 [
 "e1",
@@ -250,7 +250,7 @@
 "e4",
 "T",
 "Then it blinked.",
-2.6
+3.3
 ]
 ]
 }

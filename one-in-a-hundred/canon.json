@@ -1,14 +1,46 @@
 {
  "voice_model": "eleven_v4",
  "voices": {
-  "T": {"name": "Levi", "id": "2mltbVQP21Fq8XgIfRQJ", "how": "British, dry, quick, honest. Funny because he is tired, never shouting jokes. Whispers when it is tense."},
-  "L": {"name": "Levi (extra recording)", "id": "2mltbVQP21Fq8XgIfRQJ", "how": "same as T"},
-  "N": {"name": "Nib", "id": "m2FyY53BxwLLDu7VNDFb", "how": "bored, grumpy, few words. Always says 'No drop.'"},
-  "D": {"name": "Mr Tender", "id": "WzVKtqQpTUUQ2JNx8YxI", "how": "quiet, slow, amused, polite. Never shouts."},
-  "C": {"name": "Latch", "id": "o7bn7T3k6h58H9hn9j3y", "how": "small, squeaky, worried, hungry. From episode 3."},
-  "M": {"name": "Mab", "id": "jUPSOpRcPt8GMPsWx5fy", "how": "warm and calm until she is called cute or sweet, then furious. From episode 8."},
-  "R": {"name": "Rook", "id": "Veg2qijYoJAS8VPKOOmi", "how": "low, calm, few words, always polite to Levi. From episode 6."},
-  "B": {"name": "The boy with two swords", "id": "NXaTw4ifg0LAguvKuIwZ", "how": "smug, posh, runs away first."}
+  "T": {
+   "name": "Levi",
+   "id": "2mltbVQP21Fq8XgIfRQJ",
+   "how": "British, dry, quick, honest. Funny because he is tired, never shouting jokes. Whispers when it is tense."
+  },
+  "L": {
+   "name": "Levi (extra recording)",
+   "id": "2mltbVQP21Fq8XgIfRQJ",
+   "how": "same as T"
+  },
+  "N": {
+   "name": "Nib",
+   "id": "m2FyY53BxwLLDu7VNDFb",
+   "how": "bored, grumpy, few words. Always says 'No drop.'"
+  },
+  "D": {
+   "name": "Mr Tender",
+   "id": "WzVKtqQpTUUQ2JNx8YxI",
+   "how": "quiet, slow, amused, polite. Never shouts."
+  },
+  "C": {
+   "name": "Latch",
+   "id": "o7bn7T3k6h58H9hn9j3y",
+   "how": "small, squeaky, worried, hungry. From episode 3."
+  },
+  "M": {
+   "name": "Mab",
+   "id": "jUPSOpRcPt8GMPsWx5fy",
+   "how": "warm and calm until she is called cute or sweet, then furious. From episode 8."
+  },
+  "R": {
+   "name": "Rook",
+   "id": "Veg2qijYoJAS8VPKOOmi",
+   "how": "low, calm, few words, always polite to Levi. From episode 6."
+  },
+  "B": {
+   "name": "The boy with two swords",
+   "id": "NXaTw4ifg0LAguvKuIwZ",
+   "how": "smug, posh, runs away first."
+  }
  },
  "guest_letters": "E F G H for one-episode characters. Add them here with a voice id the first time they speak, and keep that voice for ever.",
  "looks": {
@@ -30,8 +62,25 @@
   "An enemy's power is shown when it arrives. If Levi beats something stronger, the story must show how."
  ],
  "gear": {
-  "Thunder Ladle": {"rarity": "Legendary", "slot": "weapon", "power": 840, "from": 1, "to": null, "does": "Hums, and gets louder the tighter he holds it. One big swing calls down a lightning strike. It cannot be aimed gently or turned off (episode 2).", "looks": "weapon(1): gold ladle, blue bowl with a lightning bolt", "beats": "one hit killed the Slime King, power 800"},
-  "Soup spoon": {"rarity": "none", "slot": "weapon", "power": 0, "from": 1, "to": 1, "does": "Mum's wooden spoon. Cracked at slime 50. He still keeps it in his coat.", "looks": "weapon(0)"}
+  "Thunder Ladle": {
+   "rarity": "Legendary",
+   "slot": "weapon",
+   "power": 840,
+   "from": 1,
+   "to": null,
+   "does": "Hums, sparks and has no off switch. One big swing calls down one lightning strike. The strike does nothing to metal enemies: they drink it, glow gold and get faster. While metal things are charged, the ladle pulls all nearby metal towards it. If the ladle touches something that runs into the ground, all the charge flies out through it ('lightning isn't angry, it just wants to go home'). Levi learned that last part in episode 2 and can use it again.",
+   "looks": "weapon(1): gold ladle, blue bowl with a lightning bolt",
+   "beats": "one hit killed the Slime King, power 800"
+  },
+  "Soup spoon": {
+   "rarity": "none",
+   "slot": "weapon",
+   "power": 0,
+   "from": 1,
+   "to": 1,
+   "does": "Mum's wooden spoon. Cracked at slime 50. He still keeps it in his coat.",
+   "looks": "weapon(0)"
+  }
  },
  "skills": {},
  "facts": [
@@ -40,10 +89,45 @@
   "Nobody has ever come back from floor 59.",
   "He was tested at age six. The paper with his result folded itself into Nib.",
   "The Slime King had power 800 and counted as 50 kills.",
-  "Mr Tender knows Levi's name and that he is lucky. Levi does not know about Mr Tender until episode 9."
+  "Mr Tender knows Levi's name and that he is lucky. Levi does not know about Mr Tender until episode 9.",
+  "Floor 2 is all metal: pipes, gears and clockwork rats, power 60 each. Forty together made one giant of 2,400, beaten by letting go of the ladle onto a copper pipe, not by a swing.",
+  "Levi did a delivery round before the Stack. A repair man there told him lightning just wants to go home.",
+  "The boy with two swords gets drops constantly and throws them away. In episode 2 it was a pink sock.",
+  "Episode 2 ends on floor 3's stairs with a treasure chest (Latch) that blinks. Always draw Latch with latch() in kit/lib.js."
  ],
  "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly.",
  "log": [
-  {"ep": 1, "power_start": 3, "power_end": 843, "counter_start": 0, "counter_end": 50, "kills": [100, 50], "drops": ["Thunder Ladle"], "gear_on": ["Thunder Ladle"]}
+  {
+   "ep": 1,
+   "power_start": 3,
+   "power_end": 843,
+   "counter_start": 0,
+   "counter_end": 50,
+   "kills": [
+    100,
+    50
+   ],
+   "drops": [
+    "Thunder Ladle"
+   ],
+   "gear_on": [
+    "Thunder Ladle"
+   ]
+  },
+  {
+   "ep": 2,
+   "power_start": 843,
+   "power_end": 843,
+   "counter_start": 50,
+   "counter_end": 91,
+   "kills": [
+    1,
+    40
+   ],
+   "drops": [],
+   "gear_on": [
+    "Thunder Ladle"
+   ]
+  }
  ]
 }
