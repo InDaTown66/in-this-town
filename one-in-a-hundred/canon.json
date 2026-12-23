@@ -58,7 +58,8 @@
   "Mab": "mab() in kit/more.js. Tiny, big eyes, long white hair with a pink, a blue and an orange flower, yellow dress. Drawn at about .62 of Levi's size.",
   "The last bat": "batty() in kit/more.js, with its leaf blanket.",
   "Penny": "penny() in kit/more.js. Tall thin old lady, grey bun with a pen through it, half-moon glasses, pearls, dark green dress. Shopkeeper on floor 9.",
-  "Mr Tender on coins": "coinface() in kit/more.js. Every coin in the Stack has his face, eyes shut and no smile until he is listening."
+  "Mr Tender on coins": "coinface() in kit/more.js. Every coin in the Stack has his face, eyes shut and no smile until he is listening.",
+  "The cleaner": "cleaner() in kit/more.js. Old man on floor 11, flat cap, grey moustache, blue overalls, big broom. Power 11,000."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -78,7 +79,7 @@
    "power": 840,
    "from": 1,
    "to": null,
-   "does": "Hums, sparks and has no off switch. One big swing calls down one lightning strike. The strike does nothing to metal enemies: they drink it, glow gold and get faster. While metal things are charged, the ladle pulls all nearby metal towards it. If the ladle touches something that runs into the ground, all the charge flies out through it ('lightning isn't angry, it just wants to go home'). Levi learned that last part in episode 2 and can use it again. In episode 3 Latch spat it through a wardrobe of power 1,100, a wall and a man's sandwich.",
+   "does": "Hums, sparks and has no off switch. One big swing calls down one lightning strike. The strike does nothing to metal enemies: they drink it, glow gold and get faster. While metal things are charged, the ladle pulls all nearby metal towards it. If the ladle touches something that runs into the ground, all the charge flies out through it ('lightning isn't angry, it just wants to go home'). Levi learned that last part in episode 2 and can use it again. In episode 3 Latch spat it through a wardrobe of power 1,100, a wall and a man's sandwich. In episode 10 Levi learned the opposite trick: if the enemy is in mid-air and touching nothing, the lightning cannot go home, so it all stays inside. That is how it beat the Mine Mother (power 9,000).",
    "looks": "weapon(1): gold ladle, blue bowl with a lightning bolt",
    "beats": "one hit killed the Slime King, power 800"
   },
@@ -99,6 +100,15 @@
    "to": null,
    "does": "One extra jump in mid-air, then he must touch the ground before he can do it again. No flying, no speed, no soft landing.",
    "looks": "purple boots with small lilac bat wings. Drawn automatically by tib() when window.BOOTS is set: put window.BOOTS=0; at the top of shots.js in every episode from 6 on."
+  },
+  "Miner's Lamp Hat": {
+   "rarity": "Legendary",
+   "slot": "hat",
+   "power": 5150,
+   "from": 10,
+   "to": null,
+   "does": "The lamp lights up when Levi is scared: the more scared, the brighter. He cannot turn it on or off himself. When he is happy it is dark. It is only a light: it does no damage. Very bright light makes other people squint.",
+   "looks": "yellow miner's helmet with a round lamp, worn over the purple hat with the bobble sticking out. Drawn automatically by tib() when window.LAMP is set: put window.BOOTS=0;window.LAMP=0; at the top of shots.js in every episode from 11 on. Brightness follows his face (wow and gulp are brightest)."
   }
  },
  "skills": {
@@ -149,7 +159,13 @@
   "Penny offered Levi 1,000,000 coins for the ladle. He picked up the pen, remembered Rook saying 'It's a good ladle', and Nib read the small print: 'or one sock, the shop decides'. He did not sell.",
   "The Tills (power 900 each, ten of them) are metal cash registers that bite and stick a price on you: Levi 9 coins, Latch 3 coins, Nib free with any hat, Mab 'aw, cute, half price'. Lightning only makes them faster. Pressing the NO SALE button on top kills them: Levi stamped on nine. Mab punched the tenth and mended it, so it gave everyone their money back; it is not a kill.",
   "Levi has now met Mr Tender, as a talking face on a coin. Mr Tender said 'I buy everything, in the end. Take your time. I can wait.' Levi had not told anyone his name.",
-  "Penny said the Hungry Mine from floor 7 was one of 'her' babies. Episode 9 ends with the shop floor cracking open, and breathing."
+  "Penny said the Hungry Mine from floor 7 was one of 'her' babies. Episode 9 ends with the shop floor cracking open, and breathing.",
+  "Floor 10 is a deep hole with planks hanging on old ropes. Eggs on the walls hatch baby mines (power 500 each); Levi killed five.",
+  "The Mine Mother (power 9,000) climbed out of the dark covered in the lamps and hats of miners she had eaten. While she held the walls the lightning went through her hands into the rock.",
+  "Nib made Mab angry on purpose by saying 'You're adorable.' Mab punched the shaft wall, which mended every crack, so the Mine Mother had nothing to hold and fell. Levi used both jumps and hit her in mid-air.",
+  "Levi landed in about four hundred hats. The lamps went out one by one, 'like everybody was finally going home'.",
+  "Latch fell and Levi caught him: 'I do not drop parcels.'",
+  "Episode 10 ends at the door of floor 11, in a grand hall with red and blue flags, where the cleaner (power 11,000) is sweeping. Levi has 6,200 and thought he was one of the strong ones."
  ],
  "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly.",
  "log": [
@@ -302,6 +318,29 @@
    "gear_on": [
     "Thunder Ladle",
     "Bat Boots"
+   ]
+  },
+  {
+   "ep": 10,
+   "power_start": 1050,
+   "power_end": 6200,
+   "counter_start": 89,
+   "counter_end": 44,
+   "kills": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    50
+   ],
+   "drops": [
+    "Miner's Lamp Hat"
+   ],
+   "gear_on": [
+    "Thunder Ladle",
+    "Bat Boots",
+    "Miner's Lamp Hat"
    ]
   }
  ]

@@ -66,3 +66,12 @@ kit/life.js now makes everyone breathe, blink, talk in time with the voice and m
 - From Episode 6 on, put `window.BOOTS=0;` at the top of shots.js so Levi always wears the Bat Boots.
 - Sound: list the effects in `CUES.fx` and the music in `CUES.mu` inside shots.js, and copy ep05/snd.py (two lines). `kit/autosnd.py` does the rest.
 - render.sh shrinks the file by itself if it is too big.
+
+## Added after episodes 8 to 10 (study these as the newest examples)
+- From Episode 11 on, start shots.js with `window.BOOTS=0;window.LAMP=0;` so Levi always wears the Bat Boots and the Miner's Lamp Hat.
+- `kit/mk_script.py lines.txt script.json` turns simple `id|who|pause|text` lines into script.json and counts words.
+- `kit/remix.sh` changes only the sound of a finished video (1 minute). `kit/check_voice.py` checks the voice alone, so you can tell whether an effect is covering a word.
+- `kit/fetch_takes.py` downloads the recordings and pairs each transcript with its recording. `kit/publish_video.sh NN` (run in one-in-a-hundred/, in the background, takes about 5 minutes) puts the video on branch `videos`.
+- Do not call a list `ST`, `S2` or `CUES` twice in shots.js: `ST` is already used by the kit.
+- kit/more.js now also has: mab with moods (calm, smile, shut, angry, and `fist`), mum_, mead (floor 8), bolty and house, penny, coinface (Mr Tender on a coin), cleaner. The end card includes Mab.
+- Keep growls, thunder and crashes off the exact moment of a spoken word: one growl hid the word "mood" in Episode 8 until it was moved.
