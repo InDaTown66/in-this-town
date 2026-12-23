@@ -23,8 +23,7 @@
    },
    "youtube_replace": {
     "old_video_id": "CZHjAMrq_QE",
-    "todo": "The user agreed: once ep01-v2.mp4 is uploaded and live, set the old video CZHjAMrq_QE to private with youtube_update_video_details, then remove this entry.",
-    "hold": "Waiting for a day with no combined video. Combined videos use the one YouTube upload a day. Do not upload ep01-v2.mp4 on a day when a combined video is due."
+    "todo": "The user agreed: once ep01-v2.mp4 is uploaded and live, set the old video CZHjAMrq_QE to private with youtube_update_video_details, then remove this entry."
    }
   },
   {
@@ -122,31 +121,6 @@
     "youtube": null
    },
    "post_after": "2026-12-26 14:00"
-  }
- ],
- "youtube_combined": [
-  {
-   "episodes": [
-    2,
-    3,
-    4
-   ],
-   "file": "yt02-04.mp4",
-   "post_after": "2026-12-24 20:00",
-   "youtube": null,
-   "title": "His legendary weapon has NO off switch | One in a Hundred Episodes 2-4",
-   "description": "Levi has the worst drop rate alive: 1 in 100. Three floors in one video: metal rats, a treasure chest that eats his weapon, and a queue of 200 people for one monster.\n\n0:00 Episode 2\n2:40 Episode 3\n4:58 Episode 4\n\nOne in a Hundred, Episodes 2 to 4 of 60.\n\nAnimation and voices made with AI.\n\n#animation #rpg #gaming #story"
-  },
-  {
-   "episodes": [
-    5,
-    6
-   ],
-   "file": "yt05-06.mp4",
-   "post_after": "2026-12-25 20:00",
-   "youtube": null,
-   "title": "He lost this fight in 4 SECONDS | One in a Hundred Episodes 5-6",
-   "description": "Levi hides the last bat in his hat, then meets Rook on the bridge.\n\n0:00 Episode 5\n2:16 Episode 6\n\nOne in a Hundred, Episodes 5 to 6 of 60.\n\nAnimation and voices made with AI.\n\n#animation #rpg #gaming #story"
   }
  ]
 }
