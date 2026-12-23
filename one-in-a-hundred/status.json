@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 8,
+  "after_episode": 9,
   "power": 1050,
   "weapon": "Thunder Ladle (Legendary) + Bat Boots (Epic)",
-  "kills_since_drop": 80,
-  "next_floor": 9
+  "kills_since_drop": 89,
+  "next_floor": 10
  },
  "episodes": [
   {
@@ -136,9 +136,24 @@
     "tiktok": null,
     "youtube": null
    }
+  },
+  {
+   "n": 9,
+   "file": "ep09.mp4",
+   "approved": false,
+   "cover_ms": 121000,
+   "title": "He nearly sold his legendary weapon for ONE SOCK | One in a Hundred Ep 9 #shorts",
+   "tiktok_caption": "1,000,000 coins for a soup ladle. Always read the small print. 🧦 One in a Hundred, Episode 9 of 60. Made with AI. #animation #rpg #loot #gaming #story",
+   "instagram_caption": "1,000,000 coins for a soup ladle. Always read the small print. 🧦\n\nOne in a Hundred – Episode 9 of 60\nThen the coin smiled, and said his name.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "youtube_description": "A shop offers Levi one million coins for his soup ladle. Then he reads the small print. Then the coin says his name.\n\nOne in a Hundred, Episode 9 of 60. One floor every episode.\n\nAnimation and voices made with AI.\n\n#shorts #animation #rpg #gaming",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
  "making": {
-  "9": "started 2026-12-23 21:30"
+  "10": "started 2026-12-23 21:37"
  }
 }
