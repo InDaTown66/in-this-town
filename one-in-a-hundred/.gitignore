@@ -1,6 +1,7 @@
 node_modules
 __pycache__
 takes
+package.json
 *.mp4
 *.wav
 *.jpg
