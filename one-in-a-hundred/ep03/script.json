@@ -22,7 +22,7 @@
 "h4",
 "T",
 "It can talk.",
-0.7
+1.0
 ],
 [
 "n1",
@@ -52,7 +52,7 @@
 "b1",
 "T",
 "It was a trap.",
-0.9
+1.4
 ],
 [
 "b2",
@@ -82,7 +82,7 @@
 "b6",
 "C",
 "Them.",
-1.1
+1.6
 ],
 [
 "r1",
@@ -94,7 +94,7 @@
 "r2",
 "T",
 "That's not a chair. That's not a lamp. And that is definitely not a rug.",
-0.3
+0.6
 ],
 [
 "r3",
@@ -106,7 +106,7 @@
 "r4",
 "T",
 "So I hit the chair. With a spoon.",
-0.6
+1.2
 ],
 [
 "r5",
@@ -118,7 +118,7 @@
 "r6",
 "T",
 "The lamp bit my sleeve. The rug tried to roll me up. I've had worse deliveries.",
-0.4
+0.7
 ],
 [
 "r7",
@@ -130,19 +130,19 @@
 "w1",
 "T",
 "Then the wardrobe opened its doors. Power, eleven hundred.",
-0.3
+0.6
 ],
 [
 "w2",
 "T",
 "And inside it, there was just more teeth.",
-0.7
+1.2
 ],
 [
 "w3",
 "T",
 "My spoon did nothing. It picked its teeth with my spoon.",
-0.5
+0.8
 ],
 [
 "w4",
@@ -154,19 +154,19 @@
 "w5",
 "T",
 "But he hopped in front of me, shaking so hard that his hinges rattled.",
-0.4
+0.7
 ],
 [
 "c1",
 "C",
 "Leave him alone!",
-0.4
+0.6
 ],
 [
 "c2",
 "T",
 "And he spat.",
-1.9
+2.8
 ],
 [
 "c3",
@@ -178,7 +178,7 @@
 "c4",
 "T",
 "It went through the wardrobe. And the wall. And somebody's lunch.",
-0.5
+0.9
 ],
 [
 "p1",
@@ -214,13 +214,13 @@
 "p6",
 "T",
 "I have never wanted to be friends with a box so much in my life.",
-0.4
+0.8
 ],
 [
 "e1",
 "T",
 "I asked if he wanted to come with us. He said he'd have to think about it. He was already in front.",
-0.35
+0.7
 ],
 [
 "e2",

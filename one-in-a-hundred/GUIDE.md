@@ -56,3 +56,11 @@ kit/life.js now makes everyone breathe, blink, talk in time with the voice and m
 - Nothing should slide or pop into place in a straight line. Use ss(), back() or a curve, with a small wind-up before big moves and a settle after them.
 - Draw functions must depend only on `t` (frames are replayed). No counters or random().
 - Shots can set a cut: `[start, draw, {cut:'hard'|'pop'|'push'|'whip', cam:0}]`. Use 'hard' on hits and punchlines.
+
+## Quicker tools (added 23 December; use these first, study ep05 to ep07 as the newest examples)
+- `python3 ../kit/words.py` prints when every word is spoken. `python3 ../kit/split_takes.py` helps split Levi's lines into recordings.
+- `bash ../kit/looks.sh` draws check pictures look0.jpg, look1.jpg and look2.jpg for the whole episode. Look at all three.
+- `kit/more.js` has shared drawings: rook, mab, batty (the saved bat), sandwich, redsword, bell_, endcard, sign, bub, pk. A returning character must always use its shared drawing. Put any new character who will come back in there too.
+- From Episode 6 on, put `window.BOOTS=0;` at the top of shots.js so Levi always wears the Bat Boots.
+- Sound: list the effects in `CUES.fx` and the music in `CUES.mu` inside shots.js, and copy ep05/snd.py (two lines). `kit/autosnd.py` does the rest.
+- render.sh shrinks the file by itself if it is too big.

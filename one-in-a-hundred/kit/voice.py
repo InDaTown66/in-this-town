@@ -14,6 +14,9 @@ def words(k):
         if '[' in x:b=1
         if not b:o.append((x,w['start'],w['end']))
         if ']' in x:b=0
+    for i,(x,u,v) in enumerate(o): # very short timings are wrong: give the word the room it has
+        n=o[i+1][1] if i+1<len(o) else v+1
+        if v-u<.08 and n-v>.3:o[i]=(x,u,min(n-.1,u+.6))
     return o
 def load(k,tp):
     subprocess.run(['ffmpeg','-y','-v','error','-i',MP[k],'-af',f'atempo={tp}','-ac','1','-ar',str(SR),f'{k}.wav'],check=True);return sf.read(f'{k}.wav')[0]

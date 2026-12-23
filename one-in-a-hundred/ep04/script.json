@@ -10,7 +10,7 @@
 "h2",
 "T",
 "And there are two hundred people in front of me.",
-0.7
+1.0
 ],
 [
 "n1",
@@ -46,7 +46,7 @@
 "f2",
 "T",
 "One swing. Well. One very small swing.",
-0.6
+1.1
 ],
 [
 "f3",
@@ -58,7 +58,7 @@
 "f4",
 "T",
 "Ninety-nine.",
-0.4
+0.7
 ],
 [
 "f5",
@@ -76,7 +76,7 @@
 "a1",
 "T",
 "Second go. I lifted my ladle. And an arrow went past my ear.",
-0.35
+0.6
 ],
 [
 "a2",
@@ -106,7 +106,7 @@
 "a6",
 "T",
 "Fourth go. A very old lady hit it with her handbag.",
-0.35
+0.7
 ],
 [
 "a7",
@@ -118,19 +118,19 @@
 "a8",
 "T",
 "She got a crown. She said it was the wrong size.",
-0.7
+1.0
 ],
 [
 "t1",
 "T",
 "Then the lake went flat. And the queue went quiet.",
-0.3
+0.7
 ],
 [
 "t2",
 "T",
 "And something came up, that was not a frog.",
-1.7
+2.3
 ],
 [
 "t3",
@@ -154,19 +154,19 @@
 "t6",
 "T",
 "So this time, I did the big swing.",
-1.9
+2.6
 ],
 [
 "t7",
 "T",
 "He lit up like a birthday cake. One more tap, and he was mine. My hundredth.",
-0.5
+0.8
 ],
 [
 "t8",
 "T",
 "And that's when I saw the boy. Hanging out of the toad's mouth, by one boot.",
-0.5
+0.9
 ],
 [
 "d1",
@@ -178,25 +178,25 @@
 "d2",
 "T",
 "I thought about it for, honestly, too long.",
-0.3
+0.5
 ],
 [
 "d3",
 "B",
 "Any time you like!",
-0.5
+0.8
 ],
 [
 "d4",
 "T",
 "So I grabbed the boy instead.",
-1.3
+2.0
 ],
 [
 "d5",
 "T",
 "And the toad sank back into the lake, to think about what he'd done.",
-0.5
+0.9
 ],
 [
 "p1",

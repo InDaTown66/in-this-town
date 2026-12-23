@@ -48,7 +48,10 @@
   "Nib": "always nib(). Flies on the left near Levi.",
   "Mr Tender": "always banker(): gold coin face, top hat, dark suit.",
   "The boy": "always boy(): spiky blond hair, red tunic, one blue sword and one red sword.",
-  "Latch, Mab, Rook": "draw once in their first episode, move the function into kit/lib.js in the same run, and reuse it for ever."
+  "Latch, Mab, Rook": "draw once in their first episode, move the function into kit/lib.js in the same run, and reuse it for ever.",
+  "Rook": "rook() in kit/more.js. Black hair with one red streak, sleepy eyes, black coat with red trim, red cape, red gloves and boots, two red swords on his back, usually a sandwich.",
+  "Mab": "mab() in kit/more.js. Tiny, big eyes, long white hair with a pink, a blue and an orange flower, yellow dress. Drawn at about .62 of Levi's size.",
+  "The last bat": "batty() in kit/more.js, with its leaf blanket."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -68,7 +71,7 @@
    "power": 840,
    "from": 1,
    "to": null,
-   "does": "Hums, sparks and has no off switch. One big swing calls down one lightning strike. The strike does nothing to metal enemies: they drink it, glow gold and get faster. While metal things are charged, the ladle pulls all nearby metal towards it. If the ladle touches something that runs into the ground, all the charge flies out through it ('lightning isn't angry, it just wants to go home'). Levi learned that last part in episode 2 and can use it again.",
+   "does": "Hums, sparks and has no off switch. One big swing calls down one lightning strike. The strike does nothing to metal enemies: they drink it, glow gold and get faster. While metal things are charged, the ladle pulls all nearby metal towards it. If the ladle touches something that runs into the ground, all the charge flies out through it ('lightning isn't angry, it just wants to go home'). Levi learned that last part in episode 2 and can use it again. In episode 3 Latch spat it through a wardrobe of power 1,100, a wall and a man's sandwich.",
    "looks": "weapon(1): gold ladle, blue bowl with a lightning bolt",
    "beats": "one hit killed the Slime King, power 800"
   },
@@ -80,9 +83,24 @@
    "to": 1,
    "does": "Mum's wooden spoon. Cracked at slime 50. He still keeps it in his coat.",
    "looks": "weapon(0)"
+  },
+  "Bat Boots": {
+   "rarity": "Epic",
+   "slot": "boots",
+   "power": 207,
+   "from": 5,
+   "to": null,
+   "does": "One extra jump in mid-air, then he must touch the ground before he can do it again. No flying, no speed, no soft landing.",
+   "looks": "purple boots with small lilac bat wings. Drawn automatically by tib() when window.BOOTS is set: put window.BOOTS=0; at the top of shots.js in every episode from 6 on."
   }
  },
- "skills": {},
+ "skills": {
+  "Latch: swallow and spit": {
+   "from": 3,
+   "power": 0,
+   "does": "Whatever Latch SWALLOWS he can spit back once, as fast as a cannonball, and it comes out unharmed. Whatever he CHEWS is gone. He needs a moment to build up. He is about knee height, hops, bites when nervous, and is brave when friends are in danger."
+  }
+ },
  "facts": [
   "Levi is a delivery boy who tells the story. He is not a trained fighter.",
   "His mum fell asleep 40 days before episode 1 and will not wake. The cure is in the chest at the bottom of the Stack, floor 60.",
@@ -93,7 +111,22 @@
   "Floor 2 is all metal: pipes, gears and clockwork rats, power 60 each. Forty together made one giant of 2,400, beaten by letting go of the ladle onto a copper pipe, not by a swing.",
   "Levi did a delivery round before the Stack. A repair man there told him lightning just wants to go home.",
   "The boy with two swords gets drops constantly and throws them away. In episode 2 it was a pink sock.",
-  "Episode 2 ends on floor 3's stairs with a treasure chest (Latch) that blinks. Always draw Latch with latch() in kit/lib.js."
+  "Episode 2 ends on floor 3's stairs with a treasure chest (Latch) that blinks. Always draw Latch with latch() in kit/lib.js.",
+  "Floor 3 is a storeroom where the furniture is monsters. Levi fought six of them with mum's wooden spoon, which still works but does almost nothing to strong enemies. He keeps it in his coat.",
+  "Latch was the treasure chest from the end of episode 2. People always hit him first and then look inside. Inside him: mostly socks, including the pink one from episode 2. He said his own name.",
+  "Latch now travels with Levi and Nib in every episode.",
+  "Floor 4 is a lake where fighters queue with tickets for one monster every ten minutes. Three of Levi's kills were stolen: by an archer, the boy with two swords, and an old lady with a handbag who got a crown.",
+  "The Grandfather Toad (power 2,000) was soaking wet, so one lightning strike nearly finished him. Levi let him go to save the boy with two swords from his mouth. The toad is alive and still in the lake.",
+  "Lightning goes through everyone touching the target, friends too.",
+  "Floor 5 is a bell tower. Levi hid the last bat in his hat and saved it from 30 fighters. The bat sneezes, holds a leaf like a blanket and still lives there.",
+  "The Night Owl (power 950) flies in total silence. The bat told Levi 'left' and he hit her with his eyes shut. She was his 100th kill.",
+  "Nib said the word 'Drop' for the first time in episode 5.",
+  "Floor 6 is a bridge with nothing underneath. Levi lost to Rook there in four seconds. Rook leaned out of the big swing, was already standing where Levi would land, swapped everything round, then tapped his forehead with one finger. He never put his sandwich down.",
+  "Rook (power 31,000) gave the ladle back handle first and said 'It's a good ladle'. Nobody had ever said that before. He said: you swing it like you're angry with it.",
+  "Levi's goal: next time he will last five seconds against Rook.",
+  "Floor 7 'the mine' was one huge monster's mouth. Its teeth were little monsters with faces; Levi knocked out 63 of them. The big swing only tasted like a mint to it.",
+  "They escaped by making it sneeze: Latch swallowed about a hundred years of dust and spat it at the back of its nose. Levi got the idea from the bat's sneeze in episode 5.",
+  "Episode 7 ends with them landing in soft grass by a tiny girl with flowers in her hair (Mab, not named yet). Nib says 'Don't say it', Levi says 'Sweet', and everything goes very quiet."
  ],
  "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly.",
  "log": [
@@ -127,6 +160,87 @@
    "drops": [],
    "gear_on": [
     "Thunder Ladle"
+   ]
+  },
+  {
+   "ep": 3,
+   "power_start": 843,
+   "power_end": 843,
+   "counter_start": 91,
+   "counter_end": 98,
+   "kills": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "drops": [],
+   "gear_on": [
+    "Thunder Ladle"
+   ]
+  },
+  {
+   "ep": 4,
+   "power_start": 843,
+   "power_end": 843,
+   "counter_start": 98,
+   "counter_end": 99,
+   "kills": [
+    1
+   ],
+   "drops": [],
+   "gear_on": [
+    "Thunder Ladle"
+   ]
+  },
+  {
+   "ep": 5,
+   "power_start": 843,
+   "power_end": 1050,
+   "counter_start": 99,
+   "counter_end": 0,
+   "kills": [
+    1
+   ],
+   "drops": [
+    "Bat Boots"
+   ],
+   "gear_on": [
+    "Thunder Ladle",
+    "Bat Boots"
+   ]
+  },
+  {
+   "ep": 6,
+   "power_start": 1050,
+   "power_end": 1050,
+   "counter_start": 0,
+   "counter_end": 5,
+   "kills": [
+    5
+   ],
+   "drops": [],
+   "gear_on": [
+    "Thunder Ladle",
+    "Bat Boots"
+   ]
+  },
+  {
+   "ep": 7,
+   "power_start": 1050,
+   "power_end": 1050,
+   "counter_start": 5,
+   "counter_end": 68,
+   "kills": [
+    63
+   ],
+   "drops": [],
+   "gear_on": [
+    "Thunder Ladle",
+    "Bat Boots"
    ]
   }
  ]
