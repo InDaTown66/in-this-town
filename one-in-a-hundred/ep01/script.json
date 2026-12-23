@@ -67,9 +67,15 @@
 0.35
 ],
 [
-"b1",
+"b1x",
 "T",
 "That's Nib. He's my test result.",
+null
+],
+[
+"b1",
+"L",
+"I'm Levi. That angry paper bird is Nib. He's my test result.",
 0.18
 ],
 [
@@ -142,13 +148,13 @@
 "g3",
 "T",
 "Slime fifty. My spoon cracked.",
-0.16
+0.3
 ],
 [
 "g4",
 "T",
 "Slime eighty. It started raining. We were indoors.",
-0.25
+null
 ],
 [
 "g5",
@@ -244,13 +250,13 @@
 "e1",
 "T",
 "Plus eight hundred and forty power. My hair stood up. My hat stood up.",
-0.12
+0.45
 ],
 [
 "e2",
 "T",
 "Somewhere, a goose felt threatened.",
-0.5
+null
 ],
 [
 "q1",
@@ -274,7 +280,7 @@
 "r1",
 "T",
 "The boy with two swords ran past me. Then back the other way. Then past me again.",
-0.35
+null
 ],
 [
 "f1",

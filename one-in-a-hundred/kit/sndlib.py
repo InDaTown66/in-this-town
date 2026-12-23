@@ -58,8 +58,8 @@ def wood(a,g):
     q=q_(.6);put(r.randn(len(q))*np.exp(-q*40)+bp(r.randn(len(q)),200,2500)*np.exp(-q*9)*1.4,a,g);put(boom(80,.4,10),a,g)
 def finish():
     ir=r.randn(int(S*1.1),2)*np.exp(-np.arange(int(S*1.1))/S*5)[:,None];ir/=np.sqrt((ir**2).sum(0));wet=np.stack([fftconvolve(fx[:,c],ir[:,c])[:N] for c in(0,1)],1)
-    v,sr=sf.read('voice.wav');assert sr==S;V=np.zeros(N);V[:min(N,len(v))]=v[:N];V=sosfilt(butter(2,85,'high',fs=S,output='sos'),V);V/=np.percentile(abs(V),99.95);V=np.tanh(V*.95)*.9
+    v,sr=sf.read('voice.wav');assert sr==S;V=np.zeros(N);V[:min(N,len(v))]=v[:N];V=sosfilt(butter(2,85,'high',fs=S,output='sos'),V);V=V+.35*sosfilt(butter(1,[2200,6500],'band',fs=S,output='sos'),V);V/=np.percentile(abs(V),99.97);V=np.clip(V*.86,-.97,.97)
     env=np.clip(sosfilt(butter(1,5,fs=S,output='sos'),(abs(V)>.02).astype(float))*1.6,0,1)
-    F1=np.tanh((fx+.14*wet))*.62*(1-.42*env)[:,None];M1=np.tanh(mu*1.1)*.43*(1-.50*env)[:,None];m=V[:,None]*.95+F1+M1
+    F1=np.tanh((fx+.14*wet))*.56*(1-.60*env)[:,None];M1=np.tanh(mu*1.1)*.40*(1-.55*env)[:,None];m=V[:,None]*.95+F1+M1
     m*=np.interp(t,[0,D-.35,D-.02],[1,1,0])[:,None];m/=max(1,abs(m).max()/.98);sf.write('mix.wav',m,S)
     sp=env>.6;db=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-9);print('while speaking: voice',db(V[sp]*.95),'fx',db(F1[sp]),'music',db(M1[sp]))
