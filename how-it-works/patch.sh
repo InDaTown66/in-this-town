@@ -1,0 +1,3 @@
+#!/bin/bash
+# patch.sh ID from to : re-render frames [from,to) and splice them into out.mp4
+cd /home/claude/how/$1; npx --prefix .. esbuild shots.js --bundle --minify --outfile=film.js >/dev/null 2>&1; QUAL=1 node ../run.cjs render $2 $3 fix.mp4 && ffmpeg -y -v error -i out.mp4 -i fix.mp4 -filter_complex "[0:v]trim=end_frame=$2,setpts=PTS-STARTPTS[a];[1:v]setpts=PTS-STARTPTS[b];[0:v]trim=start_frame=$3,setpts=PTS-STARTPTS[c];[a][b][c]concat=n=3:v=1[v]" -map "[v]" -map 0:a -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a copy -movflags +faststart o2.mp4 && mv o2.mp4 out.mp4; ffprobe -v error -show_entries format=duration,size -of csv=p=0 out.mp4
