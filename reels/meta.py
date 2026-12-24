@@ -44,8 +44,8 @@ M={
 'hist22':("The bat people on the moon",24.3,"Bison, one-horned goats and bat people. On the moon. In the newspaper. 🦇\n\nThe Great Moon Hoax of 1835.","#history #strangehistory #moonhoax"),
 'myth23':("The chain made from a cat's footsteps",37.6,"The strongest chain in the world was a ribbon. It cost one god his hand. 🐺\n\nAnd you say his name every single week.","#mythology #norsemythology #fenrir"),
 'hist23':("The fake of the fake",28.5,"A stone giant, a showman, and a copy of a fake. 🗿\n\nThe Cardiff Giant fooled thousands of people in 1869.","#history #strangehistory #cardiffgiant"),
-'myth24':("The woman made of flowers",12.0,"Two wizards made a wife out of flowers. Nobody asked her. 🦉\n\nThis is Blodeuwedd, from the old Welsh stories.","#mythology #welshmythology #blodeuwedd"),
-'hist24':("He tricked France into eating potatoes",30.0,"Want people to try something? Tell them it's guarded. 🥔\n\nParmentier, the man people still thank with potatoes.","#history #strangehistory #potato"),
+'myth24':("The woman made of flowers",17.3,"Two wizards made a wife out of flowers. Nobody asked her. 🦉\n\nThis is Blodeuwedd, from the old Welsh stories.","#mythology #welshmythology #blodeuwedd"),
+'hist24':("He tricked France into eating potatoes",12.0,"Want people to try something? Tell them it's guarded. 🥔\n\nParmentier, the man people still thank with potatoes.","#history #strangehistory #potato"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
