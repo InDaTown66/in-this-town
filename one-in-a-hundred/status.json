@@ -199,5 +199,7 @@
    "post_after": "2026-12-29 14:00"
   }
  ],
- "making": {}
+ "making": {
+  "13": "started 2026-12-24 04:55 (6-hourly maker task)"
+ }
 }
