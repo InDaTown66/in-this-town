@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 10,
+  "after_episode": 12,
   "power": 6200,
   "weapon": "Thunder Ladle (Legendary) + Bat Boots (Epic) + Miner's Lamp Hat (Legendary)",
-  "kills_since_drop": 44,
-  "next_floor": 11
+  "kills_since_drop": 69,
+  "next_floor": 13
  },
  "episodes": [
   {
@@ -169,10 +169,35 @@
     "youtube": null
    },
    "post_after": "2026-12-28 14:00"
+  },
+  {
+   "n": 11,
+   "file": "ep11.mp4",
+   "approved": false,
+   "cover_ms": 68900,
+   "title": "His Legendary weapon lost to something out of a BIN",
+   "instagram_caption": "I own a Legendary weapon. I just lost to something out of a bin. 🧹\n\nOne in a Hundred – Episode 11 of 60\nNever throw your sock on Stan's floor.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   },
+   "post_after": "2026-12-28 20:00"
+  },
+  {
+   "n": 12,
+   "file": "ep12.mp4",
+   "approved": false,
+   "cover_ms": 1000,
+   "title": "This armour HATES people getting in it. So he got in",
+   "instagram_caption": "This suit of armour is trying to kill me. There's nobody inside it. 👻\n\nOne in a Hundred – Episode 12 of 60\nWhat does it hate most? People getting in. So I got in.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   },
+   "post_after": "2026-12-29 14:00"
   }
  ],
- "making": {
-  "11": "started 2026-12-24 02:35",
-  "12": "started 2026-12-24 02:35"
- }
+ "making": {}
 }
