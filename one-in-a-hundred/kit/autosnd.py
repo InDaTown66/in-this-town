@@ -29,9 +29,10 @@ def down(p=1):return slide(1000*p,240*p,.6)
 def ring(p=1):return bell(880*p,1.6,2.4)
 def gong(p=1):return bell(150*p,2.8,1.3)*1.5
 def splash_(p=1):return splash(.9)
+def buzz_(p=1):t=q_(1.3);f=190*p*(1+.06*np.sin(2*np.pi*5*t));return np.tanh(2*np.sin(2*np.pi*np.cumsum(f)/S))*np.sin(np.pi*t/1.3)**.6*(.7+.3*np.sin(2*np.pi*23*t))*.5
 F_=dict(clank=clank,zap=zap,thunder=thunder,growl=growl,screech=screech,knock=knock,crash=crash,gulp=gulp,boing=boing,crowd=crowd,wind=wind,squeak=squeak,sneeze=sneeze,rumble=rumble,crunch=crunch,up=up,down=down,ring=ring,gong=gong,splash=splash_,
- boom=lambda p=1:boom(42*p,1.2,4),thud=lambda p=1:boom(80*p,.4,11),pop=lambda p=1:pop(520*p),whoosh=lambda p=1:whoosh(.3),tick=lambda p=1:tick(),squish=lambda p=1:squish(p),bonk=lambda p=1:bonk(),honk=None)
-G_=dict(thunder=1.1,boom=1.1,clank=.5,ring=.16,gong=.5,up=.14,down=.14,squeak=.14,crowd=.5,wind=.4,screech=.35,tick=.35,pop=.4,whoosh=.35,knock=.7,crash=.9,growl=.6,rumble=.7,zap=.4)
+ boom=lambda p=1:boom(42*p,1.2,4),thud=lambda p=1:boom(80*p,.4,11),pop=lambda p=1:pop(520*p),whoosh=lambda p=1:whoosh(.3),tick=lambda p=1:tick(),squish=lambda p=1:squish(p),bonk=lambda p=1:bonk(),honk=None,heart=lambda p=1:boom(62*p,.45,9),zip=lambda p=1:slide(500*p,1500*p,.22),slither=lambda p=1:wind(p),page=lambda p=1:whoosh(.25),stone=lambda p=1:rumble(p),buzz=lambda p=1:buzz_(p))
+G_=dict(thunder=1.1,boom=1.1,clank=.5,ring=.16,gong=.5,up=.14,down=.14,squeak=.14,crowd=.5,wind=.4,screech=.35,tick=.35,pop=.4,whoosh=.35,knock=.7,crash=.9,growl=.6,rumble=.7,zap=.4,zip=.2,buzz=.22,slither=.5,page=.4,stone=.6,heart=.9)
 for c in E.get('fx',[]):
     a,n,g=c[0],c[1],(c[2] if len(c)>2 and c[2] is not None else 1);p=c[3] if len(c)>3 else 1
     if n=='chime':chime(a,.5*g,p)

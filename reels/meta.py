@@ -18,6 +18,16 @@ M={
 'hist08':("The worst meeting in history",20.6,"A king called an important meeting. The floor had other ideas. 🚽\n\nThis really happened in Erfurt in 1184.","#history #strangehistory #medieval"),
 'hist09':("The 11 days that never happened",9.6,"Britain went to bed on 2 September and woke up on the 14th. 📅\n\nIt's still why the UK tax year ends on 5 April.","#history #strangehistory #ukhistory"),
 'hist10':("The great London beer flood",3.0,"In 1814, a wave of beer swept through London. 🌊\n\nEight people died, and the brewery never had to pay their families a penny.","#history #strangehistory #londonhistory"),
+'myth11':("Thor in a wedding dress",26.5,"Thor lost his hammer. The plan to get it back involved a veil. 👰🔨\n\nThis one is from an old Norse poem, and it's real.","#mythology #norsemythology #thor"),
+'myth12':("She told the truth and nobody believed her",1.2,"Cassandra could see the future. The curse was that nobody would ever listen. 👁️\n\nShe even warned them about the horse.","#mythology #greekmythology #cassandra"),
+'myth13':("The spider who bought every story",12.9,"The price was a python, a leopard and a swarm of hornets. Anansi is a spider. 🕷️\n\nA story from the Akan people of West Africa.","#mythology #anansi #africanmythology"),
+'myth14':("The monster that ate your heart",37.0,"In ancient Egypt, dying wasn't the scary part. The scales were. ⚖️\n\nSo they were buried with a spell, just in case.","#mythology #egyptianmythology #anubis"),
+'myth15':("Echo and Narcissus",42.5,"He'd live a long life, as long as he never knew himself. 🌼\n\nListen to the very end.","#mythology #greekmythology #narcissus"),
+'hist11':("The bear who joined the army",26.0,"He had a rank, a number and his own paybook. He was also a bear. 🐻\n\nWojtek ended up as a corporal.","#history #strangehistory #ww2"),
+'hist12':("The man who sold the Eiffel Tower twice",6.5,"He didn't own it. That didn't stop him selling it. Twice. 🗼\n\nVictor Lustig, 1925.","#history #strangehistory #paris"),
+'hist13':("The day it rained meat",1.6,"In 1876 it rained meat in Kentucky, and two men decided to taste it. 🥩\n\nThe best explanation makes it so much worse.","#history #strangehistory #kentucky"),
+'hist14':("The Great Stink of London",6.0,"In 1858, London smelled so bad that it changed the law. 🤢\n\nAnd it saved thousands of lives by accident.","#history #strangehistory #londonhistory"),
+'hist15':("The chicken that lived without a head",16.8,"Mike lost his head in 1945. Then he went on tour. 🐔\n\nTrue story, and his town still throws him a party.","#history #strangehistory #mikethechicken"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
