@@ -1,0 +1,38 @@
+{
+ "accounts": {
+  "myths": {
+   "instagram_name": "mythofactical",
+   "instagram_id": "17841438332790620"
+  },
+  "history": {
+   "instagram_name": null,
+   "instagram_id": null,
+   "note": "Not connected yet. Only the user can say which account this is."
+  }
+ },
+ "library": "fedc2388-396d-43d5-bddf-60d61b0d5966",
+ "reels": [
+  {
+   "id": "myth01",
+   "account": "myths",
+   "title": "Medusa wasn't born a monster",
+   "file": "reels/myth01.mp4",
+   "rev": 1,
+   "cover_ms": 19900,
+   "post_after": "2026-12-24 12:00",
+   "caption": "Medusa wasn't born a monster. 🐍\n\nAt least, not in Ovid's version. And the Greeks put her face on their shields for a reason.\n\nFollow for a new myth every day.\n\n#mythology #greekmythology #medusa #myths #storytime",
+   "posted": null
+  },
+  {
+   "id": "hist01",
+   "account": "history",
+   "title": "The city that couldn't stop dancing",
+   "file": "reels/hist01.mp4",
+   "rev": 1,
+   "cover_ms": 5000,
+   "post_after": null,
+   "caption": "In 1518, a city tried to cure a dancing plague with more dancing. 💃\n\nNobody knows for certain why it started.\n\nFollow for a new strange true story every day.\n\n#history #strangehistory #dancingplague #medieval #storytime",
+   "posted": null
+  }
+ ]
+}

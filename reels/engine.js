@@ -1,0 +1,18 @@
+const W=1080,H=1920,PI=Math.PI,TAU=PI*2,{sin,cos,abs,min,max,floor,atan2,hypot,pow,exp}=Math;
+const cv=document.createElement('canvas');cv.width=W;cv.height=H;let X=cv.getContext('2d');X.lineJoin=X.lineCap='round';
+const cl=(x,a=0,b=1)=>min(b,max(a,x)),mix=(a,b,u)=>a+(b-a)*u,ss=(a,b,t)=>{const u=cl((t-a)/(b-a));return u*u*(3-2*u)},out=u=>1-pow(1-cl(u),3),back=u=>{u=cl(u);const c=1.9;return 1+(c+1)*pow(u-1,3)+c*pow(u-1,2)};
+const rnd=i=>{const x=sin(i*127.1+3)*43758.5;return x-floor(x)};
+const at=(x,y,s,f,r=0)=>{X.save();X.translate(x,y);if(r)X.rotate(r);X.scale(s,abs(s));f();X.restore()};
+const flip=f=>{X.save();X.scale(-1,1);f();X.restore()};
+const F=(d,c)=>{X.fillStyle=c;X.fill(typeof d=='string'?new Path2D(d):d)},L=(d,c,w=6)=>{X.strokeStyle=c;X.lineWidth=w;X.stroke(typeof d=='string'?new Path2D(d):d)};
+const O=(x,y,a,b,c,r=0)=>{X.beginPath();X.ellipse(x,y,a,b,r,0,TAU);X.fillStyle=c;X.fill()},OL=(x,y,a,b,c,w=6,r=0,s=0,e=TAU)=>{X.beginPath();X.ellipse(x,y,a,b,r,s,e);X.strokeStyle=c;X.lineWidth=w;X.stroke()};
+const R=(x,y,w,h,c)=>{X.fillStyle=c;X.fillRect(x,y,w,h)};
+const line=(pts,c,w)=>{X.beginPath();pts.forEach((p,i)=>i?X.lineTo(...p):X.moveTo(...p));X.strokeStyle=c;X.lineWidth=w;X.stroke()};
+const curve=(pts,c,w)=>{X.beginPath();X.moveTo(...pts[0]);for(let i=1;i<pts.length-1;i++)X.quadraticCurveTo(...pts[i],(pts[i][0]+pts[i+1][0])/2,(pts[i][1]+pts[i+1][1])/2);X.lineTo(...pts[pts.length-1]);X.strokeStyle=c;X.lineWidth=w;X.stroke()};
+const T=(s,x,y,z,c,f=FONT,st=0,sc,al='center')=>{X.font=`${f[0]=="\""?"bold ":""}${z}px ${f}`;X.textAlign=al;X.textBaseline='middle';if(st){X.strokeStyle=sc;X.lineWidth=st;X.strokeText(s,x,y)}X.fillStyle=c;X.fillText(s,x,y)};
+const A={},Z={};J.lines.forEach(l=>{A[l.id]=l.s;Z[l.id]=l.e});
+const WD=(id,k)=>J.lines.find(l=>l.id==id).words[k][1];
+const mk=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;return c};
+const layer=f=>{const c=mk(),k=X;X=c.getContext('2d');X.lineJoin=X.lineCap='round';f();X=k;return c};
+let shake=0,TT=0;
+const CAPS=[];J.lines.forEach(l=>{let g=[];l.words.forEach((w,i)=>{g.push(w);const s=g.map(x=>x[0]).join(' ');if(/[,.]$/.test(w[0])||s.length>15||i==l.words.length-1){CAPS.push({t:s.replace(/[,.]+$/,''),s:g[0][1],e:l.e});g=[]}})});CAPS.forEach((c,i)=>{const n=CAPS[i+1];c.e=min(c.e+.12,n?n.s:99)});
