@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 14,
-  "power": 7840,
-  "weapon": "Thunder Ladle (Legendary) + Bat Boots (Epic) + Miner's Lamp Hat (Legendary) + Rabbit Gloves (Epic)",
-  "kills_since_drop": 8,
-  "next_floor": 15
+  "after_episode": 20,
+  "power": 48000,
+  "weapon": "Anchor of the Sky (Legendary) + Bat Boots (Epic) + Miner's Lamp Hat (Legendary) + Rabbit Gloves (Epic) + Champion's Coat (Legendary)",
+  "kills_since_drop": 5,
+  "next_floor": 21
  },
  "episodes": [
   {
@@ -225,14 +225,91 @@
     "youtube": null
    },
    "post_after": "2026-12-30 20:00"
+  },
+  {
+   "n": 15,
+   "file": "ep15.mp4",
+   "approved": false,
+   "title": "One touch and he BREAKS. Nobody can touch him",
+   "cover_ms": 1500,
+   "instagram_caption": "He's made of glass. One touch and he breaks. I've been trying for an hour. 🥛\n\nOne in a Hundred – Episode 15 of 60\nYou can dodge a ladle. You can't dodge a noise.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   },
+   "post_after": "2026-12-31 14:00"
+  },
+  {
+   "n": 16,
+   "file": "ep16.mp4",
+   "approved": false,
+   "title": "Two of them. ONE life. They keep passing it",
+   "cover_ms": 2000,
+   "instagram_caption": "There are two of them, and they share one life. They keep throwing it to each other. 🔥\n\nOne in a Hundred – Episode 16 of 60\nThen something falls out of the sky.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   },
+   "post_after": "2026-12-31 20:00"
+  },
+  {
+   "n": 17,
+   "file": "ep17.mp4",
+   "approved": false,
+   "title": "Best weapon on the floor. NOBODY can lift it",
+   "cover_ms": 2300,
+   "instagram_caption": "I own the best weapon on this floor. Nobody can pick it up. Including me. ⚓\n\nOne in a Hundred – Episode 17 of 60\nNever sneeze on Mab's flowers.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   },
+   "post_after": "2027-01-01 14:00"
+  },
+  {
+   "n": 18,
+   "file": "ep18.mp4",
+   "approved": false,
+   "title": "He's losing to NOBODY",
+   "cover_ms": 5400,
+   "instagram_caption": "I'm in the semi-final. There's nobody in the other corner. And nobody is winning. 🗡️\n\nOne in a Hundred – Episode 18 of 60\nA sword that fights without its owner.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   },
+   "post_after": "2027-01-01 20:00"
+  },
+  {
+   "n": 19,
+   "file": "ep19.mp4",
+   "approved": false,
+   "title": "Last time he lost in 4 seconds. This is the rematch",
+   "cover_ms": 1500,
+   "instagram_caption": "Last time I fought this man, I lost in four seconds. This time we brought a clock. ⏱️\n\nOne in a Hundred – Episode 19 of 60\nAll I wanted was five.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   },
+   "post_after": "2027-01-02 14:00"
+  },
+  {
+   "n": 20,
+   "file": "ep20.mp4",
+   "approved": false,
+   "title": "The champion is wearing HIS stuff",
+   "cover_ms": 2500,
+   "instagram_caption": "The Arena champion has got my hat. And my gloves. And he's just noticed my boots. 👀\n\nOne in a Hundred – Episode 20 of 60\nDelivery for Margaret!\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   },
+   "post_after": "2027-01-02 20:00"
   }
  ],
- "making": {
-  "15": "2026-12-24T10:30 main chat (user asked for 15-20)",
-  "16": "2026-12-24T10:30 main chat (user asked for 15-20)",
-  "17": "2026-12-24T10:30 main chat (user asked for 15-20)",
-  "18": "2026-12-24T10:30 main chat (user asked for 15-20)",
-  "19": "2026-12-24T10:30 main chat (user asked for 15-20)",
-  "20": "2026-12-24T10:30 main chat (user asked for 15-20)"
- }
+ "making": {}
 }
