@@ -28,6 +28,12 @@ M={
 'hist13':("The day it rained meat",1.6,"In 1876 it rained meat in Kentucky, and two men decided to taste it. 🥩\n\nThe best explanation makes it so much worse.","#history #strangehistory #kentucky"),
 'hist14':("The Great Stink of London",6.0,"In 1858, London smelled so bad that it changed the law. 🤢\n\nAnd it saved thousands of lives by accident.","#history #strangehistory #londonhistory"),
 'hist15':("The chicken that lived without a head",16.8,"Mike lost his head in 1945. Then he went on tour. 🐔\n\nTrue story, and his town still throws him a party.","#history #strangehistory #mikethechicken"),
+'myth16':("Humanity was once saved by beer",13.0,"Sekhmet wouldn't stop. So Ra gave her a drink. 🍺\n\nOne of the strangest stories from ancient Egypt.","#mythology #egyptianmythology #ancientegypt"),
+'myth17':("He beat up the sun for being too fast",40.0,"The days were too short, so Maui went and had a word with the sun. ☀️\n\nA story told across the Pacific.","#mythology #maui #polynesianmythology"),
+'myth18':("Why spiders are called arachnids",52.5,"She beat a goddess at weaving. It did not end well. 🕷️\n\nBe nice to the one in your ceiling.","#mythology #greekmythology #arachne"),
+'hist16':("The worst marathon ever run",45.0,"Rat poison, rotten apples, wild dogs and a car. 🏃\n\nThe 1904 Olympic marathon. Fourth place had a nap.","#history #strangehistory #olympics"),
+'hist17':("When you could post a baby",2.0,"In 1913, people posted their children. With stamps. 📮\n\nIt was cheaper than the train.","#history #strangehistory #1910s"),
+'hist18':("She was on all three ships",6.4,"The Olympic. The Titanic. The Britannic. Violet Jessop was on every one. 🚢\n\nThen she went back to work.","#history #strangehistory #titanic"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
