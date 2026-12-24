@@ -1,0 +1,7 @@
+# How it works (24 December 2026)
+A new series the user asked for: 3D cartoons that explain everyday things. Host: Squint, a magnifying glass with one big eye. NO Instagram account yet: never post these to any account. No scheduled task makes or posts them.
+Library page: tab "how", ids how01, how02... The user asked for ONE test video first (how01, microwave door), then up to 20 in total ONCE HE APPROVES THE STYLE. Do not make how02 onwards before he says yes (a "yes" on how01 in `reviews`, or in chat).
+
+Setup: run reels/setup.sh, make /home/claude/how, copy this folder in, `npm i three esbuild`, `ln -s <clone>/one-in-a-hundred/kit kit`.
+Steps: check facts in proper sources; record (voice Asher UaYTS0wayjmO9KD1LR4R, eleven_v4, 1 take, about 630 credits for 78 s); transcribe (free); `python3 mk.py howNN result.json` inside /home/claude/reels, copy the folder over; write shots.js (copy how01); `./pv.sh howNN [times]` makes a preview sheet; `./render.sh howNN` in the background, about 11 minutes; then ../kit/check_words.py; reels/library_copy.sh for the page copy.
+Look: one flat bright colour behind each scene, glossy toy models, a new shot every 2 to 6 seconds, white pill labels, captions in Poppins with key words yellow, 70 to 85 seconds. `z` on a shot pulls the camera back (default 1.2): keep whole objects in frame. Word numbers count from 0; an index past the end stops the build. Our own characters only: do not copy Ricks Clips, Zack D Films or any other channel.
