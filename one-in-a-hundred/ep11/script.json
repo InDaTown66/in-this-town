@@ -1,0 +1,280 @@
+{
+"lines": [
+[
+"h1",
+"T",
+"I own a Legendary weapon. And I just lost to something out of a bin.",
+0.3
+],
+[
+"h2",
+"T",
+"Let me explain.",
+1.0
+],
+[
+"n1",
+"T",
+"Floor eleven is called the Arena. Flags. Trumpets. Proper fighters.",
+0.3
+],
+[
+"n2",
+"T",
+"And a man called Stan, with a broom. He's the cleaner.",
+0.4
+],
+[
+"n3",
+"F",
+"Mind your feet, son. It's wet.",
+0.6
+],
+[
+"n4",
+"T",
+"He was sweeping up swords. Real ones. People up here just drop them, when they get a better one.",
+0.4
+],
+[
+"n5",
+"T",
+"One had fallen out of the bin. Grey. Plain. A bit bent. I said, who would want that?",
+0.3
+],
+[
+"n6",
+"F",
+"That's a common, that is. Power, four thousand.",
+0.4
+],
+[
+"n7",
+"T",
+"My ladle is Legendary. Power, eight hundred and forty.",
+0.5
+],
+[
+"n8",
+"N",
+"Oh dear.",
+1.0
+],
+[
+"b1",
+"T",
+"Here's what nobody tells you. Loot is only ever as good as the thing that dropped it.",
+0.3
+],
+[
+"b2",
+"T",
+"My ladle came out of a slime. It's the best thing any slime has ever made. And it is still, slime.",
+0.5
+],
+[
+"b3",
+"F",
+"Best biscuit in the world, that. Still not a house.",
+1.1
+],
+[
+"f1",
+"T",
+"Then a bell rang. And the practice dummies woke up.",
+0.3
+],
+[
+"f2",
+"T",
+"Straw men, with swords out of the same bin. Power, three thousand each.",
+0.4
+],
+[
+"f3",
+"T",
+"So I did the big swing. And he just put his sword in the way.",
+0.5
+],
+[
+"f4",
+"T",
+"Ding.",
+0.8
+],
+[
+"f5",
+"T",
+"That was my ladle. Leaving.",
+0.5
+],
+[
+"f6",
+"N",
+"It's in the ceiling.",
+0.8
+],
+[
+"f7",
+"T",
+"Then he hit me, with the flat bit. I went through a sausage stall.",
+0.5
+],
+[
+"f8",
+"C",
+"I love it here.",
+1.0
+],
+[
+"m1",
+"T",
+"Mab said she could fix my back. But I had to say it.",
+0.3
+],
+[
+"m2",
+"M",
+"You have to say it.",
+0.4
+],
+[
+"m3",
+"T",
+"You're very small.",
+0.9
+],
+[
+"m4",
+"T",
+"Much better, thank you.",
+1.0
+],
+[
+"c1",
+"F",
+"Here. Borrow that one. Bins are free.",
+0.4
+],
+[
+"c2",
+"T",
+"I'd never held a proper sword. It didn't hum. It didn't bite me. It just, cut.",
+0.6
+],
+[
+"c3",
+"T",
+"One. Two. Three.",
+1.0
+],
+[
+"c4",
+"N",
+"Forty-seven. No drop.",
+0.5
+],
+[
+"c5",
+"T",
+"It was so easy. That's what made me feel sick.",
+1.0
+],
+[
+"d1",
+"T",
+"I asked if I could keep it.",
+0.3
+],
+[
+"d2",
+"F",
+"Can't, son. Arena swords stay in the Arena. Take one out the door, it's dust.",
+0.4
+],
+[
+"d3",
+"T",
+"I tried it. It's dust.",
+1.0
+],
+[
+"s1",
+"T",
+"Then a big man in gold threw his sock on Stan's clean floor. Power, nineteen thousand.",
+0.3
+],
+[
+"s2",
+"F",
+"Pick that up.",
+0.5
+],
+[
+"s3",
+"T",
+"The big man laughed.",
+0.7
+],
+[
+"s4",
+"T",
+"I didn't see what happened next. Nobody did. I just heard the broom.",
+1.1
+],
+[
+"s5",
+"T",
+"He's in the bin now.",
+0.6
+],
+[
+"s6",
+"F",
+"Power's just a number, son. I've got a broom.",
+0.9
+],
+[
+"g1",
+"T",
+"He got my ladle down, with the handle. He even gave it a polish.",
+0.4
+],
+[
+"g2",
+"F",
+"It's a good ladle. It's just been doing a sword's job.",
+0.6
+],
+[
+"g3",
+"T",
+"So how do I get something better?",
+0.4
+],
+[
+"g4",
+"F",
+"Hit something better.",
+1.0
+],
+[
+"e1",
+"T",
+"So we went down to floor twelve. There was a suit of armour, by the door.",
+0.4
+],
+[
+"e2",
+"T",
+"I lifted up the lid, to say hello.",
+0.7
+],
+[
+"e3",
+"T",
+"There was nobody in it.",
+3.4
+]
+]
+}

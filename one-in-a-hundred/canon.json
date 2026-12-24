@@ -45,6 +45,16 @@
    "name": "Penny (shopkeeper)",
    "id": "aAsWcN5jdLdiYG7Hq0YL",
    "how": "posh, polite, smooth old lady. Always selling. Never raises her voice. From episode 9."
+  },
+  "F": {
+   "name": "Stan (the cleaner)",
+   "id": "jAW0IMxOTz75sgLAYWp6",
+   "how": "old, gravelly, British, calm and kind. Never in a hurry. From episode 11."
+  },
+  "G": {
+   "name": "The empty armour",
+   "id": "vfaqCOvlrKi4Zp7C2IAm",
+   "how": "deep, hollow, slow. Only ever says a few words: 'No. Passengers.' From episode 12."
   }
  },
  "guest_letters": "E F G H for one-episode characters. Add them here with a voice id the first time they speak, and keep that voice for ever.",
@@ -59,7 +69,8 @@
   "The last bat": "batty() in kit/more.js, with its leaf blanket.",
   "Penny": "penny() in kit/more.js. Tall thin old lady, grey bun with a pen through it, half-moon glasses, pearls, dark green dress. Shopkeeper on floor 9.",
   "Mr Tender on coins": "coinface() in kit/more.js. Every coin in the Stack has his face, eyes shut and no smile until he is listening.",
-  "The cleaner": "cleaner() in kit/more.js. Old man on floor 11, flat cap, grey moustache, blue overalls, big broom. Power 11,000."
+  "The cleaner": "cleaner() in kit/more.js. His name is Stan. Old man on floor 11, flat cap, grey moustache, blue overalls, big broom. Power 11,000.",
+  "The empty armour": "suit() in kit/more.js, made of the 22 bits in SP. Grey steel, red plume, black inside, two red lights for eyes. Gold when full of lightning. Floors 11 and 12, power 8,000."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -165,9 +176,17 @@
   "Nib made Mab angry on purpose by saying 'You're adorable.' Mab punched the shaft wall, which mended every crack, so the Mine Mother had nothing to hold and fell. Levi used both jumps and hit her in mid-air.",
   "Levi landed in about four hundred hats. The lamps went out one by one, 'like everybody was finally going home'.",
   "Latch fell and Levi caught him: 'I do not drop parcels.'",
-  "Episode 10 ends at the door of floor 11, in a grand hall with red and blue flags, where the cleaner (power 11,000) is sweeping. Levi has 6,200 and thought he was one of the strong ones."
+  "Episode 10 ends at the door of floor 11, in a grand hall with red and blue flags, where the cleaner (power 11,000) is sweeping. Levi has 6,200 and thought he was one of the strong ones.",
+  "Floor 11 is the Arena. Fighters drop old swords on the floor and Stan the cleaner sweeps them up. A plain, bent, common sword from his bin has power 4,000; the Legendary ladle is 840, because loot is only as good as the thing that dropped it.",
+  "The practice dummies on floor 11 (power 3,000 each) knocked the ladle out of Levi's hands with a bin sword. Levi borrowed a bin sword and beat three of them in three swings. It was so easy he felt sick.",
+  "Arena swords turn to dust if they leave the Arena, so Levi could not keep it.",
+  "Stan (power 11,000) put a man of power 19,000 in the bin with one move of his broom, for dropping a sock. 'Power's just a number, son. I've got a broom.' He got the ladle out of the ceiling and polished it. He is the second person to say it's a good ladle. 'It's just been doing a sword's job.' His advice: hit something better.",
+  "Mab can be made to heal by asking her nicely and then insulting her: Levi said 'You're very small.'",
+  "The empty armour (power 8,000) hates people getting in it. It says 'No. Passengers.' It was only held up by the dark inside it. Levi climbed in, got scared, his lamp lit up, and it fell into 22 bits, which grew legs. They were still charged, so the ladle pulled them all in; he used both jumps and smashed them on the floor: 22 kills at once.",
+  "Inside its helmet are the names of everyone who ever wore it, about a hundred, each marked SOLD. The last line had an L on it. Levi left the helmet on floor 12.",
+  "Episode 12 ends at the door of floor 13. The sign says GOOD LUCK with GOOD crossed out."
  ],
- "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly.",
+ "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills needed for the Rabbit Gloves.",
  "log": [
   {
    "ep": 1,
@@ -342,6 +361,40 @@
     "Bat Boots",
     "Miner's Lamp Hat"
    ]
+  },
+  {
+   "ep": 11,
+   "counter_start": 44,
+   "counter_end": 47,
+   "kills": [
+    1,
+    1,
+    1
+   ],
+   "drops": [],
+   "gear_on": [
+    "Thunder Ladle",
+    "Bat Boots",
+    "Miner's Lamp Hat"
+   ],
+   "power_start": 6200,
+   "power_end": 6200
+  },
+  {
+   "ep": 12,
+   "counter_start": 47,
+   "counter_end": 69,
+   "kills": [
+    22
+   ],
+   "drops": [],
+   "gear_on": [
+    "Thunder Ladle",
+    "Bat Boots",
+    "Miner's Lamp Hat"
+   ],
+   "power_start": 6200,
+   "power_end": 6200
   }
  ]
 }

@@ -83,4 +83,28 @@ const penny=(o={})=>{const{e='smile',lx=0,al=[-150,-150,-120,-20],ar=[150,-150,1
  limb([74,-290],[ar[0],ar[1]],[ar[2],ar[3]],34,'#2f5a4c');el(ar[2],ar[3]+4,22,20,sk,7);X.restore()};
 //@cleaner
 // the cleaner on floor 11, power 11,000. Old, calm, grey moustache, flat cap, blue overalls, big broom.
-const cleaner=(t,o={})=>{const s=o.sweep===0?0:sin(t*3.4);guy({coat:'#4f6f9f',cd:'#3b557d',pants:'#4f6f9f',hs:'bald',skin:'#d9a27a',e:o.e||'smug',al:[-90,-190,30+30*s,-170],ar:[130,-180,70+46*s,-110],...o});P('M-108 -374 Q-104 -452 0 -454 Q104 -452 106 -378 L150 -366 Q140 -350 100 -354 Q0 -384 -106 -358Z','#6a6f80',9);P('M-44 -300 Q-20 -322 2 -306 Q24 -322 50 -300 Q24 -284 2 -296 Q-20 -284 -44 -300Z','#d9d5de',7);X.save();X.translate(50+38*s,-140);X.rotate(-.12-.16*s);limb([0,-120],[0,-20],[0,120],13,'#c79a5a');P('M-26 116 L26 116 L64 190 L-64 190Z','#e8c25a',8);for(let i=-2;i<3;i++)P(`M${i*14} 122 L${i*24} 186`,null,4);X.restore();el(70+46*s,-104,19,19,'#d9a27a',7)};
+const cleaner=(t,o={})=>{const s=o.sweep===0?0:sin(t*3.4);guy({coat:'#4f6f9f',cd:'#3b557d',pants:'#4f6f9f',hs:'bald',skin:'#d9a27a',e:o.e||'smug',al:[-90,-190,30+30*s,-170],ar:[130,-180,70+46*s,-110],...o});P('M-108 -374 Q-104 -452 0 -454 Q104 -452 106 -378 L150 -366 Q140 -350 100 -354 Q0 -384 -106 -358Z','#6a6f80',9);const m=envAt('F',TT);if(m>.08)mouth(2,-286,m,.9);P(`M-44 ${-300-5*m} Q-20 ${-322-5*m} 2 ${-306-5*m} Q24 ${-322-5*m} 50 ${-300-5*m} Q24 -284 2 -296 Q-20 -284 -44 ${-300-5*m}Z`,'#d9d5de',7);X.save();X.translate(50+38*s,-140);X.rotate(-.12-.16*s);limb([0,-120],[0,-20],[0,120],13,'#c79a5a');P('M-26 116 L26 116 L64 190 L-64 190Z','#e8c25a',8);for(let i=-2;i<3;i++)P(`M${i*14} 122 L${i*24} 186`,null,4);X.restore();el(70+46*s,-104,19,19,'#d9a27a',7)};
+
+//@SP
+// the empty suit of armour, floors 11 and 12, power 8,000. SP = its 22 bits, each drawn round its own middle. suit() puts them together.
+// o.a1/a2 left arm (shoulder, elbow), o.b1/b2 right arm, o.l1/l2 r1/r2 legs, o.vis visor open 0-1, o.ch full of lightning 0-1, o.eye glow in the dark inside, o.nod, o.lean
+const SPc=ch=>ch>.05?['#ffd75a','#c99a2e','#fff3b0']:['#8b94a6','#5d6578','#c3cad6'];
+const SP=[
+ (c,o={})=>{const v=o.vis||0;P('M-78 40 Q-96 -70 -60 -112 Q0 -150 60 -112 Q96 -70 78 40 Q0 66 -78 40Z',c[0],10);P('M-10 -132 Q-60 -210 -120 -170 Q-90 -150 -76 -120 Q-40 -150 -10 -120Z','#8f2a38',8);P('M-62 -34 Q0 -56 62 -34 L58 34 Q0 54 -58 34Z','#120d1c',7);if(o.eye)for(const q of[-1,1])el(q*24,-2,9,11*(o.bl??1),'#ff6f61',0);X.save();X.translate(0,-40);X.scale(1,1-1.75*v);P('M-74 -14 Q0 -44 74 -14 L66 78 Q0 104 -66 78Z',c[0],9);P('M-52 16 L-10 22 M52 16 L10 22',null,13);for(let i=-2;i<3;i++)P(`M${i*18} 52 l0 18`,null,6);X.restore();el(-76,-40,11,11,c[1],6);el(76,-40,11,11,c[1],6)},
+ c=>{P('M-60 -20 Q0 -36 60 -20 L70 22 Q0 40 -70 22Z',c[1],9)},
+ c=>{P('M-100 -70 Q0 -104 100 -70 L88 56 Q0 86 -88 56Z',c[0],11);P('M0 -90 L0 70',null,6);P('M-70 -50 Q-40 -66 -20 -66',null,0);X.strokeStyle=c[2];X.lineWidth=9;X.stroke(new Path2D('M-74 -44 Q-50 -62 -26 -64'))},
+ c=>{for(let i=0;i<3;i++)P(`M${-76+i*4} ${-34+i*24} Q0 ${-18+i*24} ${76-i*4} ${-34+i*24} L${72-i*4} ${-8+i*24} Q0 ${8+i*24} ${-72+i*4} ${-8+i*24}Z`,c[i%2],8)},
+ c=>{rr(-76,-16,152,32,8,'#7a4a36',8);rr(-20,-20,40,40,6,'#ffc94a',7)},
+ c=>{for(let i=-1;i<2;i++)P(`M${i*48-28} -22 L${i*48+28} -22 L${i*52+22} 40 L${i*52-22} 40Z`,c[i?0:1],8)},
+ ...[-1,1].map(q=>c=>{P('M-50 26 Q-56 -44 0 -48 Q56 -44 50 26 Q0 44 -50 26Z',c[0],10);P('M-40 -2 Q0 12 40 -2',null,5)}),
+ ...[-1,1].map(q=>c=>rr(-24,-42,48,84,16,c[1],9)),...[-1,1].map(q=>c=>P('M-28 -44 L28 -44 L22 44 L-22 44Z',c[0],9)),
+ ...[-1,1].map(q=>c=>{P('M-32 -34 L32 -34 L36 14 Q34 44 0 46 Q-34 44 -36 14Z',c[1],9);for(let i=-1;i<2;i++)P(`M${i*18} 10 l0 30`,null,5)}),
+ ...[-1,1].map(q=>c=>P('M-34 -46 L34 -46 L28 46 L-28 46Z',c[0],9)),...[-1,1].map(q=>c=>{el(0,0,36,34,c[1],9);el(0,0,12,12,c[2],5)}),...[-1,1].map(q=>c=>P('M-30 -46 L30 -46 L24 46 L-24 46Z',c[0],9)),
+ ...[-1,1].map(q=>c=>P('M-32 -30 L28 -30 Q34 -4 62 10 L62 32 L-36 32Z',c[1],9))];
+const suit=(t,o={})=>{const c=SPc(o.ch||0),dk='#14101f',R=(x,y,r,f)=>{X.save();X.translate(x,y);X.rotate(r);f();X.restore()},pc=(i,x,y,r=0,q={})=>R(x,y,r,()=>SP[i](c,q)),br=3*sin(t*2);
+ X.save();X.rotate(o.lean||0);
+ for(const[q,a,b,i]of[[-1,o.l1||0,o.l2||0,0],[1,o.r1||0,o.r2||0,1]])R(q*44,-206,a,()=>{limb([0,0],[0,40],[0,84],40,dk);R(0,88,b,()=>{limb([0,0],[0,40],[0,80],36,dk);pc(18+i,0,44);X.save();if(q<0)X.scale(1,1);pc(20+i,4,92);X.restore()});pc(14+i,0,34);pc(16+i,0,88)});
+ limb([0,-480],[0,-340],[0,-210],90,dk);pc(5,0,-196);pc(3,0,-290+br*.4);pc(4,0,-232);
+ X.save();X.translate(0,br);pc(1,0,-466);R(0,-486,(o.nod||0),()=>pc(0,0,-52,0,o));pc(2,0,-388);
+ for(const[q,a,b,i]of[[-1,o.a1??.15,o.a2??-.2,0],[1,o.b1??-.15,o.b2??.2,1]])R(q*112,-430,a,()=>{limb([0,0],[0,40],[0,86],34,dk);R(0,88,b,()=>{limb([0,0],[0,40],[0,90],30,dk);pc(10+i,0,44);pc(12+i,0,112);if(q>0&&o.item)R(0,124,o.ia||0,o.item)});pc(8+i,0,46);pc(6+i,0,0)});X.restore();
+ if(o.ch>.05)for(let i=0;i<5;i++){const a=rnd(Math.floor(t*14)+i*3)*TAU;zz(cos(a)*150,-330+sin(a)*230,t,40,1)}X.restore()};

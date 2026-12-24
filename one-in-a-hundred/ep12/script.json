@@ -1,0 +1,268 @@
+{
+"lines": [
+[
+"h1",
+"T",
+"This suit of armour is trying to kill me. And there's nobody inside it.",
+0.3
+],
+[
+"h2",
+"T",
+"I checked.",
+0.9
+],
+[
+"n1",
+"T",
+"I'd lifted up the lid, to say hello. Hello, I said. To nobody.",
+0.4
+],
+[
+"n2",
+"T",
+"And then nobody punched me.",
+1.0
+],
+[
+"n3",
+"T",
+"Power, eight thousand. And it hates people. Because people keep getting in it.",
+0.4
+],
+[
+"n3b",
+"T",
+"You think armour is something you wear. This one thinks you're something it has to carry.",
+0.6
+],
+[
+"n4",
+"G",
+"No. Passengers.",
+1.0
+],
+[
+"f1",
+"T",
+"Big swing. Lightning. Right on the head.",
+0.4
+],
+[
+"f2",
+"N",
+"It's metal.",
+0.5
+],
+[
+"f3",
+"T",
+"I know it's metal. I knew as soon as I'd done it.",
+0.6
+],
+[
+"f4",
+"T",
+"Metal loves lightning. So now it was glowing. And it was fast.",
+0.4
+],
+[
+"f5",
+"T",
+"It threw me through a door. Then it came and got me. And threw me through a different door.",
+0.5
+],
+[
+"f6",
+"M",
+"Maybe it's just lonely.",
+0.5
+],
+[
+"f7",
+"G",
+"No. Passengers.",
+1.0
+],
+[
+"t1",
+"T",
+"So I had a think. What does it hate, more than anything? People getting in.",
+0.4
+],
+[
+"t2",
+"T",
+"So I got in.",
+1.0
+],
+[
+"t3",
+"G",
+"Get out!",
+0.6
+],
+[
+"t4",
+"T",
+"It's horrible in there. It's dark. And it smells of a hundred other people's feet.",
+0.4
+],
+[
+"t5",
+"T",
+"It tried to punch me. But I was inside. So it was punching itself.",
+0.4
+],
+[
+"t5b",
+"T",
+"Then it tried to pull me out, by the foot. Wrong foot. That was its own.",
+0.5
+],
+[
+"t6",
+"N",
+"I like this one.",
+0.9
+],
+[
+"t7",
+"T",
+"Then it stopped punching. And it started squeezing.",
+0.7
+],
+[
+"t8",
+"T",
+"And that's when I got properly scared.",
+0.5
+],
+[
+"t9",
+"T",
+"Now. What does my hat do, when I'm scared?",
+1.4
+],
+[
+"l1",
+"T",
+"That armour was full of dark. That's all it was. Dark, holding up some metal.",
+0.4
+],
+[
+"l2",
+"T",
+"And I'd just put the light on.",
+1.0
+],
+[
+"k1",
+"T",
+"It fell to bits. Twenty-two bits.",
+0.4
+],
+[
+"k2",
+"T",
+"And then all the bits grew legs. And ran away.",
+0.9
+],
+[
+"k3",
+"T",
+"But they were still full of lightning. And when metal's full of lightning, my ladle pulls.",
+0.4
+],
+[
+"k4",
+"T",
+"One boot. Two gloves. A knee. The other knee. All of it.",
+0.5
+],
+[
+"k5",
+"T",
+"So now I'm holding the heaviest ladle in the world. And I've got two jumps.",
+0.5
+],
+[
+"k6",
+"T",
+"One. Two. And down.",
+1.6
+],
+[
+"k7",
+"N",
+"Twenty-two at once. That's sixty-nine.",
+0.5
+],
+[
+"k8",
+"T",
+"Go on, then.",
+0.5
+],
+[
+"k9",
+"N",
+"No drop.",
+0.8
+],
+[
+"k10",
+"C",
+"Can I have the knees?",
+1.0
+],
+[
+"r1",
+"T",
+"Only the helmet was left. And inside it, somebody had scratched some names.",
+0.4
+],
+[
+"r2",
+"T",
+"Everyone who ever wore it. Ninety, a hundred people. And next to every name, the same word.",
+0.5
+],
+[
+"r3",
+"T",
+"Sold.",
+1.1
+],
+[
+"r4",
+"T",
+"The last line was empty. Nearly empty.",
+0.5
+],
+[
+"r5",
+"T",
+"Somebody had already started writing an L.",
+1.4
+],
+[
+"e1",
+"T",
+"I didn't say anything. I just put it down, and we went downstairs, quite quickly.",
+0.4
+],
+[
+"e2",
+"T",
+"There was a sign on the door of floor thirteen. It said, good luck.",
+0.5
+],
+[
+"e3",
+"T",
+"And somebody had crossed out the good.",
+3.4
+]
+]
+}
