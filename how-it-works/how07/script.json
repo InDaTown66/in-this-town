@@ -1,0 +1,142 @@
+{
+"lines": [
+[
+"1",
+"L",
+"Your bank card has no battery.",
+0.2
+],
+[
+"2",
+"L",
+"So how does it talk to the till?",
+0.42
+],
+[
+"3",
+"L",
+"Let's look inside.",
+0.2
+],
+[
+"4",
+"L",
+"Under the plastic, there's a loop of very thin wire.",
+0.2
+],
+[
+"5",
+"L",
+"And it's joined to a tiny chip.",
+0.42
+],
+[
+"6",
+"L",
+"Right now, the chip is fast asleep.",
+0.2
+],
+[
+"7",
+"L",
+"It has no power at all.",
+0.42
+],
+[
+"8",
+"L",
+"But the card reader is humming.",
+0.2
+],
+[
+"9",
+"L",
+"It makes an invisible magnetic field, that flips back and forth, more than thirteen million times a second.",
+0.2
+],
+[
+"10",
+"L",
+"Bring your card close, and that field washes through the loop.",
+0.2
+],
+[
+"11",
+"L",
+"And that pushes electricity around the wire.",
+0.42
+],
+[
+"12",
+"L",
+"So the card is being powered, by the machine it's paying.",
+0.42
+],
+[
+"13",
+"L",
+"The chip wakes up.",
+0.2
+],
+[
+"14",
+"L",
+"It does some very fast maths, and makes a secret code.",
+0.2
+],
+[
+"15",
+"L",
+"That code only works once.",
+0.2
+],
+[
+"16",
+"L",
+"So if somebody copied it, it would be useless.",
+0.2
+],
+[
+"17",
+"L",
+"The reader sends it off to be checked.",
+0.2
+],
+[
+"18",
+"L",
+"And, beep.",
+0.42
+],
+[
+"19",
+"L",
+"So why do you have to hold it so close?",
+0.2
+],
+[
+"20",
+"L",
+"Because the field fades fast.",
+0.2
+],
+[
+"21",
+"L",
+"Just a few centimetres away, it's too weak to wake the chip.",
+0.42
+],
+[
+"22",
+"L",
+"So it isn't really a tap.",
+0.2
+],
+[
+"23",
+"L",
+"It's a tiny jump start.",
+2.2
+]
+]
+}

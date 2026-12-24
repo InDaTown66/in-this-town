@@ -1,0 +1,148 @@
+{
+"lines": [
+[
+"1",
+"L",
+"If the cable on your lift snapped, would you fall?",
+0.42
+],
+[
+"2",
+"L",
+"Almost certainly not.",
+0.42
+],
+[
+"3",
+"L",
+"Let's climb on top.",
+0.2
+],
+[
+"4",
+"L",
+"First, it isn't one cable.",
+0.2
+],
+[
+"5",
+"L",
+"It's several.",
+0.2
+],
+[
+"6",
+"L",
+"And just one of them could hold the whole lift.",
+0.42
+],
+[
+"7",
+"L",
+"Then there's a secret passenger.",
+0.2
+],
+[
+"8",
+"L",
+"A giant weight, hanging on the other side.",
+0.2
+],
+[
+"9",
+"L",
+"When you go up, it goes down.",
+0.2
+],
+[
+"10",
+"L",
+"So the motor is hardly lifting you at all.",
+0.2
+],
+[
+"11",
+"L",
+"It's more like a seesaw.",
+0.42
+],
+[
+"12",
+"L",
+"But let's say every cable snapped at once.",
+0.42
+],
+[
+"13",
+"L",
+"Watch this little wheel.",
+0.2
+],
+[
+"14",
+"L",
+"It spins as fast as the lift moves.",
+0.2
+],
+[
+"15",
+"L",
+"If it ever spins too fast, its arms fly outwards, and they pull on a brake.",
+0.42
+],
+[
+"16",
+"L",
+"Under the lift, metal jaws clamp onto the rails.",
+0.2
+],
+[
+"17",
+"L",
+"And everything stops.",
+0.42
+],
+[
+"18",
+"L",
+"In 1854, a man called Elisha Otis proved it.",
+0.2
+],
+[
+"19",
+"L",
+"He stood on a platform, high above a crowd, and had the rope cut.",
+0.2
+],
+[
+"20",
+"L",
+"It dropped a tiny bit.",
+0.2
+],
+[
+"21",
+"L",
+"And then it stopped.",
+0.2
+],
+[
+"22",
+"L",
+"People trusted lifts after that.",
+0.2
+],
+[
+"23",
+"L",
+"And that's how we got skyscrapers.",
+0.42
+],
+[
+"24",
+"L",
+"So the scariest part of a lift, is probably the music.",
+2.2
+]
+]
+}
