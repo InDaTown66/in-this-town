@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 21,
+  "after_episode": 22,
   "power": 48000,
   "weapon": "Anchor of the Sky (Legendary) + Bat Boots (Epic) + Miner's Lamp Hat (Legendary) + Rabbit Gloves (Epic) + Champion's Coat (Legendary)",
-  "kills_since_drop": 23,
-  "next_floor": 22
+  "kills_since_drop": 93,
+  "next_floor": 23
  },
  "episodes": [
   {
@@ -322,9 +322,20 @@
     "tiktok": null,
     "youtube": null
    }
+  },
+  {
+   "n": 22,
+   "file": "ep22.mp4",
+   "approved": false,
+   "title": "The only way to hurt this wolf is to let it BITE you",
+   "cover_ms": 6950,
+   "instagram_caption": "He needs a wolf to bite him. On purpose. All of it. 🐺\n\nOne in a Hundred – Episode 22 of 60\nYou can't hit the night. But it can bite you.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
- "making": {
-  "22": "started 24 Dec 16:50 UK"
- }
+ "making": {}
 }

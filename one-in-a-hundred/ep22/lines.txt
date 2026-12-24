@@ -1,0 +1,41 @@
+h1|T|0.4|There's a wolf eating the sky. And the only way to hurt it, is to let it bite me.
+h2|T|0.8|I don't like this floor.
+n1|T|0.5|Floor twenty-two. The stars had gone. The moon had gone. And there were two yellow eyes, as big as doors.
+n2|N|0.5|It's made of night. Power, one hundred and forty thousand.
+n3|T|0.5|Mine's forty-eight. So I thought, I'd better go first.
+f1|T|0.6|I swung the anchor, and it went straight through. It was like hitting a smell.
+f2|T|0.85|So I said, drop.
+g2|T|1.8|And I got a hill.
+f3|T|0.5|You can't hit the night. There's nothing there.
+f4|T|0.7|But it can bite you. My gloves dodged the first bite. Nobody dodged the second.
+f5|T|0.4|And while it was chewing my leg, I hit it on the nose, with my mum's wooden spoon.
+f6|T|0.9|And it said, ow.
+a1|T|0.5|So that's the rule. It's only real while it's biting you.
+a2|M|0.5|Your leg looks bad. But I'm not angry.
+a3|T|1.2|So I touched her flowers.
+a4|T|0.5|My leg was fine. My face was in a tree.
+l1|T|0.5|And I was so scared, my lamp came on. And I saw the wolf properly.
+l2|T|0.6|It wasn't one wolf. It was seventy little ones, all standing very close together.
+l3|N|0.6|It's a pack.
+p1|T|0.6|So I needed seventy wolves to bite me, all at the same time. I've never said that before.
+p2|T|0.4|But I had the coat. If people cheer, nothing can hurt me. And I've got three friends.
+p3|C|0.4|Go on, Levi! Go on!
+p4|M|0.4|You're doing very well!
+p5|N|0.6|Hooray.
+p6|T|0.6|The coat didn't count that one. You've got to mean it.
+d1|T|0.9|So I lay down in the dark. And I shouted, dinner!
+d2|T|0.8|And they all came. They bit my arms. They bit my boots. And it didn't hurt at all!
+d3|T|0.5|Then Latch ran out of breath. And Mab got the hiccups. And the coat went dark.
+d4|T|0.8|And then it hurt.
+d5|T|0.5|And then I heard somebody. Just one. All on his own.
+d6|N|0.4|Come on, Levi. Come on!
+d7|T|1.1|And the coat lit up like the morning.
+k1|T|2.4|I said, drop.
+k2|T|0.5|A whole anchor landed on seventy wolves. And on me. And I didn't feel a thing.
+k3|T|0.8|And the night popped. And all the stars came back.
+k4|N|0.6|Ninety-three. No drop.
+k5|T|0.4|I said, Nib, was that you? Were you cheering?
+k6|N|0.9|No.
+e1|T|0.5|Only seven more to go. And then my hat started to hum.
+e2|T|0.7|And then my coat. And then my anchor. They were all humming the same note.
+e3|N|3.4|Levi. Don't move.
