@@ -55,9 +55,19 @@
    "name": "The empty armour",
    "id": "vfaqCOvlrKi4Zp7C2IAm",
    "how": "deep, hollow, slow. Only ever says a few words: 'No. Passengers.' From episode 12."
+  },
+  "H": {
+   "name": "Bellows (the Arena announcer)",
+   "id": "dHd5gvgSOzSfduK4CvEg",
+   "how": "booming, thrilled, a showman. Shouts everything into a golden megaphone. From episode 14."
+  },
+  "O": {
+   "name": "The Door",
+   "id": "C6J5avpvCt5D3XfSKeaC",
+   "how": "very deep, gruff, slow, few words. Soft and close to tears about his cat. From episode 14."
   }
  },
- "guest_letters": "E F G H for one-episode characters. Add them here with a voice id the first time they speak, and keep that voice for ever.",
+ "guest_letters": "E F G H O are taken. Next guests: I J K P Q S U V W. Add them here with a voice id the first time they speak, and keep that voice for ever.",
  "looks": {
   "Levi": "always tib() from kit/lib.js: purple hat with cream bobble, red scarf, teal coat, yellow patch. New gear is drawn ON TOP and then stays on in every later episode until lost.",
   "Nib": "always nib(). Flies on the left near Levi.",
@@ -72,7 +82,11 @@
   "The cleaner": "cleaner() in kit/more.js. His name is Stan. Old man on floor 11, flat cap, grey moustache, blue overalls, big broom. Power 11,000.",
   "The empty armour": "suit() in kit/more.js, made of the 22 bits in SP. Grey steel, red plume, black inside, two red lights for eyes. Gold when full of lightning. Floors 11 and 12, power 8,000.",
   "Lucky Hares": "hare() in kit/more.js. Boxing hares, red gloves, shorts, huge ears. o.big is the grey champion with the gold tooth. Floor 13.",
-  "The parcel": "parcel() in kit/more.js. Brown paper, red string and bow, a purple stamp with Mr Tender's face on it. Nobody has mentioned the stamp yet."
+  "The parcel": "parcel() in kit/more.js. Brown paper, red string and bow, a purple stamp with Mr Tender's face on it. Nobody has mentioned the stamp yet.",
+  "The Door": "gate() in kit/more.js. Huge man behind a brown castle gate with a gold knocker and a yellow cat flap with a paw on it. Bald with a topknot, thick eyebrows, brown beard, grey-purple tunic, red belt. Power 12,000.",
+  "Biscuit": "biscuit() in kit/more.js. The Door's small ginger cat with a white tummy. She never talks, she meows.",
+  "Doormats": "mat() in kit/more.js. They say WELCOME. Yellow eyes and teeth when they rear up. Power 1,500.",
+  "Bellows": "bellows() in kit/more.js. Tiny bald announcer, giant orange moustache, blue jacket with gold stripes, red bow tie, golden megaphone."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -92,7 +106,7 @@
    "power": 840,
    "from": 1,
    "to": null,
-   "does": "Hums, sparks and has no off switch. One big swing calls down one lightning strike. The strike does nothing to metal enemies: they drink it, glow gold and get faster. While metal things are charged, the ladle pulls all nearby metal towards it. If the ladle touches something that runs into the ground, all the charge flies out through it ('lightning isn't angry, it just wants to go home'). Levi learned that last part in episode 2 and can use it again. In episode 3 Latch spat it through a wardrobe of power 1,100, a wall and a man's sandwich. In episode 10 Levi learned the opposite trick: if the enemy is in mid-air and touching nothing, the lightning cannot go home, so it all stays inside. That is how it beat the Mine Mother (power 9,000).",
+   "does": "Hums, sparks and has no off switch. One big swing calls down one lightning strike. The strike does nothing to metal enemies: they drink it, glow gold and get faster. While metal things are charged, the ladle pulls all nearby metal towards it. If the ladle touches something that runs into the ground, all the charge flies out through it ('lightning isn't angry, it just wants to go home'). Levi learned that last part in episode 2 and can use it again. In episode 3 Latch spat it through a wardrobe of power 1,100, a wall and a man's sandwich. In episode 10 Levi learned the opposite trick: if the enemy is in mid-air and touching nothing, the lightning cannot go home, so it all stays inside. That is how it beat the Mine Mother (power 9,000). Wood does not carry it: lightning only makes a wooden gate warm (episode 14).",
    "looks": "weapon(1): gold ladle, blue bowl with a lightning bolt",
    "beats": "one hit killed the Slime King, power 800"
   },
@@ -201,9 +215,16 @@
   "Lucky Hares (power 2,000 each, thirty of them) duck everything, always flat to the ground. Levi swung high so all thirty ducked, and Latch spat a whole ladder at them sideways: 30 kills at once. 'You can duck a thing that's high. You can jump a thing that's low. You can't do both.'",
   "The oldest hare (power 3,000, gold tooth) was the 100th kill. Levi remembered Rook ('he waited where I was going to be'), looked at the hare's head and put the ladle on the floor. The hare ducked onto it.",
   "Mab swung at a hare, it ducked, and she hit Levi instead: his back has never felt better.",
-  "Episode 13 ends at the bottom of the stairs with a parcel and no postman. The label says 'The Door, Floor 14'. Levi is a delivery boy and cannot leave a parcel. He knocked on it and it knocked back."
+  "Episode 13 ends at the bottom of the stairs with a parcel and no postman. The label says 'The Door, Floor 14'. Levi is a delivery boy and cannot leave a parcel. He knocked on it and it knocked back.",
+  "Floor 14 is the big Arena at night, with ten thousand people watching. Levi only came to deliver a parcel. The painter on the ladder said the deliveries door was 'left' and meant his own left, so Levi walked in through the fighters' door.",
+  "Eight doormats (power 1,500 each) roll up whoever stands on them. The gloves did not dodge, because Levi stood on one himself. He beat them the way his mum cleans mats: hung them on a rope and hit them with the ladle. 8 kills.",
+  "The Door (power 12,000) is a man, not a door. His castle gate is wood, so lightning only made him warm. The gloves dodged his charge once, then went floppy.",
+  "Levi posted the parcel through the cat flap at the bottom of the gate. Inside was Biscuit, The Door's cat, lost on floor 9. He opened the gate for the first time since. He is not a kill: he is a friend now.",
+  "In the Arena, signing your name means you give up. The Door signed for his parcel, so Levi won, and is now in the tournament as number 100.",
+  "Nobody knows who sent the parcel. It has a purple stamp with Mr Tender's face on it.",
+  "Episode 14 ends with the name of the next fighter, the Man of Glass. Levi laughed. The Door read the name and quietly shut his gate."
  ],
- "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840).",
+ "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8).",
  "log": [
   {
    "ep": 1,
@@ -426,6 +447,30 @@
    "drops": [
     "Rabbit Gloves"
    ],
+   "gear_on": [
+    "Thunder Ladle",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves"
+   ]
+  },
+  {
+   "ep": 14,
+   "power_start": 7840,
+   "power_end": 7840,
+   "counter_start": 0,
+   "counter_end": 8,
+   "kills": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "drops": [],
    "gear_on": [
     "Thunder Ladle",
     "Bat Boots",

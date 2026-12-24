@@ -1,0 +1,42 @@
+h1|T|0.3|I came to this floor to deliver one parcel. Ten thousand people are now cheering for me to get squashed.
+h2|T|1.0|And I still need a signature.
+n1|T|0.4|So. The parcel had knocked back. I said sorry, and I carried it down to floor fourteen.
+n2|T|0.4|There were two doors. One for deliveries. One for fighters. And a man up a ladder, painting the signs.
+n3|T|0.5|I said, which one's deliveries? He said, left. He meant his left.
+n4|T|0.6|It was very dark. And then it was very loud.
+a1|H|0.7|Ladies and gentlemen! Your next fighter! The Delivery Boy!
+n5|T|0.5|I said, no, I'm just the delivery boy. And everybody cheered.
+a2|H|0.6|Release, the doormats!
+w1|T|0.5|Doormats. Power, fifteen hundred each. They look very friendly. They say welcome.
+w2|T|1.0|Then you stand on one.
+w3|T|0.5|And I only had one free hand. Because I do not drop parcels.
+w4|T|0.4|But I was brought up properly. I know what you do with a dirty mat.
+w5|T|1.5|You hang it up. And you hit it, with something from the kitchen.
+w6|N|0.5|Eight. No drop.
+w7|C|0.9|They taste of feet.
+d1|T|0.3|So I put my hand up. I said, does anyone know where the door is?
+a3|H|0.6|He's asking, for The Door!
+d2|T|0.4|It turns out, The Door isn't a door. The Door is a man.
+d3|T|0.5|Power, twelve thousand. He carries a castle gate. And nobody has ever seen it open.
+d4|O|0.8|Go. Away.
+d5|T|0.4|So I did what you do with a door. I knocked.
+d6|T|1.0|And The Door knocked me back.
+g1|T|0.6|I tried lightning. But a gate is wood. It just made him warm.
+g2|T|0.4|Then he charged. And my gloves went left.
+g3|T|0.6|That was my one free dodge.
+g4|N|0.7|He's turning round.
+g5|T|0.5|So he squashed me flat against the wall. Me, and the parcel, and a castle gate.
+g6|T|0.6|And that's when I saw it. Right at the bottom. A tiny little flap.
+g7|T|0.5|The parcel knocked again. So I posted it.
+g8|T|1.6|And everything stopped.
+q1|O|1.0|Biscuit?
+q2|T|0.6|It was his cat. He'd lost her, on floor nine. And he'd been shut ever since.
+q3|O|0.8|You found her.
+q4|T|0.5|I said, I just deliver. Sign here, please.
+q5|T|0.5|So he signed. And ten thousand people went, ooh.
+a4|H|0.7|The Door has signed! In the Arena, that means he gives up!
+q6|T|0.4|I said, no, no, it's just for the parcel.
+a5|H|0.8|The Delivery Boy, is in the tournament!
+e1|T|0.4|They gave me a number. And the name of my next fighter. The Man of Glass.
+e2|T|0.7|I laughed. I said, glass? How hard can that be?
+e3|T|3.4|And The Door looked at the name. And very quietly, he shut.
