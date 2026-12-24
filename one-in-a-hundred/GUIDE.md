@@ -84,3 +84,12 @@ Levi slots are 14:00 and 20:00 UK, but only 20:00 on Wednesdays and Sundays (one
 - From Episode 14 on, start shots.js with `window.BOOTS=0;window.LAMP=0;window.GLOVES=0;` (Rabbit Gloves). `window.GFLOP=t=>0..1` flops the ears once the one dodge of that fight is used.
 - Time gags by word number instead of guessing: `const w=(id,n)=>J.lines.find(l=>l.id==id).words[n][1]` (words count from 0), as ep13/shots.js does.
 - kit/more.js now also has: hare, ladder, parcel, biscuit (the cat), gate (The Door), mat (doormats), bellows (the announcer).
+
+## Added after episodes 15 to 20 (study these as the newest examples)
+- From Episode 21 on, start shots.js with `window.BOOTS=0;window.LAMP=0;window.GLOVES=0;window.COAT=0;` (Champion's Coat). `window.OFFG` / `window.OFFL` = t=>true while the gloves / lamp hat are taken off him.
+- Levi's weapon is now the anchor: `lva(t,x,y,s,{a,e,cx,cy})` draws him with the anchor, the chain and the cloud. `weapon(2)` = anchor. The ladle is inside Latch.
+- `python3 kit/chk.py NN` (run in one-in-a-hundred/) finds word numbers, line names and taken names that would stop the build. Run it first, every time.
+- kit/more.js now also has: arena (five colours), glassman, mirror, shards, twin, lightb, feather, fencer (Stan's sword), rusty, maple, clock_, champ, bit, tinbox, margaret, anchor, chain, cloud_, gcard (loot card for anything), say (big word), tag_, glint, board, bang, puff, confetti, swg, wt_ (word times).
+- After `P(...)`, use `X.stroke(LP)` to draw over the same line in another colour. `X.stroke()` alone hits the wrong shape.
+- Several episodes in one go: record each guest once for all the episodes and share it with `kit/split_takes.py`. Levi took two recordings an episode. The whole batch of six cost about 7,000 credits.
+- Floor 21 is "The Moon Underground": moonsky() at the bottom of ep20/shots.js draws the sky, the moon and the huge thing that flies past it.

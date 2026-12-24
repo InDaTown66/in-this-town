@@ -1,0 +1,37 @@
+h1|T|0.3|I own the best weapon on this floor. Everybody wants it. And nobody can pick it up.
+h2|T|1.0|Including me.
+n1|T|0.4|Anchor of the Sky. Fourteen thousand power. And it weighs the same as a ship.
+n2|T|0.4|I pulled it. I pushed it. Latch bit it.
+n3|C|0.6|Ow.
+n4|T|0.5|It took us two days to get it down the stairs. I say, down the stairs. It went through the stairs.
+a1|H|0.6|The quarter-final! Release, the Featherweights!
+w1|T|0.5|Featherweights. Power, two thousand five hundred each. There's twenty of them. And they weigh about the same as a biscuit.
+w2|T|0.5|They're all fluff, and fists.
+w3|T|0.5|They float in, they punch you, and they float off again. My gloves dodged one. That left nineteen.
+w4|T|0.5|So I reached for my weapon, like a hero. And I stood there going, nnngh.
+w5|N|0.6|Any day now.
+w6|T|0.6|I ended up hiding behind it. It does make a very good wall.
+c1|T|0.5|And that's when I heard it. A tiny little cough. From up the chain.
+c2|T|0.4|I'd been so busy with the anchor, I'd never looked at the cloud.
+c3|T|0.6|It was grey. It was shivering. It had a cold.
+c4|T|0.7|The anchor wasn't too heavy. The cloud's supposed to do the lifting. And the cloud was poorly.
+m1|T|0.4|Now, I know somebody who fixes poorly things. But she has to be angry. And Mab was having a lovely day.
+m2|T|0.3|I said, you're small.
+m3|M|0.5|I know. Isn't it nice?
+m4|T|0.3|I said, you're adorable.
+m5|M|0.6|Aw. Thank you.
+m6|T|0.7|Nothing. I'd broken her.
+m7|T|1.0|And then the cloud sneezed. All over her flowers.
+m8|M|0.8|My flowers.
+p1|T|0.5|She hit that cloud so hard, it turned into weather.
+p2|T|0.5|It went white. It went fluffy. It went as big as a house. And it picked up that anchor like a teaspoon.
+p3|T|0.5|And the chain was in my hand.
+k1|T|0.4|So I swung it. And it weighed nothing. And then I said, drop.
+k2|T|1.3|And the cloud let go.
+k3|T|0.5|It turns out, when you drop a ship, there's a bit of a breeze.
+k4|N|0.7|Twenty. That's twenty-two. No drop.
+k5|T|0.6|You get one big drop. Then the cloud has to sit down, and get its breath back.
+e1|T|0.4|So I was waving at everybody. And I saw a man, right at the back. He wasn't clapping. His hands were full.
+e2|T|0.6|He had a sandwich.
+e3|T|0.6|Rook looked at the anchor. He looked at me. And he did a tiny little nod.
+e4|H|3.4|The semi-final! The Delivery Boy, against... hang on. There's nobody there.

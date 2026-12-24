@@ -1,0 +1,36 @@
+h1|T|0.3|I'm in the semi-final. The other corner is empty. There's nobody there.
+h2|T|1.0|And nobody is winning.
+n1|T|0.4|It was just a sword. Stuck in the floor. No hand. No arm. No man.
+n2|T|0.5|Then it pulled itself out, and it bowed.
+n3|T|0.6|Power, twenty-six thousand. I said, where's your owner? And it pointed at the empty chair.
+f1|T|0.5|It was so quick. It cut off my buttons, one at a time. And it put them in a nice straight line.
+f2|T|0.5|My gloves dodged left. It was already waiting on the left.
+f3|T|0.5|And I couldn't hit it back. There's no head. There's no tummy. There's nobody to hit.
+f4|N|0.6|It's better than you.
+s1|T|0.5|Then it knocked on the floor, three times. And every old sword in the Arena stood up.
+s2|T|0.4|Thirty-three of them. Power, four thousand each. So I swung the anchor round, and I said, drop.
+s3|T|0.9|The cloud let go.
+s4|N|0.6|Thirty-three. That's fifty-five. No drop.
+s5|T|0.6|But the clever one had just leaned out of the way. You can't drop a ship on a needle.
+s6|T|0.6|And now my cloud was having a sit down. And I was next.
+l1|C|0.7|I could eat it.
+l2|T|0.4|I said, the sword? He said, no.
+l3|C|0.8|The anchor.
+l4|T|0.5|Now, Latch is about this big. And that anchor is about the size of a cow. And he was shaking.
+l5|C|0.8|I'm scared. But I'm also hungry.
+l6|T|0.4|So the cloud puffed itself up, for one last lift. And Latch opened up. And up. And up.
+l7|T|0.9|Gulp.
+t1|T|0.5|The sword came straight at me. And I stepped to one side.
+t2|C|0.4|Excuse me.
+t3|T|1.3|And he spat a ship at it.
+t4|T|0.5|It tried to block it. I'll give it that.
+q1|T|0.5|We found it in the far wall. It wasn't broken. It was only stuck. And it looked a bit sad.
+q2|T|0.6|There was an old label on the handle. It said, wait here.
+q3|F|0.9|Oh, no. Is that where I left you?
+q4|T|0.5|It was Stan. Stan, with the broom.
+q5|F|0.8|I said I'd be five minutes. That was forty years ago.
+q6|T|0.8|And the best sword in the whole Arena jumped out of the wall, and sat on his foot. Like a dog.
+e1|H|0.6|The Delivery Boy wins!
+e2|T|0.4|One more fight, and then the champion. I said, who is it?
+e3|T|0.7|And right at the back, a man in a black coat put down his sandwich.
+e4|N|3.4|He put it down.

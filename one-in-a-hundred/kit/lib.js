@@ -2,7 +2,7 @@
 await document.fonts.load('700 40px Poppins');
 const W=1080,H=1920,PI=Math.PI,K='#1c1626';const cv=document.createElement('canvas');cv.width=W;cv.height=H;const X=cv.getContext('2d');X.lineJoin=X.lineCap='round';
 const fs=(c,l=8)=>{if(c){X.fillStyle=c;X.fill()}if(l){X.lineWidth=l;X.strokeStyle=K;X.stroke()}};
-const P=(d,c,l)=>{const p=new Path2D(d);if(c){X.fillStyle=c;X.fill(p)}if(l!==0){X.lineWidth=l||8;X.strokeStyle=K;X.stroke(p)}};
+let LP=null;const P=(d,c,l)=>{const p=LP=new Path2D(d);if(c){X.fillStyle=c;X.fill(p)}if(l!==0){X.lineWidth=l||8;X.strokeStyle=K;X.stroke(p)}};
 const rr=(x,y,w,h,r,c,l)=>{X.beginPath();X.roundRect(x,y,w,h,r);fs(c,l)};const el=(x,y,a,b,c,l,ro=0)=>{X.beginPath();X.ellipse(x,y,a,b,ro,0,7);fs(c,l)};
 const tx=(s,x,y,z,c,al='center',st=0)=>{X.font=`700 ${z}px Poppins`;X.textAlign=al;X.textBaseline='middle';if(st){X.lineWidth=st;X.strokeStyle=K;X.strokeText(s,x,y)}X.fillStyle=c;X.fillText(s,x,y)};
 const at=(x,y,s,f,r=0)=>{X.save();X.translate(x,y);X.rotate(r);X.scale(s,Math.abs(s));f();X.restore()};

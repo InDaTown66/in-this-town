@@ -1,0 +1,214 @@
+{
+"lines": [
+[
+"h1",
+"T",
+"The champion of the Arena has got my hat. He's got my gloves. And he's just noticed my boots.",
+0.3
+],
+[
+"h2",
+"T",
+"I'd quite like to go home now.",
+1.0
+],
+[
+"n1",
+"T",
+"Floor twenty. The final. And Rook had told me, hold on to your things.",
+0.4
+],
+[
+"a1",
+"H",
+"Undefeated! Unbeatable! The Champion!",
+0.6
+],
+[
+"n2",
+"T",
+"I thought he was wearing armour. He wasn't wearing it. He was it.",
+0.5
+],
+[
+"n3",
+"T",
+"Swords. Shields. Saucepans. Hundreds of them, all bolted together, and walking. Power, sixty thousand.",
+0.6
+],
+[
+"f1",
+"T",
+"So I said, drop. And the cloud let go. And he caught it.",
+0.5
+],
+[
+"f2",
+"T",
+"Then he took my gloves. They tried to dodge. He took them anyway.",
+0.5
+],
+[
+"f3",
+"T",
+"Then he took my hat. And my power went down, and his went up.",
+0.6
+],
+[
+"f4",
+"N",
+"He's collecting you.",
+0.7
+],
+[
+"b1",
+"T",
+"So I was flat on my back, looking up at him. And every single bit of him had a little label on it.",
+0.4
+],
+[
+"b2",
+"T",
+"Sold. Sold. Sold. And under that, a name.",
+0.5
+],
+[
+"b3",
+"T",
+"None of it was his. It all belonged to somebody.",
+0.5
+],
+[
+"b4",
+"T",
+"And ten thousand somebodies were sitting right there.",
+0.6
+],
+[
+"t1",
+"T",
+"So I got up. And I did the only thing I've ever been good at.",
+0.4
+],
+[
+"t2",
+"T",
+"I read the label. And I shouted, delivery, for Margaret!",
+0.6
+],
+[
+"t3",
+"T",
+"And a lady in row nine stood up. She said, that's my saucepan. And she came down, and she took it.",
+0.5
+],
+[
+"t4",
+"T",
+"Delivery for Tom! Delivery for Big Sue! Delivery for The Door!",
+0.5
+],
+[
+"t5",
+"O",
+"My umbrella.",
+0.7
+],
+[
+"t6",
+"T",
+"And then they all came. It was like the world's angriest jumble sale.",
+0.5
+],
+[
+"t7",
+"T",
+"Sixty thousand. Forty thousand. Ten. He got smaller, and smaller, and smaller.",
+0.5
+],
+[
+"t8",
+"T",
+"I got my gloves back. I got my hat back.",
+0.5
+],
+[
+"k1",
+"T",
+"And there was only one thing left. A little tin box, on legs. With a slot for coins.",
+0.6
+],
+[
+"k2",
+"T",
+"I said, drop.",
+1.7
+],
+[
+"k3",
+"N",
+"One hundred and five. Drop.",
+1.0
+],
+[
+"d1",
+"T",
+"Champion's Coat. Legendary. Power, twenty-seven thousand.",
+0.5
+],
+[
+"d2",
+"T",
+"It's gold. It's got tassels. It's the worst coat I've ever seen in my life.",
+0.6
+],
+[
+"d3",
+"T",
+"But when people cheer, nothing can hurt me. And when they stop, it's just a coat.",
+0.5
+],
+[
+"d4",
+"T",
+"That's power, forty-eight thousand. And then they brought out the prize money.",
+0.6
+],
+[
+"p1",
+"T",
+"It was a very big sack. There was one coin in it.",
+0.6
+],
+[
+"p2",
+"D",
+"Well done, Levi. You have just given away my whole collection.",
+0.8
+],
+[
+"p3",
+"D",
+"I shall have to start collecting you.",
+0.9
+],
+[
+"e1",
+"T",
+"And behind the champion's chair, there was a little door. And through the crack, I could see the moon.",
+0.5
+],
+[
+"e2",
+"T",
+"Which is odd. Because we're twenty floors underground.",
+0.7
+],
+[
+"e3",
+"N",
+"That's not our moon.",
+3.4
+]
+]
+}

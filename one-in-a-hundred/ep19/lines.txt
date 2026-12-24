@@ -1,0 +1,35 @@
+h1|T|0.3|The last time I fought this man, I lost in four seconds.
+h2|T|1.0|So this time, Nib's brought a clock.
+n1|T|0.5|Floor nineteen. No crowd. Just an old stone ring, and a lot of red leaves. And Rook.
+n2|T|0.5|His power is thirty-one thousand. Mine is twenty-one. I only wanted one thing. I wanted to last five seconds.
+n3|R|0.6|Where's the ladle?
+n4|T|0.6|I said, it's inside a friend. And he nodded, like that was normal.
+n5|T|0.8|Then he put his sandwich down, on a rock. With a little leaf on top, to keep it warm.
+c1|T|0.35|One. He was gone.
+c2|T|0.35|Two. He was behind me.
+c3|T|0.35|Three. I was upside down.
+c4|T|0.6|Four. And my gloves went left.
+c5|N|0.5|Five.
+c6|T|0.5|Five! Five seconds! I did it! I put my arms in the air!
+c7|T|1.0|And he hit me into a tree.
+m1|T|0.4|But I got up again. Because I'd worked something out. Rook's never where you swing. He's always standing where you're about to be.
+m2|T|0.6|So I stopped being about to be anywhere.
+m3|T|0.5|I just stood still. And Rook turned up, and I wasn't there yet.
+m4|R|0.8|Hm. That's new.
+m5|T|0.5|One minute. He took out his second sword. He'd never needed it before.
+m6|T|0.5|Two minutes. He cut down the tree. I was up the tree.
+m7|T|0.5|I jumped. I jumped again. I landed on my face. But I landed.
+m8|T|0.6|Three minutes. I was so scared, my lamp was like the sun. And Rook had to squint.
+t1|T|0.5|So I looked at where he was standing. And I threw the anchor at where he was going to be.
+t2|T|1.4|Drop.
+k1|T|0.5|When the leaves came down, I was flat on my back. And there was a red sword, one inch from my nose.
+k2|T|0.6|But it wasn't getting any closer. Because I'd dropped a ship on his cape.
+k3|T|0.7|He gave it a little tug. It didn't move.
+k4|N|0.8|Four minutes. That's a draw.
+r1|T|0.6|And Rook laughed. I don't think he does it much. It sounded a bit rusty.
+r2|R|0.9|You've stopped being angry with it.
+r3|T|0.5|And then he gave me half his sandwich. It was cheese. It was the best thing that has ever happened to me.
+r4|T|0.5|But only one of us could go on, and fight the champion. And Rook shook his head.
+r5|R|0.8|I've seen him. You go.
+e1|T|0.6|I said, is he strong? And he looked at my gloves. And my hat. And my boots.
+e2|R|3.4|Hold on to your things.

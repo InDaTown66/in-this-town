@@ -1,0 +1,38 @@
+h1|T|0.3|There are two of them. There's one of me. And between them, they've only got one life.
+h2|T|1.0|They keep passing it to each other.
+n1|T|0.4|The Copper Twins. Power, fifteen thousand. That's not each. They share it.
+n2|J|0.5|Two, against...
+n3|J|0.8|One.
+n4|T|0.5|They were statues. They stood outside the Arena for a hundred years. Then somebody put a light inside them. One light. For the both of them.
+f1|T|0.5|So I hit the brother. And he went down. Easy.
+f2|T|0.6|Then the light popped out of his chest, and his sister caught it.
+f3|T|0.5|So I hit the sister. And she threw it back.
+f4|T|0.8|It was piggy in the middle. With a wardrobe on each side.
+f5|T|0.7|My gloves dodged the first punch. Straight into the second one.
+f6|N|0.6|There are two of them.
+f7|T|0.5|Thank you, Nib.
+z1|T|0.4|And I couldn't use lightning, because they're copper. Copper loves lightning. They had seconds.
+z2|T|0.8|Then they took turns. Bonk. Bonk. Bonk. Like a tent peg.
+z3|C|0.8|You look like a carrot.
+t1|T|0.4|But you can see a lot, from down there. I watched the light go left. I watched the light go right. And I thought, hang on. I know what that is.
+t2|T|0.5|That's not a heart. That's a parcel. And they're throwing it.
+t3|T|0.5|And when it's in the air, nobody's holding it.
+t4|T|0.4|So I waited. The brother wound up. He threw it. And I jumped.
+t5|T|0.5|I missed.
+t6|T|0.4|So I jumped again.
+t7|T|1.2|Got you.
+k1|T|0.6|And the twins just stopped. With their arms out. Waiting for the catch.
+k2|T|0.5|It was warm, and it was only small. And it kept pulling upwards, like a balloon.
+k3|T|0.5|It didn't want to live in a statue. It wanted to go outside.
+k4|T|1.0|So I let go.
+k5|T|1.0|And the Copper Twins fell over. Very slowly. On each other.
+k6|N|1.0|One hundred and two. Drop.
+d1|T|0.5|Anchor of the Sky. Legendary. Power, fourteen thousand.
+d2|T|0.5|It's a ship's anchor, on a long gold chain. And on the other end of the chain, there's a cloud.
+d3|T|0.6|A very small one.
+d4|T|0.5|My power went to twenty-one thousand. But you only get one weapon. And I looked at my ladle. My lovely ladle.
+d5|T|0.4|So I gave it to Latch, to look after.
+d6|C|0.8|I won't chew. I promise.
+e1|T|0.4|Then I took hold of that anchor, in front of ten thousand people. And I lifted.
+e2|T|0.6|And I lifted.
+e3|N|3.4|It's not moving.

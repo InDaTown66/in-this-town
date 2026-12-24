@@ -65,9 +65,19 @@
    "name": "The Door",
    "id": "C6J5avpvCt5D3XfSKeaC",
    "how": "very deep, gruff, slow, few words. Soft and close to tears about his cat. From episode 14."
+  },
+  "I": {
+   "name": "The Man of Glass",
+   "id": "7cOBG34AiHrAzs842Rdi",
+   "how": "timid, posh, very polite, quiet. From episode 15."
+  },
+  "J": {
+   "name": "The Copper Twins",
+   "id": "ZEcx3Wdpj4EvM8PltzHY",
+   "how": "slow and metallic. One voice for both, because they share one life. From episode 16."
   }
  },
- "guest_letters": "E F G H O are taken. Next guests: I J K P Q S U V W. Add them here with a voice id the first time they speak, and keep that voice for ever.",
+ "guest_letters": "E F G H I J O are taken. Next guests: K P Q S U V W. Add them here with a voice id the first time they speak, and keep that voice for ever.",
  "looks": {
   "Levi": "always tib() from kit/lib.js: purple hat with cream bobble, red scarf, teal coat, yellow patch. New gear is drawn ON TOP and then stays on in every later episode until lost.",
   "Nib": "always nib(). Flies on the left near Levi.",
@@ -86,7 +96,14 @@
   "The Door": "gate() in kit/more.js. Huge man behind a brown castle gate with a gold knocker and a yellow cat flap with a paw on it. Bald with a topknot, thick eyebrows, brown beard, grey-purple tunic, red belt. Power 12,000.",
   "Biscuit": "biscuit() in kit/more.js. The Door's small ginger cat with a white tummy. She never talks, she meows.",
   "Doormats": "mat() in kit/more.js. They say WELCOME. Yellow eyes and teeth when they rear up. Power 1,500.",
-  "Bellows": "bellows() in kit/more.js. Tiny bald announcer, giant orange moustache, blue jacket with gold stripes, red bow tie, golden megaphone."
+  "Bellows": "bellows() in kit/more.js. Tiny bald announcer, giant orange moustache, blue jacket with gold stripes, red bow tie, golden megaphone.",
+  "The Man of Glass": "glassman() in kit/more.js. Tall, thin, see-through, bow tie, a bottle stopper for a hat. Power 13,000. refl:1 is one of his reflections (power 1,200).",
+  "The Copper Twins": "twin(t,-1) the brother with a moustache, twin(t,1) the sister with a bun, in kit/more.js. Copper statues with green patches. The one light they share is lightb(). Power 15,000 between them.",
+  "Featherweights": "feather() in kit/more.js. Balls of fluff with red boxing gloves. Power 2,500.",
+  "The sword": "fencer() in kit/more.js. Long pale blade, gold guard, blue ribbon. Never talks. It is Stan's. Power 26,000.",
+  "The Champion": "champ() in kit/more.js, made of other people's lost things (bit()). Inside is tinbox(), a tin money box on legs with Mr Tender's face on it. Power 60,000 with everything on.",
+  "Margaret": "margaret() in kit/more.js: the old lady with the handbag and the crown from episode 4.",
+  "The Arena, floors 15 to 20": "arena() in kit/more.js with a palette for each floor: ice, copper, pink, storm, gold. Floor 19 is maple()."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -105,8 +122,8 @@
    "slot": "weapon",
    "power": 840,
    "from": 1,
-   "to": null,
-   "does": "Hums, sparks and has no off switch. One big swing calls down one lightning strike. The strike does nothing to metal enemies: they drink it, glow gold and get faster. While metal things are charged, the ladle pulls all nearby metal towards it. If the ladle touches something that runs into the ground, all the charge flies out through it ('lightning isn't angry, it just wants to go home'). Levi learned that last part in episode 2 and can use it again. In episode 3 Latch spat it through a wardrobe of power 1,100, a wall and a man's sandwich. In episode 10 Levi learned the opposite trick: if the enemy is in mid-air and touching nothing, the lightning cannot go home, so it all stays inside. That is how it beat the Mine Mother (power 9,000). Wood does not carry it: lightning only makes a wooden gate warm (episode 14).",
+   "to": 16,
+   "does": "Hums, sparks and has no off switch. One big swing calls down one lightning strike. The strike does nothing to metal enemies: they drink it, glow gold and get faster. While metal things are charged, the ladle pulls all nearby metal towards it. If the ladle touches something that runs into the ground, all the charge flies out through it ('lightning isn't angry, it just wants to go home'). Levi learned that last part in episode 2 and can use it again. In episode 3 Latch spat it through a wardrobe of power 1,100, a wall and a man's sandwich. In episode 10 Levi learned the opposite trick: if the enemy is in mid-air and touching nothing, the lightning cannot go home, so it all stays inside. That is how it beat the Mine Mother (power 9,000). Wood does not carry it: lightning only makes a wooden gate warm (episode 14). Lightning bounces off mirrors and comes back (episode 15). At the end of episode 16 Levi gave it to Latch to look after: it is inside him, unharmed, and he can spit it out once (planned for episode 34).",
    "looks": "weapon(1): gold ladle, blue bowl with a lightning bolt",
    "beats": "one hit killed the Slime King, power 800"
   },
@@ -146,6 +163,25 @@
    "does": "Once in every fight, the gloves dodge ONE hit for him: they yank him sideways by the hands, whether he is ready or not. Then the ears go floppy and they do nothing until the fight is over and the ears stand up again. They dodge things that are coming at him. They do not help with traps he walks into himself, and they cannot hit back.",
    "looks": "fluffy white mittens that are little rabbit faces, long ears, purple cuffs. Drawn automatically by tib() when window.GLOVES is set: put window.BOOTS=0;window.LAMP=0;window.GLOVES=0; at the top of shots.js in every episode from 14 on. window.GFLOP=t=>0..1 makes the ears floppy (1 = dodge used).",
    "beats": "dodged a carrot, then not the second one"
+  },
+  "Anchor of the Sky": {
+   "rarity": "Legendary",
+   "slot": "weapon",
+   "power": 14000,
+   "from": 16,
+   "to": null,
+   "does": "A ship's anchor on a long gold chain, with a cloud on the other end. The cloud does the lifting, so to Levi it weighs nothing and he can swing it. When he says 'drop', the cloud lets go and it lands with the full weight of a ship. ONE big drop, then the cloud has to sit down and get its breath back. While it rests, nobody can lift the anchor. It cannot lift Levi and he cannot fly with it. In episode 16 and the start of 17 the cloud had a cold and could lift nothing; Mab punched it better in episode 17. In episode 18 it managed one extra small lift so Latch could swallow the anchor.",
+   "looks": "weapon(2) / anchor(), chain(), cloud_() in kit/more.js. lva() draws Levi holding it. Sky-blue steel, gold ring and star.",
+   "beats": "twenty Featherweights with the wind from landing; thirty-three old swords"
+  },
+  "Champion's Coat": {
+   "rarity": "Legendary",
+   "slot": "coat",
+   "power": 27000,
+   "from": 20,
+   "to": null,
+   "does": "While people are cheering for Levi, nothing can hurt him. The moment they stop, it is just a coat. No cheering, no protection. It does nothing else.",
+   "looks": "gold with red and gold tassels, sparkles and a red number 1 badge. Drawn automatically by tib() when window.COAT is set: put window.COAT=0; at the top of shots.js in every episode from 21 on."
   }
  },
  "skills": {
@@ -222,9 +258,18 @@
   "Levi posted the parcel through the cat flap at the bottom of the gate. Inside was Biscuit, The Door's cat, lost on floor 9. He opened the gate for the first time since. He is not a kill: he is a friend now.",
   "In the Arena, signing your name means you give up. The Door signed for his parcel, so Levi won, and is now in the tournament as number 100.",
   "Nobody knows who sent the parcel. It has a purple stamp with Mr Tender's face on it.",
-  "Episode 14 ends with the name of the next fighter, the Man of Glass. Levi laughed. The Door read the name and quietly shut his gate."
+  "Episode 14 ends with the name of the next fighter, the Man of Glass. Levi laughed. The Door read the name and quietly shut his gate.",
+  "The Man of Glass (floor 15, power 13,000) had never been touched in his life. Nobody can hit him because you only ever hit a mirror. Levi swung, missed him by nine feet and hit the Arena bell: 'You can dodge a ladle. You can't dodge a noise.' The sound broke all 44 of his reflections (44 kills). He is not a kill. He found out that he can sing, and is proud of the one chip on his little finger.",
+  "The Copper Twins (floor 16, power 15,000 shared) were statues outside the Arena until somebody put one light inside the both of them. They throw it to each other. Levi used both jumps and caught it in mid-air like a parcel, then let it go out of the roof. The statues fell on each other: one boss, 50 kills, and the Anchor of the Sky dropped.",
+  "Floor 17: the anchor was only heavy because its cloud had a cold. Insults no longer make Mab angry ('I know. Isn't it nice?'). The cloud sneezed on her flowers, and she punched it better.",
+  "Floor 18: the sword with no owner (power 26,000) woke up thirty-three old Arena swords (power 4,000 each, 33 kills). Latch swallowed the anchor and spat it, which pinned the sword to the wall. It is not a kill. Its label said 'wait here'. It is Stan's: 'I said I'd be five minutes. That was forty years ago.' It lives with him now.",
+  "Floor 19: Levi lasted five seconds against Rook, then four minutes. He looked at where Rook was, and dropped the anchor where Rook was going to be, on his cape. It was a draw. Rook laughed for the first time, gave Levi half his sandwich (cheese) and said 'You've stopped being angry with it.' Rook used both swords for the first time.",
+  "Rook has seen the Champion before and would not fight him. 'Hold on to your things.'",
+  "Floor 20: the Champion (power 60,000) is a machine built from other people's lost things, every piece marked SOLD with a name under it. He took Levi's gloves and lamp hat, so Levi's power fell to 14,210. Levi read out the labels like a delivery round and the crowd came down and took everything back, so all that was left was a tin box. One boss, 50 kills, and the Champion's Coat dropped. Levi got his gloves and hat back. The Door got his umbrella back, Margaret her saucepan.",
+  "The prize money was one coin with Mr Tender on it: 'I shall have to start collecting you.'",
+  "Episode 20 ends at a little door behind the Champion's chair, with a moon behind it, twenty floors underground. Nib: 'That's not our moon.'"
  ],
- "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8).",
+ "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000).",
  "log": [
   {
    "ep": 1,
@@ -476,6 +521,114 @@
     "Bat Boots",
     "Miner's Lamp Hat",
     "Rabbit Gloves"
+   ]
+  },
+  {
+   "ep": 15,
+   "power_start": 7840,
+   "power_end": 7840,
+   "counter_start": 8,
+   "counter_end": 52,
+   "kills": [
+    44
+   ],
+   "drops": [],
+   "gear_on": [
+    "Thunder Ladle",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves"
+   ]
+  },
+  {
+   "ep": 16,
+   "power_start": 7840,
+   "power_end": 21000,
+   "counter_start": 52,
+   "counter_end": 2,
+   "kills": [
+    50
+   ],
+   "drops": [
+    "Anchor of the Sky"
+   ],
+   "gear_on": [
+    "Anchor of the Sky",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves"
+   ],
+   "lost": [
+    "Thunder Ladle"
+   ]
+  },
+  {
+   "ep": 17,
+   "power_start": 21000,
+   "power_end": 21000,
+   "counter_start": 2,
+   "counter_end": 22,
+   "kills": [
+    20
+   ],
+   "drops": [],
+   "gear_on": [
+    "Anchor of the Sky",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves"
+   ]
+  },
+  {
+   "ep": 18,
+   "power_start": 21000,
+   "power_end": 21000,
+   "counter_start": 22,
+   "counter_end": 55,
+   "kills": [
+    33
+   ],
+   "drops": [],
+   "gear_on": [
+    "Anchor of the Sky",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves"
+   ]
+  },
+  {
+   "ep": 19,
+   "power_start": 21000,
+   "power_end": 21000,
+   "counter_start": 55,
+   "counter_end": 55,
+   "kills": [],
+   "drops": [],
+   "gear_on": [
+    "Anchor of the Sky",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves"
+   ]
+  },
+  {
+   "ep": 20,
+   "power_start": 21000,
+   "power_end": 48000,
+   "counter_start": 55,
+   "counter_end": 5,
+   "kills": [
+    50
+   ],
+   "drops": [
+    "Champion's Coat"
+   ],
+   "gear_on": [
+    "Anchor of the Sky",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves",
+    "Champion's Coat"
    ]
   }
  ]

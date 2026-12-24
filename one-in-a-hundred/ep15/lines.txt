@@ -1,0 +1,42 @@
+h1|T|0.3|The man I'm fighting is made of glass. One touch, and he breaks.
+h2|T|1.0|I've been trying to touch him for an hour.
+n1|T|0.4|So, my next fighter was the Man of Glass. I'd already had a good laugh about it.
+n2|T|0.4|The Door wasn't laughing. The Door was hiding. Inside himself.
+n3|O|0.7|You can't hit him. Nobody can.
+n4|T|0.5|I said, what happened to the people who tried? And he pointed at a wall.
+n5|T|0.8|It was a very long wall. They'd all signed it.
+a1|H|0.6|He has never been hit! The Man of Glass!
+g1|T|0.4|And out he came. Tiny little steps. Power, thirteen thousand.
+g2|I|0.7|Good evening. Please, be careful with me.
+g3|T|0.5|I said, what are the rules? He said, touch me once, and you win.
+g4|T|0.9|Once! I nearly felt bad.
+f1|T|0.5|So I gave him a little poke. And I poked a mirror.
+f2|T|0.5|I swung left. Mirror. I swung right. Mirror. I swung behind me, and it was me.
+f3|N|0.6|Which one is he?
+f4|T|0.5|He had forty-four reflections. And they'd all climbed out of the mirrors. Power, twelve hundred each.
+f5|T|1.0|And reflections hit back.
+l1|T|0.4|My gloves dodged one of them. Then there were forty-three.
+l2|T|0.6|So I tried lightning. And lightning bounces off a mirror. It went round the whole room, and it came home. To me.
+l3|I|0.7|Oh dear. Are you all right?
+l4|T|0.6|He was so polite. That was the worst part.
+m1|T|0.4|So I sat down on the floor, and I had a proper look at him. And he was shaking.
+m2|I|0.9|I'm frightened. I have been frightened all my life.
+m3|T|0.6|Nobody had ever hit him. So nobody had ever hugged him, either.
+m4|T|0.5|And then the crowd cheered, and I heard it. He hummed. Just a little bit. Like when you rub your finger round a wine glass.
+t1|T|0.4|So I stood up. And I took the biggest swing of my life. And I missed him.
+t2|T|0.5|I missed him by about nine feet.
+t3|T|1.5|But I didn't miss the bell.
+k1|T|0.5|You can dodge a ladle. You can't dodge a noise.
+k2|T|0.4|Every mirror in the building went. All forty-four of them.
+k3|N|0.7|Fifty-two. No drop.
+k4|T|0.4|And there he was, in the middle of it all. Still standing. And he was singing.
+k5|I|0.9|Oh! Is that me?
+k6|T|0.6|He'd been so busy keeping quiet, nobody ever told him. Glass can sing.
+q1|T|0.4|He had one tiny chip, on his little finger. He showed it to everybody. He was so proud.
+q2|H|0.6|The Delivery Boy wins! By missing!
+q3|M|0.5|Shall I fix his finger?
+q4|I|0.8|Don't you dare.
+e1|T|0.4|So that was two fights, and I hadn't hurt anybody. I thought, I could get used to this.
+e2|T|0.5|Then they told me who was next. The Copper Twins.
+e3|T|0.7|I said, which one do I fight?
+e4|N|3.4|Both.

@@ -1,6 +1,6 @@
 // ---------- captions: 2-4 words at a time, spread across the spoken line by length
 const CH=[];for(const l of J.lines){let g=[],n=0;const fl=()=>{if(g.length)CH.push({s:g[0][1],e:g[g.length-1][2],w:l.w,t:g.map(x=>x[0]).join(' ').replace(/\.\.\.$/,'').replace(/[.,]$/,'')});g=[];n=0};for(const w of l.words){g.push(w);n+=w[0].length+1;if(n>=15||/[.?!,]$/.test(w[0]))fl()}fl()}
-CH.forEach((c,i)=>{const n=CH[i+1];c.e=n&&n.s-c.e<.35?n.s:c.e+.25});const KEYW=/ninety|hundred|nothing|legendary|ladle|lucky|one in|power|sword|drop|goose|sixty|fifty|king|once|sorry|wrong colour|indoors|mum|lightning|forty|metal|blinked|sock|faster|zap|ground/i;
+CH.forEach((c,i)=>{const n=CH[i+1];c.e=n&&n.s-c.e<.35?n.s:c.e+.25});const KEYW=/ninety|hundred|nothing|legendary|ladle|lucky|one in|power|sword|drop|goose|sixty|fifty|king|once|sorry|wrong colour|indoors|mum|lightning|forty|metal|blinked|sock|faster|zap|ground|anchor|mirror|glass|cloud|sold|delivery|sandwich|parcel|champion|coat/i;
 function captions(t){const c=CH.find(c=>t>=c.s-.02&&t<c.e);if(!c)return;const u=cl((t-c.s+.02)/.08);X.font='700 82px Poppins';const w=X.measureText(c.t).width,z=Math.min(82,82*960/w);at(540,1610,.86+.14*u,()=>tx(c.t,0,0,z,c.w=='N'?'#9fe0ff':c.w=='D'?'#ff9a6b':KEYW.test(c.t)?'#ffc94a':'#fff','center',22))}
 // each shot: [start, draw, {cut:'hard'|'pop'|'push'|'whip', cam:0-1}]. Without a cut the kit picks one.
 const KIND=['pop','whip','push','pop','whip','pop','push'];
