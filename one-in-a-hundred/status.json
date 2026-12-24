@@ -227,5 +227,12 @@
    "post_after": "2026-12-30 20:00"
   }
  ],
- "making": {}
+ "making": {
+  "15": "2026-12-24T10:30 main chat (user asked for 15-20)",
+  "16": "2026-12-24T10:30 main chat (user asked for 15-20)",
+  "17": "2026-12-24T10:30 main chat (user asked for 15-20)",
+  "18": "2026-12-24T10:30 main chat (user asked for 15-20)",
+  "19": "2026-12-24T10:30 main chat (user asked for 15-20)",
+  "20": "2026-12-24T10:30 main chat (user asked for 15-20)"
+ }
 }
