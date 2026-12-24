@@ -1,5 +1,5 @@
 # How it works (24 December 2026)
-A new series the user asked for: 3D cartoons that explain everyday things. Host: Squint, a magnifying glass with one big eye. NO Instagram account yet: never post these to any account. No scheduled task makes or posts them.
+A new series the user asked for: 3D cartoons that explain everyday things. Host: Squint, a magnifying glass with one big eye. Instagram: squintlooksinside, id 17841444569707432, connected 24 December 2026. Post there ONLY, and only videos he has approved. Proposed times, not confirmed yet: 15:00 and 21:00 UK, only 21:00 on Wednesday and Sunday. No scheduled task posts them yet.
 Library page: tab "how", ids how01, how02... The user asked for ONE test video first (how01, microwave door), then up to 20 in total ONCE HE APPROVES THE STYLE. Do not make how02 onwards before he says yes (a "yes" on how01 in `reviews`, or in chat).
 
 Setup: run reels/setup.sh, make /home/claude/how, copy this folder in, `npm i three esbuild`, `ln -s <clone>/one-in-a-hundred/kit kit`.
