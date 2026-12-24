@@ -103,7 +103,11 @@
   "The sword": "fencer() in kit/more.js. Long pale blade, gold guard, blue ribbon. Never talks. It is Stan's. Power 26,000.",
   "The Champion": "champ() in kit/more.js, made of other people's lost things (bit()). Inside is tinbox(), a tin money box on legs with Mr Tender's face on it. Power 60,000 with everything on.",
   "Margaret": "margaret() in kit/more.js: the old lady with the handbag and the crown from episode 4.",
-  "The Arena, floors 15 to 20": "arena() in kit/more.js with a palette for each floor: ice, copper, pink, storm, gold. Floor 19 is maple()."
+  "The Arena, floors 15 to 20": "arena() in kit/more.js with a palette for each floor: ice, copper, pink, storm, gold. Floor 19 is maple().",
+  "Floor 21 onwards, the Moon Underground": "moonland() in kit/more.js: navy sky, stars, big pale moon with craters, dark blue hills, giant mushrooms (shroom()). o.dark 0-1 puts the lights out.",
+  "Starfish": "sfish() in kit/more.js. Flying fish, dark blue-green, big teeth, a gold star on a stalk on its head. From far away they look like stars. Floor 21, power 15,000 each.",
+  "The sky whale": "whale() in kit/more.js. A dark blue whale with wings and a pale belly, eye as big as a barn. Friendly, and frightened. First seen flying past the moon at the end of episode 20.",
+  "The wolf made of night": "nwolf() in kit/more.js: one huge black wolf with two yellow eyes and a purple edge, stars missing where it stands. Really a pack of seventy small ones, wolfie(). Floor 22, power 140,000 together, 2,000 each."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -151,7 +155,7 @@
    "power": 5150,
    "from": 10,
    "to": null,
-   "does": "The lamp lights up when Levi is scared: the more scared, the brighter. He cannot turn it on or off himself. When he is happy it is dark. It is only a light: it does no damage. Very bright light makes other people squint.",
+   "does": "The lamp lights up when Levi is scared: the more scared, the brighter. He cannot turn it on or off himself. When he is happy it is dark. It is only a light: it does no damage. Very bright light makes other people squint. Things that like a light will follow it (episode 21). His friends can make it brighter by scaring him on purpose.",
    "looks": "yellow miner's helmet with a round lamp, worn over the purple hat with the bobble sticking out. Drawn automatically by tib() when window.LAMP is set: put window.BOOTS=0;window.LAMP=0; at the top of shots.js in every episode from 11 on. Brightness follows his face (wow and gulp are brightest)."
   },
   "Rabbit Gloves": {
@@ -180,7 +184,7 @@
    "power": 27000,
    "from": 20,
    "to": null,
-   "does": "While people are cheering for Levi, nothing can hurt him. The moment they stop, it is just a coat. No cheering, no protection. It does nothing else.",
+   "does": "While people are cheering for Levi, nothing can hurt him. The moment they stop, it is just a coat. No cheering, no protection. It does nothing else. The cheering has to be meant: a bored 'Hooray' does not count (episode 22). One person who really means it is enough.",
    "looks": "gold with red and gold tassels, sparkles and a red number 1 badge. Drawn automatically by tib() when window.COAT is set: put window.COAT=0; at the top of shots.js in every episode from 21 on."
   }
  },
@@ -267,9 +271,17 @@
   "Rook has seen the Champion before and would not fight him. 'Hold on to your things.'",
   "Floor 20: the Champion (power 60,000) is a machine built from other people's lost things, every piece marked SOLD with a name under it. He took Levi's gloves and lamp hat, so Levi's power fell to 14,210. Levi read out the labels like a delivery round and the crowd came down and took everything back, so all that was left was a tin box. One boss, 50 kills, and the Champion's Coat dropped. Levi got his gloves and hat back. The Door got his umbrella back, Margaret her saucepan.",
   "The prize money was one coin with Mr Tender on it: 'I shall have to start collecting you.'",
-  "Episode 20 ends at a little door behind the Champion's chair, with a moon behind it, twenty floors underground. Nib: 'That's not our moon.'"
+  "Episode 20 ends at a little door behind the Champion's chair, with a moon behind it, twenty floors underground. Nib: 'That's not our moon.'",
+  "Floor 21 is outside, twenty-one floors underground: hills, a sky and the wrong moon. Everything is bigger down here, even the mushrooms. Latch says the moon is looking at him.",
+  "Starfish (power 15,000 each, eighteen of them) are fish with a star on their heads. They hunt lights, so the more scared Levi was, the brighter his lamp got and the closer they came. He dropped the anchor on one. Then his friends scared him on purpose ('You left the oven on'), the other seventeen came together, he used both jumps and dropped the anchor on them. 18 kills.",
+  "Levi may really have left the oven on. Nib: 'We'll find out.'",
+  "The sky whale was not hungry, it was running away from the wolf. Episode 21 ends with the stars going out: 'Clouds don't have teeth.'",
+  "The wolf made of night (floor 22, power 140,000) is not there unless it is biting you. The anchor went straight through it. Levi hit it on the nose with his mum's wooden spoon while it chewed his leg, and it said ow. By the light of his lamp he saw it was seventy little wolves.",
+  "Mab fixed Levi's bitten leg after he touched her flowers. She hit him into a tree.",
+  "Levi lay down and shouted 'dinner', so all seventy bit him at once while his friends cheered and the coat protected him. Latch ran out of breath and Mab got the hiccups. Nib was the last one cheering, and he meant it: 'Come on, Levi.' The anchor landed on the wolves and on Levi. 70 kills. The stars came back. Nib says he was not cheering.",
+  "Episode 22 ends with the hat, the coat and the anchor all humming the same note (this is the set bonus of episode 23). Nib: 'Levi. Don't move.'"
  ],
- "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000).",
+ "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93).",
  "log": [
   {
    "ep": 1,
@@ -623,6 +635,59 @@
    "drops": [
     "Champion's Coat"
    ],
+   "gear_on": [
+    "Anchor of the Sky",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves",
+    "Champion's Coat"
+   ]
+  },
+  {
+   "ep": 21,
+   "power_start": 48000,
+   "power_end": 48000,
+   "counter_start": 5,
+   "counter_end": 23,
+   "kills": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "drops": [],
+   "gear_on": [
+    "Anchor of the Sky",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves",
+    "Champion's Coat"
+   ]
+  },
+  {
+   "ep": 22,
+   "power_start": 48000,
+   "power_end": 48000,
+   "counter_start": 23,
+   "counter_end": 93,
+   "kills": [
+    70
+   ],
+   "drops": [],
    "gear_on": [
     "Anchor of the Sky",
     "Bat Boots",

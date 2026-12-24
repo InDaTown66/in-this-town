@@ -93,3 +93,8 @@ Levi slots are 14:00 and 20:00 UK, but only 20:00 on Wednesdays and Sundays (one
 - After `P(...)`, use `X.stroke(LP)` to draw over the same line in another colour. `X.stroke()` alone hits the wrong shape.
 - Several episodes in one go: record each guest once for all the episodes and share it with `kit/split_takes.py`. Levi took two recordings an episode. The whole batch of six cost about 7,000 credits.
 - Floor 21 is "The Moon Underground": moonsky() at the bottom of ep20/shots.js draws the sky, the moon and the huge thing that flies past it.
+
+## Added after episodes 21 and 22 (study these as the newest examples)
+- kit/more.js now also has: edge (P with any outline colour), glow, bigstar, shroom, moonland (floors 21 to 29, four views with `v`, `dark`), sfish (starfish, side or `front:1`), whale, nwolf (the wolf made of night), wolfie (one little wolf). Dark characters need a coloured edge or they vanish in the night.
+- Captions sit at y 1610: a small Levi at the bottom of the picture must be .66 or smaller at y 1970, or 1.3 or bigger at y 1890, or the words cover his face.
+- Guests can be recorded once for two episodes: their recordings came back with word timings already in the status file (media[].words), so only Levi needed the free transcripts. Two episodes cost about 2,600 credits.
