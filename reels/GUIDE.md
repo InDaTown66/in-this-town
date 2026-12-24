@@ -25,3 +25,6 @@ The user asked on 24 December for 2 new videos for each account every day at 5am
 ## Posting days (24 December, the user's rule, all accounts)
 Two posts a day per account, EXCEPT Wednesdays and Sundays: only one, in the evening. Levi slots: 14:00 and 20:00, but only 20:00 on Wednesday and Sunday. Mythology: 12:00 and 18:00, but only 18:00 on Wednesday and Sunday. "The next free slot" always means a slot allowed by this rule, so never give an episode 14:00 on a Wednesday or Sunday.
 Strange history (freakyhistorystory): 13:00 and 19:00, but only 19:00 on Wednesday and Sunday.
+
+## Notes from the 24 December 4:36 run
+`python3 mk.py ID result.json` turns the saved speech result into script.json, voice.wav and lines.json. The finished creative_get_flow_run_status result sometimes already holds the word timings (media[0].words); if not, transcribe the finished recording (free, check with estimate_only). `bash pv.sh ID` makes a sheet with three moments of every shot. upload_asset and publish_files only accept files copied into the session scratchpad. PAL=4 is the Japanese palette (gold leaf, indigo, red) with kimono, kami, sunface, rooster, mirrorj, torii and shrinej in mythkit.js. Bat, plane, jeep, hangar are in hist19/shots.js; sailing ship, coal, crab, barrel, coins in hist20/shots.js.

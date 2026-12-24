@@ -36,8 +36,8 @@ M={
 'hist18':("She was on all three ships",6.4,"The Olympic. The Titanic. The Britannic. Violet Jessop was on every one. 🚢\n\nThen she went back to work.","#history #strangehistory #titanic"),
 'myth19':("Killed by a sprig of mistletoe",3.9,"Fire, iron, stones and snakes all promised not to hurt him. Nobody asked the mistletoe. 🌿\n\nThe death of Baldr, from the old Norse stories.","#mythology #norsemythology #loki"),
 'hist19':("America's real-life bat bomb",3.6,"Tiny bombs. Real bats. One open door. 🦇\n\nThe idea came from a dentist, and the president said he wasn't a nut.","#history #strangehistory #ww2"),
-'myth20':("The day the sun went on strike",8.0,"The sun hid in a cave, so the gods threw a party outside. ☀️\n\nA story from Japan, more than a thousand years old.","#mythology #japanesemythology #amaterasu"),
-'hist20':("The luckiest fool in America",20.0,"He sold bed warmers to the Caribbean and coal to Newcastle. It worked. 🎩\n\nTimothy Dexter, who also went to his own funeral.","#history #strangehistory #timothydexter"),
+'myth20':("The day the sun went on strike",2.6,"The sun hid in a cave, so the gods threw a party outside. ☀️\n\nA story from Japan, more than a thousand years old.","#mythology #japanesemythology #amaterasu"),
+'hist20':("The luckiest fool in America",3.5,"He sold bed warmers to the Caribbean and coal to Newcastle. It worked. 🎩\n\nTimothy Dexter, who also went to his own funeral.","#history #strangehistory #timothydexter"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
