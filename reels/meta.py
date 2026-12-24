@@ -40,7 +40,7 @@ M={
 'hist20':("The luckiest fool in America",3.5,"He sold bed warmers to the Caribbean and coal to Newcastle. It worked. 🎩\n\nTimothy Dexter, who also went to his own funeral.","#history #strangehistory #timothydexter"),
 'myth21':("The man who was granted forever",21.6,"She asked Zeus to let him live forever. She forgot one tiny detail. ⏳\n\nThink of Tithonus next time you hear a cicada.","#mythology #greekmythology #tithonus"),
 'hist21':("The baboon who ran the railway",3.6,"Signalman wanted. Must have own tail. 🐒\n\nJack the baboon worked the railway signals in South Africa for nine years.","#history #strangehistory #railway"),
-'myth22':("There used to be ten suns",7.0,"Ten suns, one archer, and a rabbit that really is on the moon. 🏹\n\nA story from China, still told every Mid-Autumn Festival.","#mythology #chinesemythology #change"),
+'myth22':("There used to be ten suns",2.6,"Ten suns, one archer, and a rabbit that really is on the moon. 🏹\n\nA story from China, still told every Mid-Autumn Festival.","#mythology #chinesemythology #change"),
 'hist22':("The bat people on the moon",24.3,"Bison, one-horned goats and bat people. On the moon. In the newspaper. 🦇\n\nThe Great Moon Hoax of 1835.","#history #strangehistory #moonhoax"),
 }
 def rec(k):
