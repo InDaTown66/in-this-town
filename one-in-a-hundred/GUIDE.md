@@ -76,3 +76,6 @@ kit/life.js now makes everyone breathe, blink, talk in time with the voice and m
 - Do not call a list `ST`, `S2` or `CUES` twice in shots.js: `ST` is already used by the kit.
 - kit/more.js now also has: mab with moods (calm, smile, shut, angry, and `fist`), mum_, mead (floor 8), bolty and house, penny, coinface (Mr Tender on a coin), cleaner. The end card includes Mab.
 - Keep growls, thunder and crashes off the exact moment of a spoken word: one growl hid the word "mood" in Episode 8 until it was moved.
+
+## Posting days (24 December, the user rule)
+Levi slots are 14:00 and 20:00 UK, but only 20:00 on Wednesdays and Sundays (one post on those days). "The next free slot" always follows this rule: never give an episode 14:00 on a Wednesday or Sunday. This replaces any older slot rule above.
