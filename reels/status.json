@@ -19,7 +19,7 @@
    "file": "reels/myth01.mp4",
    "rev": 1,
    "cover_ms": 19900,
-   "post_after": "2026-12-24 12:00",
+   "post_after": null,
    "caption": "Medusa wasn't born a monster. 🐍\n\nAt least, not in Ovid's version. And the Greeks put her face on their shields for a reason.\n\nFollow for a new myth every day.\n\n#mythology #greekmythology #medusa #myths #storytime",
    "posted": null
   },
@@ -32,6 +32,204 @@
    "cover_ms": 5000,
    "post_after": null,
    "caption": "In 1518, a city tried to cure a dancing plague with more dancing. 💃\n\nNobody knows for certain why it started.\n\nFollow for a new strange true story every day.\n\n#history #strangehistory #dancingplague #medieval #storytime",
+   "posted": null
+  },
+  {
+   "id": "myth02",
+   "account": "myths",
+   "title": "The half of Icarus everyone forgets",
+   "file": "reels/myth02.mp4",
+   "rev": 1,
+   "cover_ms": 44900,
+   "post_after": null,
+   "caption": "Icarus was warned about TWO things. Everyone forgets the second. 🪶\n\nToo high, the sun melts the wax. Too low, the sea takes you.\n\nFollow for a new myth every day.\n\n#mythology #greekmythology #icarus #myths #storytime",
+   "posted": null
+  },
+  {
+   "id": "myth03",
+   "account": "myths",
+   "title": "Pandora never had a box",
+   "file": "reels/myth03.mp4",
+   "rev": 1,
+   "cover_ms": 27200,
+   "post_after": null,
+   "caption": "Pandora never had a box. It was a jar. 🏺\n\nOne wrong word in a translation, and we've been saying it ever since.\n\nFollow for a new myth every day.\n\n#mythology #greekmythology #pandora #myths #storytime",
+   "posted": null
+  },
+  {
+   "id": "myth04",
+   "account": "myths",
+   "title": "Achilles' heel isn't in the Iliad",
+   "file": "reels/myth04.mp4",
+   "rev": 1,
+   "cover_ms": 1200,
+   "post_after": null,
+   "caption": "The Achilles heel isn't in Homer's Iliad. 🛡️\n\nIn that story he gets hurt, he bleeds, and he fights anyway.\n\nFollow for a new myth every day.\n\n#mythology #greekmythology #achilles #myths #storytime",
+   "posted": null
+  },
+  {
+   "id": "myth05",
+   "account": "myths",
+   "title": "King Midas had donkey's ears",
+   "file": "reels/myth05.mp4",
+   "rev": 1,
+   "cover_ms": 47500,
+   "post_after": null,
+   "caption": "Everyone knows about the gold. Almost nobody knows about the ears. 🤫\n\nNever tell a secret to a hole in the ground.\n\nFollow for a new myth every day.\n\n#mythology #greekmythology #kingmidas #myths #storytime",
+   "posted": null
+  },
+  {
+   "id": "myth06",
+   "account": "myths",
+   "title": "The man who cheated death twice",
+   "file": "reels/myth06.mp4",
+   "rev": 1,
+   "cover_ms": 16600,
+   "post_after": null,
+   "caption": "Sisyphus locked Death in chains, so nobody on earth could die. ⛓️\n\nThen he cheated him again. That's why he got the boulder.\n\nFollow for a new myth every day.\n\n#mythology #greekmythology #sisyphus #myths #storytime",
+   "posted": null
+  },
+  {
+   "id": "myth07",
+   "account": "myths",
+   "title": "Why winter happens, in a few seeds",
+   "file": "reels/myth07.mp4",
+   "rev": 1,
+   "cover_ms": 31600,
+   "post_after": null,
+   "caption": "The Greeks blamed winter on a pomegranate. ❄️\n\nIf you eat in the underworld, you have to come back.\n\nFollow for a new myth every day.\n\n#mythology #greekmythology #persephone #myths #storytime",
+   "posted": null
+  },
+  {
+   "id": "myth08",
+   "account": "myths",
+   "title": "He looked back too soon",
+   "file": "reels/myth08.mp4",
+   "rev": 1,
+   "cover_ms": 36900,
+   "post_after": null,
+   "caption": "He was a few steps from bringing her home. Then he looked back. 🎶\n\nWould you have looked?\n\nFollow for a new myth every day.\n\n#mythology #greekmythology #orpheus #myths #storytime",
+   "posted": null
+  },
+  {
+   "id": "myth09",
+   "account": "myths",
+   "title": "The Minotaur had a name",
+   "file": "reels/myth09.mp4",
+   "rev": 1,
+   "cover_ms": 22800,
+   "post_after": null,
+   "caption": "The Minotaur had a real name, and it meant the starry one. ✨\n\nHardly anyone remembers it.\n\nFollow for a new myth every day.\n\n#mythology #greekmythology #minotaur #myths #storytime",
+   "posted": null
+  },
+  {
+   "id": "myth10",
+   "account": "myths",
+   "title": "Loki is the mother of a horse",
+   "file": "reels/myth10.mp4",
+   "rev": 1,
+   "cover_ms": 48600,
+   "post_after": null,
+   "caption": "Loki isn't only the father of monsters. He's also somebody's mum. 🐴\n\nAnd the baby had eight legs.\n\nFollow for a new myth every day.\n\n#mythology #norsemythology #loki #myths #storytime",
+   "posted": null
+  },
+  {
+   "id": "hist02",
+   "account": "history",
+   "title": "The dead pope who was put on trial",
+   "file": "reels/hist02.mp4",
+   "rev": 1,
+   "cover_ms": 17200,
+   "post_after": null,
+   "caption": "In 897, a pope was put on trial. He'd been dead for months. ⚖️\n\nThey still made someone answer for him.\n\nFollow for a new strange true story every day.\n\n#history #strangehistory #medieval #storytime",
+   "posted": null
+  },
+  {
+   "id": "hist03",
+   "account": "history",
+   "title": "The pig that was tried for murder",
+   "file": "reels/hist03.mp4",
+   "rev": 1,
+   "cover_ms": 2600,
+   "post_after": null,
+   "caption": "In 1457, a pig was put on trial for murder. In a real court. 🐷\n\nHer six piglets were let off. Not enough evidence.\n\nFollow for a new strange true story every day.\n\n#history #strangehistory #medieval #storytime",
+   "posted": null
+  },
+  {
+   "id": "hist04",
+   "account": "history",
+   "title": "Thrown from a window, started a war",
+   "file": "reels/hist04.mp4",
+   "rev": 1,
+   "cover_ms": 2400,
+   "post_after": null,
+   "caption": "Three men were thrown 70 feet from a castle window. All three lived. 🪟\n\nAngels, or a pile of dung? It depends who you ask.\n\nFollow for a new strange true story every day.\n\n#history #strangehistory #prague #storytime",
+   "posted": null
+  },
+  {
+   "id": "hist05",
+   "account": "history",
+   "title": "The war over a bucket",
+   "file": "reels/hist05.mp4",
+   "rev": 1,
+   "cover_ms": 25900,
+   "post_after": null,
+   "caption": "Two Italian cities. One stolen bucket. 🪣\n\nIt probably didn't start the war, but Modena still has it.\n\nFollow for a new strange true story every day.\n\n#history #strangehistory #italy #storytime",
+   "posted": null
+  },
+  {
+   "id": "hist06",
+   "account": "history",
+   "title": "Australia lost a war to emus",
+   "file": "reels/hist06.mp4",
+   "rev": 1,
+   "cover_ms": 5300,
+   "post_after": null,
+   "caption": "In 1932, Australia sent machine guns to fight some birds. The birds won. 🐦\n\nNo soldiers were hurt. Their pride was.\n\nFollow for a new strange true story every day.\n\n#history #strangehistory #emuwar #storytime",
+   "posted": null
+  },
+  {
+   "id": "hist07",
+   "account": "history",
+   "title": "Metal nose, psychic jester, drunk elk",
+   "file": "reels/hist07.mp4",
+   "rev": 1,
+   "cover_ms": 28800,
+   "post_after": null,
+   "caption": "A metal nose, a jester under the table, and an elk that liked beer. 🍺\n\nHe was also one of the greatest astronomers ever.\n\nFollow for a new strange true story every day.\n\n#history #strangehistory #astronomy #storytime",
+   "posted": null
+  },
+  {
+   "id": "hist08",
+   "account": "history",
+   "title": "The worst meeting in history",
+   "file": "reels/hist08.mp4",
+   "rev": 1,
+   "cover_ms": 20600,
+   "post_after": null,
+   "caption": "A king called an important meeting. The floor had other ideas. 🚽\n\nThis really happened in Erfurt in 1184.\n\nFollow for a new strange true story every day.\n\n#history #strangehistory #medieval #storytime",
+   "posted": null
+  },
+  {
+   "id": "hist09",
+   "account": "history",
+   "title": "The 11 days that never happened",
+   "file": "reels/hist09.mp4",
+   "rev": 1,
+   "cover_ms": 9600,
+   "post_after": null,
+   "caption": "Britain went to bed on 2 September and woke up on the 14th. 📅\n\nIt's still why the UK tax year ends on 5 April.\n\nFollow for a new strange true story every day.\n\n#history #strangehistory #ukhistory #storytime",
+   "posted": null
+  },
+  {
+   "id": "hist10",
+   "account": "history",
+   "title": "The great London beer flood",
+   "file": "reels/hist10.mp4",
+   "rev": 1,
+   "cover_ms": 3000,
+   "post_after": null,
+   "caption": "In 1814, a wave of beer swept through London. 🌊\n\nEight people died, and the brewery never had to pay their families a penny.\n\nFollow for a new strange true story every day.\n\n#history #strangehistory #londonhistory #storytime",
    "posted": null
   }
  ]
