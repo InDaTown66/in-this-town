@@ -46,6 +46,10 @@ M={
 'hist23':("The fake of the fake",28.5,"A stone giant, a showman, and a copy of a fake. 🗿\n\nThe Cardiff Giant fooled thousands of people in 1869.","#history #strangehistory #cardiffgiant"),
 'myth24':("The woman made of flowers",17.3,"Two wizards made a wife out of flowers. Nobody asked her. 🦉\n\nThis is Blodeuwedd, from the old Welsh stories.","#mythology #welshmythology #blodeuwedd"),
 'hist24':("He tricked France into eating potatoes",12.0,"Want people to try something? Tell them it's guarded. 🥔\n\nParmentier, the man people still thank with potatoes.","#history #strangehistory #potato"),
+'myth25':("The hero called Nobody",3.6,"One giant, one eye, and the best fake name in history. 👁️\n\nThis is Odysseus and the Cyclops, from Homer's Odyssey.","#mythology #greekmythology #odyssey"),
+'hist25':("The chess machine that beat Napoleon",22.9,"A robot chess champion. In 1770. ♟️\n\nThe Mechanical Turk fooled people for more than eighty years.","#history #strangehistory #chess"),
+'myth26':("The giant who dressed as a baby",4.2,"How do you win a fight with a bigger giant? Bonnet. Cradle. Beard. 👶\n\nThis is Finn McCool, from the Irish legend of the Giant's Causeway.","#mythology #irishmythology #giantscauseway"),
+'hist26':("The Emperor of the United States",5.0,"He was broke. He was the Emperor. San Francisco said fine. 👑\n\nEmperor Norton the First, 1859 to 1880.","#history #strangehistory #emperornorton"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'

@@ -539,6 +539,28 @@
    "post_after": null,
    "caption": "Want people to try something? Tell them it's guarded. 🥔\n\nParmentier, the man people still thank with potatoes.\n\nFollow for a new strange true story every day.\n\n#history #strangehistory #potato #storytime",
    "posted": null
+  },
+  {
+   "id": "myth25",
+   "account": "myths",
+   "title": "The hero called Nobody",
+   "file": "reels/myth25.mp4",
+   "rev": 1,
+   "cover_ms": 3600,
+   "post_after": null,
+   "caption": "One giant, one eye, and the best fake name in history. 👁️\n\nThis is Odysseus and the Cyclops, from Homer's Odyssey.\n\nFollow for a new myth every day.\n\n#mythology #greekmythology #odyssey #myths #storytime",
+   "posted": null
+  },
+  {
+   "id": "hist25",
+   "account": "history",
+   "title": "The chess machine that beat Napoleon",
+   "file": "reels/hist25.mp4",
+   "rev": 1,
+   "cover_ms": 22900,
+   "post_after": null,
+   "caption": "A robot chess champion. In 1770. ♟️\n\nThe Mechanical Turk fooled people for more than eighty years.\n\nFollow for a new strange true story every day.\n\n#history #strangehistory #chess #storytime",
+   "posted": null
   }
  ]
 }
