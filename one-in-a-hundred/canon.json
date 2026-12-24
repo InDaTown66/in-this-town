@@ -75,9 +75,14 @@
    "name": "The Copper Twins",
    "id": "ZEcx3Wdpj4EvM8PltzHY",
    "how": "slow and metallic. One voice for both, because they share one life. From episode 16."
+  },
+  "K": {
+   "name": "Sir Even (the Fair Knight)",
+   "id": "fGIZlgPQ75MMlvQ6WxgY",
+   "how": "old, posh, jolly, very polite. Delighted by anything fair. From episode 24."
   }
  },
- "guest_letters": "E F G H I J O are taken. Next guests: K P Q S U V W. Add them here with a voice id the first time they speak, and keep that voice for ever.",
+ "guest_letters": "E F G H I J K O are taken. Next guests: P Q S U V W. Add them here with a voice id the first time they speak, and keep that voice for ever.",
  "looks": {
   "Levi": "always tib() from kit/lib.js: purple hat with cream bobble, red scarf, teal coat, yellow patch. New gear is drawn ON TOP and then stays on in every later episode until lost.",
   "Nib": "always nib(). Flies on the left near Levi.",
@@ -107,7 +112,11 @@
   "Floor 21 onwards, the Moon Underground": "moonland() in kit/more.js: navy sky, stars, big pale moon with craters, dark blue hills, giant mushrooms (shroom()). o.dark 0-1 puts the lights out.",
   "Starfish": "sfish() in kit/more.js. Flying fish, dark blue-green, big teeth, a gold star on a stalk on its head. From far away they look like stars. Floor 21, power 15,000 each.",
   "The sky whale": "whale() in kit/more.js. A dark blue whale with wings and a pale belly, eye as big as a barn. Friendly, and frightened. First seen flying past the moon at the end of episode 20.",
-  "The wolf made of night": "nwolf() in kit/more.js: one huge black wolf with two yellow eyes and a purple edge, stars missing where it stands. Really a pack of seventy small ones, wolfie(). Floor 22, power 140,000 together, 2,000 each."
+  "The wolf made of night": "nwolf() in kit/more.js: one huge black wolf with two yellow eyes and a purple edge, stars missing where it stands. Really a pack of seventy small ones, wolfie(). Floor 22, power 140,000 together, 2,000 each.",
+  "Moon herons": "heron() in kit/more.js. White-blue birds on legs a hundred metres tall, long orange beak, one plume. From the ground you only see hleg(), which look like thin trees. Floor 23, power 80,000 each.",
+  "Lightning Step": "lstep() in kit/more.js: a jagged gold and white streak from where he was to where he looked. When it is ready the hat, coat and anchor have hum rings round them.",
+  "Sir Even": "sireven() in kit/more.js. Round old knight in enormous iron armour, left half silver and right half dark blue, white moustache, a pair of scales on his helmet.",
+  "The moon crab": "mcrab() in kit/more.js. Purple crab as big as a house, two exactly equal claws. Floor 24, power 40,000."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -198,6 +207,12 @@
    "from": 8,
    "power": 0,
    "does": "Mab's magic ONLY works when she is properly angry. Whatever she hits then gets fixed: hurt people get better, broken things mend, sick monsters turn back into what they really are. It throws you as hard as a real punch and it hurts. When she is calm all she can make is one tiny sparkle. Being called cute, sweet or small sets her off, and so does touching her flowers. She cannot kill anything with it: whatever she hits ends up healthy."
+  },
+  "Lightning Step": {
+   "from": 23,
+   "power": 12000,
+   "does": "The set power. It only works while Levi is wearing three Legendary pieces (now the Miner's Lamp Hat, the Champion's Coat and the Anchor of the Sky). The hat picks the place, the coat does the lightning, the anchor makes him stop. He goes to wherever he is LOOKING, in a straight line, as fast as lightning. Anything in the way gets hit by the lightning. Limits: (1) his lamp's light has to reach the place, and it is only bright when he is scared, so the more scared he is the further he can go; (2) afterwards the three pieces need three seconds before they hum and it works again; (3) it goes where he looks even if he did not mean to look; (4) it does not hold him up: if he steps into the sky, he falls. Take one of the three off and it stops working (and he loses its 12,000 power).",
+   "beats": "four Moon Herons of 80,000, one after the other; a moon crab of 40,000"
   }
  },
  "facts": [
@@ -279,9 +294,19 @@
   "The wolf made of night (floor 22, power 140,000) is not there unless it is biting you. The anchor went straight through it. Levi hit it on the nose with his mum's wooden spoon while it chewed his leg, and it said ow. By the light of his lamp he saw it was seventy little wolves.",
   "Mab fixed Levi's bitten leg after he touched her flowers. She hit him into a tree.",
   "Levi lay down and shouted 'dinner', so all seventy bit him at once while his friends cheered and the coat protected him. Latch ran out of breath and Mab got the hiccups. Nib was the last one cheering, and he meant it: 'Come on, Levi.' The anchor landed on the wolves and on Levi. 70 kills. The stars came back. Nib says he was not cheering.",
-  "Episode 22 ends with the hat, the coat and the anchor all humming the same note (this is the set bonus of episode 23). Nib: 'Levi. Don't move.'"
+  "Episode 22 ends with the hat, the coat and the anchor all humming the same note (this is the set bonus of episode 23). Nib: 'Levi. Don't move.'",
+  "Episode 23: the three Legendary pieces Levi wears woke up as a set (Nib: 'They've woken up'). Power 60,000. By accident he stepped into a mushroom, a lake and a wall.",
+  "Floor 23 looks like a forest of very tall thin trees. They are the legs of four Moon Herons (power 80,000 each). The anchor on a toe did nothing.",
+  "A heron took Nib, a paper bird, for its nest. Levi had never been so scared, so his lamp lit up the whole sky. He stepped through all four herons, falling for three seconds between each one, and used his boots' extra jump to wait. The last time he looked at Nib, not at the bird. 4 kills. Nib only said 'You're late.'",
+  "Mab told him 'Whatever you do, don't look down.' He looked down on purpose at the end, because that is how you land.",
+  "Episode 23 ends at a sign on the stairs: FAIR FIGHTS ONLY. Nib: 'You only win the other kind.'",
+  "Floor 24 is perfectly tidy and has two of everything. Levi beat a moon crab (power 40,000) in one step and felt brilliant. 1 kill.",
+  "Sir Even, the Fair Knight, has no power of his own: he always has exactly the same power as whoever he is fighting. He copies the number, not the gear or the tricks. He caught the anchor and gave it back. Hours of draws, four biscuits each. Mab cheered for him too: 'He asked nicely.'",
+  "Levi won by getting worse. He took off everything (power 3), so Sir Even was power 3 too, inside solid iron armour he could no longer lift. One bonk with mum's wooden spoon. He is not a kill: he had never lost before and he loved it. He is a friend now.",
+  "Levi: 'I know how to be a three. I've done it before.' (Remember this for episodes 30 to 32.)",
+  "Sir Even warned them that floor 25 is not fair at all. Episode 24 ends with a hand as big as a bed coming up the stairs and patting Mab on the head. Nib: 'Everybody run.'"
  ],
- "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93).",
+ "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Plan: episode 25 has exactly 1 kill (99), episode 26 none (stuck on 99 on the empty floor), and the statue in episode 27 is number 100 and drops the Second Shadow.",
  "log": [
   {
    "ep": 1,
@@ -686,6 +711,45 @@
    "counter_end": 93,
    "kills": [
     70
+   ],
+   "drops": [],
+   "gear_on": [
+    "Anchor of the Sky",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves",
+    "Champion's Coat"
+   ]
+  },
+  {
+   "ep": 23,
+   "power_start": 48000,
+   "power_end": 60000,
+   "counter_start": 93,
+   "counter_end": 97,
+   "kills": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "drops": [],
+   "gear_on": [
+    "Anchor of the Sky",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves",
+    "Champion's Coat"
+   ]
+  },
+  {
+   "ep": 24,
+   "power_start": 60000,
+   "power_end": 60000,
+   "counter_start": 97,
+   "counter_end": 98,
+   "kills": [
+    1
    ],
    "drops": [],
    "gear_on": [

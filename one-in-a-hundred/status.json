@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 22,
-  "power": 48000,
+  "after_episode": 23,
+  "power": 60000,
   "weapon": "Anchor of the Sky (Legendary) + Bat Boots (Epic) + Miner's Lamp Hat (Legendary) + Rabbit Gloves (Epic) + Champion's Coat (Legendary)",
-  "kills_since_drop": 93,
-  "next_floor": 23
+  "kills_since_drop": 97,
+  "next_floor": 24
  },
  "episodes": [
   {
@@ -337,10 +337,22 @@
     "youtube": null
    },
    "post_after": "2027-01-04 14:00"
+  },
+  {
+   "n": 23,
+   "file": "ep23.mp4",
+   "approved": false,
+   "title": "He goes wherever he LOOKS. Nobody show him a wall",
+   "cover_ms": 8600,
+   "instagram_caption": "I have a new power. I go wherever I look. Please nobody show me a wall. ⚡🧱\n\nOne in a Hundred – Episode 23 of 60\nThen something flew off with Nib. And it's a very long way up.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
  "making": {
-  "23": "started 2026-12-24 22:55",
   "24": "started 2026-12-24 22:55"
  }
 }

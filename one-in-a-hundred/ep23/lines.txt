@@ -1,0 +1,39 @@
+h1|T|0.45|I've got a new power. Wherever I look, I go. At the speed of lightning.
+h2|T|1.5|So please. Nobody show me a wall.
+n1|T|0.5|It started with the humming. My hat, my coat and my anchor, all on the same note. And Nib said, don't move.
+n2|T|0.7|So I moved.
+n3|T|0.6|I looked at a mushroom. And then I was inside the mushroom.
+n4|N|0.4|It's a set. Three Legendaries. They've woken up.
+n5|N|0.7|Power, sixty thousand.
+r1|T|0.5|Here's how it works. My hat picks the place. My coat does the lightning. And my anchor makes me stop.
+r2|T|0.5|Anything in the way goes bang. Then they need three seconds, to start humming again.
+r3|M|0.4|Just don't look at the lake.
+r4|T|1.6|I looked at the lake.
+w1|T|0.5|Floor twenty-three was a forest. Very tall trees. Very thin. No leaves.
+w2|C|0.5|I don't like these trees.
+w3|T|1.0|I said, Latch, they're only trees. And then one of them picked up its foot.
+w4|T|0.7|It wasn't a forest. It was legs.
+w5|N|0.7|Moon herons. Power, eighty thousand. Each.
+f1|T|1.7|There were four of them. And the only bit I could reach was a toe. So I dropped the anchor on it.
+f2|T|0.6|It didn't say ow. It just looked down.
+f3|T|0.8|Its beak was as long as a bus. My gloves dodged it once.
+f4|T|0.5|And then it saw Nib. A little paper bird. And it was building a nest.
+f5|N|0.5|Levi. Levi!
+f6|T|0.9|And he was gone. Straight up.
+p1|T|0.5|I can go wherever I look. But my light has to reach it. And my light only works when I'm scared.
+p2|T|0.6|I've been scared for twenty-three floors. But I'd never been scared like that.
+p3|T|1.0|And my hat lit up the whole sky.
+p4|M|0.6|Levi! Whatever you do, don't look down!
+k1|T|1.1|So I looked up.
+k2|T|0.4|One! Straight through the first bird, and out the other side. And then I was standing on nothing, a mile up.
+k3|T|1.1|Three seconds is a very long time, when you're falling.
+k4|T|0.4|Two! And I was falling again. So I used the jump in my boots. And I waited for the hum.
+k5|T|0.5|Three!
+k6|T|1.5|And the last one had Nib in its beak. I didn't look at the bird. I looked at him.
+k7|N|0.6|Ninety-seven. No drop.
+k8|T|0.3|I said, are you all right?
+k9|N|0.8|You're late.
+d1|T|0.5|And then we were both falling. I had no jumps left. So I did the one thing Mab told me not to do.
+d2|T|1.6|I looked down.
+e1|T|0.5|We landed next to some stairs. And there was a sign. It said, fair fights only.
+e2|N|3.4|That's bad. You only win the other kind.
