@@ -8,5 +8,4 @@ for k in sorted(b):
     L=[x for x in L if x['id']!=k]+[r]
 for x in L:
     if x['id']=='myth01' and x['status']=='needs-yes':x['post_at']=None
-o={'levi':0,'myths':1,'history':2};L.sort(key=lambda x:(o[x['account']],x['n']))
-open(P,'w').write('[\n'+',\n'.join(json.dumps(x,ensure_ascii=False) for x in L)+'\n]\n');print(len(L))
+open(P,'w').write(json.dumps(L,ensure_ascii=False,indent=1));print(len(L))
