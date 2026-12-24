@@ -98,3 +98,12 @@ Levi slots are 14:00 and 20:00 UK, but only 20:00 on Wednesdays and Sundays (one
 - kit/more.js now also has: edge (P with any outline colour), glow, bigstar, shroom, moonland (floors 21 to 29, four views with `v`, `dark`), sfish (starfish, side or `front:1`), whale, nwolf (the wolf made of night), wolfie (one little wolf). Dark characters need a coloured edge or they vanish in the night.
 - Captions sit at y 1610: a small Levi at the bottom of the picture must be .66 or smaller at y 1970, or 1.3 or bigger at y 1890, or the words cover his face.
 - Guests can be recorded once for two episodes: their recordings came back with word timings already in the status file (media[].words), so only Levi needed the free transcripts. Two episodes cost about 2,600 credits.
+
+## Added after episodes 23 and 24 (study these as the newest examples)
+- kit/more.js now also has: heron, hhead, hleg (the moon herons and their tree legs), fthr and fburst (feathers), stilts (floor 23), lstep (the Lightning Step streak), humr (hum rings when the set is ready), sireven and fsword (the Fair Knight), mcrab, tidy (floor 24), bhand (the huge hand from floor 25: green-grey, pink frilly cuff with pearls).
+- Lightning Step has strict limits: read it in canon.json under skills before using it.
+- To take gear off him for part of an episode, copy the first lines of ep24/shots.js (LAMP, COAT and BOOTS as getters that look at TT).
+- Counter plan: episode 25 has exactly 1 kill (99), episode 26 none, and episode 27 is number 100.
+- publish_video.sh is slow or stuck in a fresh session because it fetches the whole history. Use kit/publish_quick.sh NN instead (about 1 minute).
+- Two word checks at once while a render is running are very slow: run them one after the other.
+- An effect on the exact start of a word hid "anchor", "coat" and "dodged it once" from the checker. Put pops and chimes in the gap before the word.

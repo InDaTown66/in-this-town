@@ -1,0 +1,37 @@
+h1|T|0.4|This knight is exactly as strong as me. If I get stronger, he gets stronger.
+h2|T|0.9|So I'm going to get worse.
+n1|T|0.4|Floor twenty-four was very tidy. Two hills. Two trees. Two of everything, exactly the same.
+n2|T|0.5|And then a crab came out. It was as big as a house. Power, forty thousand.
+n3|T|1.3|I've got sixty. So I just looked at it.
+n4|N|0.5|Ninety-eight. No drop.
+n5|T|0.5|That was the easiest fight I've ever had. I felt brilliant.
+s1|K|0.6|Excuse me. That was not fair.
+s2|T|0.4|It was a knight, with a pair of scales on his head.
+s3|K|0.5|You had sixty thousand. The crab had forty. I am Sir Even, and I make things fair.
+s4|T|0.9|And his power went up, and up, and it stopped. Sixty thousand. Exactly.
+f1|T|0.6|So we had a fight. I hit him, and he hit me. At the same time. Just as hard.
+f2|T|0.9|I dropped the anchor on him. He held it up with one hand. Then he gave it back.
+f3|K|0.5|Isn't this lovely?
+f4|T|0.5|We fought for an hour. It was a draw. We stopped for tea. We had four biscuits each. And then it was another draw.
+c1|T|0.3|So I tried the coat. If my friends cheer, nothing can hurt me.
+c2|C|0.4|Go on, Levi!
+c3|K|0.5|Could somebody cheer for me, please? It's only fair.
+c4|M|0.4|Go on, Sir Even!
+c5|T|0.6|I said, Mab! She said, he asked nicely.
+g1|T|0.5|You can't beat somebody who's always exactly as good as you.
+g2|T|0.5|And then I looked at his armour. It was solid iron. It was enormous. And I thought, how strong do you have to be, just to stand up in that?
+g3|T|0.6|So I took off my hat.
+g4|N|0.4|What are you doing?
+g5|T|0.5|I said, I'm getting worse.
+g6|T|0.5|I took off my coat. I put down my anchor. I took off my gloves.
+g7|K|0.5|I say. Is it me, or is this getting heavy?
+g8|T|0.9|And then I took off my boots. Power, three.
+g9|T|0.5|I know how to be a three. I've done it before. He hadn't.
+k1|T|0.5|He couldn't lift his sword. He couldn't lift his arms. His knees were knocking.
+k2|T|1.9|So I got out my mum's wooden spoon. And I hit him on the hat. Once.
+k3|K|0.5|Good heavens. I've lost. I've never lost before. It's wonderful!
+k4|N|0.6|He's not a kill. He's just happy.
+e1|T|0.5|I put everything back on. Sixty thousand. And he popped up again, and shook my hand. Exactly as hard as I shook his.
+e2|K|0.8|Do be careful downstairs. It isn't fair down there at all.
+e3|T|1.3|And then a hand came up the stairs. It was as big as a bed. And it patted Mab on the head.
+e4|N|3.4|Everybody run.
