@@ -70,7 +70,9 @@
   "Penny": "penny() in kit/more.js. Tall thin old lady, grey bun with a pen through it, half-moon glasses, pearls, dark green dress. Shopkeeper on floor 9.",
   "Mr Tender on coins": "coinface() in kit/more.js. Every coin in the Stack has his face, eyes shut and no smile until he is listening.",
   "The cleaner": "cleaner() in kit/more.js. His name is Stan. Old man on floor 11, flat cap, grey moustache, blue overalls, big broom. Power 11,000.",
-  "The empty armour": "suit() in kit/more.js, made of the 22 bits in SP. Grey steel, red plume, black inside, two red lights for eyes. Gold when full of lightning. Floors 11 and 12, power 8,000."
+  "The empty armour": "suit() in kit/more.js, made of the 22 bits in SP. Grey steel, red plume, black inside, two red lights for eyes. Gold when full of lightning. Floors 11 and 12, power 8,000.",
+  "Lucky Hares": "hare() in kit/more.js. Boxing hares, red gloves, shorts, huge ears. o.big is the grey champion with the gold tooth. Floor 13.",
+  "The parcel": "parcel() in kit/more.js. Brown paper, red string and bow, a purple stamp with Mr Tender's face on it. Nobody has mentioned the stamp yet."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -120,6 +122,16 @@
    "to": null,
    "does": "The lamp lights up when Levi is scared: the more scared, the brighter. He cannot turn it on or off himself. When he is happy it is dark. It is only a light: it does no damage. Very bright light makes other people squint.",
    "looks": "yellow miner's helmet with a round lamp, worn over the purple hat with the bobble sticking out. Drawn automatically by tib() when window.LAMP is set: put window.BOOTS=0;window.LAMP=0; at the top of shots.js in every episode from 11 on. Brightness follows his face (wow and gulp are brightest)."
+  },
+  "Rabbit Gloves": {
+   "rarity": "Epic",
+   "slot": "gloves",
+   "power": 1640,
+   "from": 13,
+   "to": null,
+   "does": "Once in every fight, the gloves dodge ONE hit for him: they yank him sideways by the hands, whether he is ready or not. Then the ears go floppy and they do nothing until the fight is over and the ears stand up again. They dodge things that are coming at him. They do not help with traps he walks into himself, and they cannot hit back.",
+   "looks": "fluffy white mittens that are little rabbit faces, long ears, purple cuffs. Drawn automatically by tib() when window.GLOVES is set: put window.BOOTS=0;window.LAMP=0;window.GLOVES=0; at the top of shots.js in every episode from 14 on. window.GFLOP=t=>0..1 makes the ears floppy (1 = dodge used).",
+   "beats": "dodged a carrot, then not the second one"
   }
  },
  "skills": {
@@ -184,9 +196,14 @@
   "Mab can be made to heal by asking her nicely and then insulting her: Levi said 'You're very small.'",
   "The empty armour (power 8,000) hates people getting in it. It says 'No. Passengers.' It was only held up by the dark inside it. Levi climbed in, got scared, his lamp lit up, and it fell into 22 bits, which grew legs. They were still charged, so the ladle pulled them all in; he used both jumps and smashed them on the floor: 22 kills at once.",
   "Inside its helmet are the names of everyone who ever wore it, about a hundred, each marked SOLD. The last line had an L on it. Levi left the helmet on floor 12.",
-  "Episode 12 ends at the door of floor 13. The sign says GOOD LUCK with GOOD crossed out."
+  "Episode 12 ends at the door of floor 13. The sign says GOOD LUCK with GOOD crossed out.",
+  "Floor 13 is an evening field where the hares have all the luck. The sign GOOD LUCK with GOOD crossed out just says LUCK.",
+  "Lucky Hares (power 2,000 each, thirty of them) duck everything, always flat to the ground. Levi swung high so all thirty ducked, and Latch spat a whole ladder at them sideways: 30 kills at once. 'You can duck a thing that's high. You can jump a thing that's low. You can't do both.'",
+  "The oldest hare (power 3,000, gold tooth) was the 100th kill. Levi remembered Rook ('he waited where I was going to be'), looked at the hare's head and put the ladle on the floor. The hare ducked onto it.",
+  "Mab swung at a hare, it ducked, and she hit Levi instead: his back has never felt better.",
+  "Episode 13 ends at the bottom of the stairs with a parcel and no postman. The label says 'The Door, Floor 14'. Levi is a delivery boy and cannot leave a parcel. He knocked on it and it knocked back."
  ],
- "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills needed for the Rabbit Gloves.",
+ "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840).",
  "log": [
   {
    "ep": 1,
@@ -395,6 +412,26 @@
    ],
    "power_start": 6200,
    "power_end": 6200
+  },
+  {
+   "ep": 13,
+   "power_start": 6200,
+   "power_end": 7840,
+   "counter_start": 69,
+   "counter_end": 0,
+   "kills": [
+    30,
+    1
+   ],
+   "drops": [
+    "Rabbit Gloves"
+   ],
+   "gear_on": [
+    "Thunder Ladle",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves"
+   ]
   }
  ]
 }

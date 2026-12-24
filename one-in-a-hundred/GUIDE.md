@@ -79,3 +79,8 @@ kit/life.js now makes everyone breathe, blink, talk in time with the voice and m
 
 ## Posting days (24 December, the user rule)
 Levi slots are 14:00 and 20:00 UK, but only 20:00 on Wednesdays and Sundays (one post on those days). "The next free slot" always follows this rule: never give an episode 14:00 on a Wednesday or Sunday. This replaces any older slot rule above.
+
+## Added after episode 13
+- From Episode 14 on, start shots.js with `window.BOOTS=0;window.LAMP=0;window.GLOVES=0;` (Rabbit Gloves). `window.GFLOP=t=>0..1` flops the ears once the one dodge of that fight is used.
+- Time gags by word number instead of guessing: `const w=(id,n)=>J.lines.find(l=>l.id==id).words[n][1]` (words count from 0), as ep13/shots.js does.
+- kit/more.js now also has: hare, ladder, parcel, biscuit (the cat), gate (The Door), mat (doormats), bellows (the announcer).

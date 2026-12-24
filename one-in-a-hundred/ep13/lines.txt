@@ -1,0 +1,41 @@
+h1|T|0.3|There are thirty-one rabbits on this floor. I have swung at them two hundred times.
+h2|T|1.0|I've hit one ladder.
+n1|T|0.4|Floor thirteen. The sign said good luck, with the good crossed out. So it just said, luck.
+n2|T|0.5|And there is luck down here. There's loads of it. It's just all theirs.
+n3|T|0.5|You know how a rabbit's foot is lucky? These have got four each.
+n4|N|0.6|That's cheating.
+n5|T|0.9|Lucky Hares. Power, two thousand each. And they box.
+f1|T|0.4|I swung at the first one. He ducked.
+f2|T|0.6|I swung at the second one. He ducked. The third one was already ducking. He hadn't even seen me yet.
+f3|T|1.0|So I did the big one. Lightning. And they all took one step to the left.
+f4|T|1.3|Then it was their turn.
+u1|T|0.4|And the luck got worse. A mirror fell on me. My bootlace came undone. I don't have laces.
+u2|T|0.4|A bird did what birds do. On my hat.
+u3|N|0.8|Wasn't me.
+m1|T|0.4|Then one of them sniffed Mab's flowers. So she swung at him. He ducked.
+m2|T|1.0|I didn't.
+m3|T|0.8|On the bright side, my back has never felt better.
+t1|T|0.4|So I sat down, under a ladder, and I had a think.
+t2|T|0.4|Whatever I do, they go down. Always down. Flat as a rug.
+t3|T|0.5|You can duck a thing that's high. You can jump a thing that's low. You can't do both.
+t4|T|0.4|Latch. I need you to eat this ladder.
+t5|C|0.8|Is there any salt?
+t6|T|0.5|Then I ran at them, with the highest, silliest swing I've got. And thirty rabbits ducked.
+t7|T|1.2|Now!
+k1|T|0.6|It's bad luck to walk under a ladder. It's much worse when it comes at you sideways.
+k2|N|0.8|Thirty. That's ninety-nine.
+b1|T|0.4|One left. A big old one, with a gold tooth. Power, three thousand. He hadn't even got up yet.
+b2|T|0.5|He ducked my first swing. He ducked my second. He ducked my third while eating a carrot.
+b3|T|0.5|And then I remembered Rook. Rook never swung at where I was. He waited, where I was going to be.
+b4|T|0.5|So I looked at the rabbit's head. And I put my ladle on the floor.
+b5|T|1.2|He ducked really hard.
+d1|N|1.0|One hundred. Drop.
+d2|T|0.5|Rabbit Gloves. Epic. Power, one thousand, six hundred and forty.
+d3|T|0.6|They've got ears.
+d4|T|0.5|Once in every fight, they dodge for me. Just once. Then the ears go floppy, and I'm on my own.
+d5|T|0.8|Mab threw a carrot at my head. It works!
+d6|T|1.0|Latch threw another one. It only works once.
+e1|T|0.4|And at the bottom of the stairs, there was a parcel. No postman. Just a parcel.
+e2|T|0.5|The label said, The Door. Floor fourteen.
+e3|T|0.5|Now, I'm a delivery boy. I can't walk past a parcel. So I gave it a little knock, to see if it was hollow.
+e4|T|3.4|And it knocked back.
