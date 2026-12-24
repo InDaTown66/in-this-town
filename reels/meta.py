@@ -38,6 +38,10 @@ M={
 'hist19':("America's real-life bat bomb",3.6,"Tiny bombs. Real bats. One open door. 🦇\n\nThe idea came from a dentist, and the president said he wasn't a nut.","#history #strangehistory #ww2"),
 'myth20':("The day the sun went on strike",2.6,"The sun hid in a cave, so the gods threw a party outside. ☀️\n\nA story from Japan, more than a thousand years old.","#mythology #japanesemythology #amaterasu"),
 'hist20':("The luckiest fool in America",3.5,"He sold bed warmers to the Caribbean and coal to Newcastle. It worked. 🎩\n\nTimothy Dexter, who also went to his own funeral.","#history #strangehistory #timothydexter"),
+'myth21':("The man who was granted forever",21.6,"She asked Zeus to let him live forever. She forgot one tiny detail. ⏳\n\nThink of Tithonus next time you hear a cicada.","#mythology #greekmythology #tithonus"),
+'hist21':("The baboon who ran the railway",3.6,"Signalman wanted. Must have own tail. 🐒\n\nJack the baboon worked the railway signals in South Africa for nine years.","#history #strangehistory #railway"),
+'myth22':("There used to be ten suns",7.0,"Ten suns, one archer, and a rabbit that really is on the moon. 🏹\n\nA story from China, still told every Mid-Autumn Festival.","#mythology #chinesemythology #change"),
+'hist22':("The bat people on the moon",24.3,"Bison, one-horned goats and bat people. On the moon. In the newspaper. 🦇\n\nThe Great Moon Hoax of 1835.","#history #strangehistory #moonhoax"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
