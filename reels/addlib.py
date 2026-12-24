@@ -1,3 +1,4 @@
+# First save the LIVE library.json (read_file) to /home/claude/lib/site/library.json, and write blobs.json {"myth11":"<opaque_id>",...} with only the new ids.
 import json,sys;sys.path.insert(0,'/home/claude/reels')
 from meta import rec
 b=json.load(open('/home/claude/reels/blobs.json'));P='/home/claude/lib/site/library.json';L=json.load(open(P))

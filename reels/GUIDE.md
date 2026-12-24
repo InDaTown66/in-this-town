@@ -17,3 +17,7 @@ Drawing functions now live in mythkit.js and histkit.js; build.py picks the kit 
 
 ## Who posts and who makes (24 December)
 The user said yes to: (1) a daily task posting mythology to mythofactical at 12:00 and 18:00 UK, only videos with a matching "yes" in `reviews`, lowest number first; (2) the 21:07 maker adding new Levi episodes to the library page and fixing any unposted video marked "changes". Strange history does not post until he connects that Instagram account and says its name.
+
+## New workspace and daily making (24 December)
+Run `bash reels/setup.sh` once: it makes /home/claude/reels ready (kits, fonts, links) and /home/claude/lib. Work there, then copy shots.js, script.json, lines.json, snd.py, meta.py and any kit change back to the clone's reels/. setup18.py is not needed: for each video, save the finished transcript result as takes/L1.json and the audio as takes/L1.mp3, then write script.json with one sentence per line (id "1","2",..., who "L", pause .2, or .42 before a new voice tag, last 2.2) and run `python3 ../kit/voice.py`. If a very short sentence ("How?") gives NaN, join it to the next one. WD(line, word) counts words from 0; an index past the end stops the whole build.
+The user asked on 24 December for 2 new videos for each account every day at 5am: Levi by its own task, mythology and strange history by another. Read the titles in status.json first: never repeat a story. Good untold ones: myths of any culture; true, sourced odd history. Keep a list of used topics by the titles.
