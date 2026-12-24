@@ -125,7 +125,7 @@
   {
    "n": 8,
    "file": "ep08.mp4",
-   "approved": false,
+   "approved": true,
    "cover_ms": 109900,
    "title": "Never call this little girl CUTE | One in a Hundred Ep 8 #shorts",
    "tiktok_caption": "She's a healer. But her magic only works when she's FURIOUS. 🌸👊 One in a Hundred, Episode 8 of 60. Made with AI. #animation #rpg #loot #gaming #story",
@@ -135,12 +135,13 @@
     "instagram": null,
     "tiktok": null,
     "youtube": null
-   }
+   },
+   "post_after": "2026-12-26 20:00"
   },
   {
    "n": 9,
    "file": "ep09.mp4",
-   "approved": false,
+   "approved": true,
    "cover_ms": 121000,
    "title": "He nearly sold his legendary weapon for ONE SOCK | One in a Hundred Ep 9 #shorts",
    "tiktok_caption": "1,000,000 coins for a soup ladle. Always read the small print. 🧦 One in a Hundred, Episode 9 of 60. Made with AI. #animation #rpg #loot #gaming #story",
@@ -150,12 +151,13 @@
     "instagram": null,
     "tiktok": null,
     "youtube": null
-   }
+   },
+   "post_after": "2026-12-27 14:00"
   },
   {
    "n": 10,
    "file": "ep10.mp4",
-   "approved": false,
+   "approved": true,
    "cover_ms": 48300,
    "title": "She eats miners and KEEPS their hats | One in a Hundred Ep 10 #shorts",
    "tiktok_caption": "Floor 10 is a hole. Something is climbing up it. 🔦 One in a Hundred, Episode 10 of 60. Made with AI. #animation #rpg #loot #gaming #story",
@@ -165,7 +167,8 @@
     "instagram": null,
     "tiktok": null,
     "youtube": null
-   }
+   },
+   "post_after": "2026-12-27 20:00"
   }
  ]
 }

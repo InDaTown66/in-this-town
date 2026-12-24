@@ -14,3 +14,6 @@ To add a video: `bash reels/library_copy.sh in.mp4 out.mp4 <cover seconds> poste
 
 ## Kits (24 December)
 Drawing functions now live in mythkit.js and histkit.js; build.py picks the kit and fonts from the folder name (mythNN, histNN). A shots.js starts with `const HOT=/caption words to colour/i;` (Norse stories: also `PAL=1` for the blue palette), then `//KIT`, then sounds with fx(name,time,gain,pitch) and mu(kind,start,end), then `const S=[...]`. go.sh ID makes a preview sheet s.jpg, pk2.sh ID times... shows chosen moments, queue.sh renders every id listed in q.txt. meta.py holds titles, covers and captions and makes library copies; addlib.py adds them to library.json. Done so far: myth01 to myth10, hist01 to hist10. Fetch free word timings only after the recording shows completed, or it costs credits.
+
+## Who posts and who makes (24 December)
+The user said yes to: (1) a daily task posting mythology to mythofactical at 12:00 and 18:00 UK, only videos with a matching "yes" in `reviews`, lowest number first; (2) the 21:07 maker adding new Levi episodes to the library page and fixing any unposted video marked "changes". Strange history does not post until he connects that Instagram account and says its name.
