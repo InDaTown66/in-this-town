@@ -130,3 +130,11 @@ Levi slots are 14:00 and 20:00 UK, but only 20:00 on Wednesdays and Sundays (one
 - To lose gear bit by bit, copy the `gt(...)` lines at the top of ep30/shots.js. `kid()` there is Levi aged six.
 - A render that says "done" can still be broken: check that r.log shows four parts and that the length matches lines.json. A list index that is negative for the first few frames of a shot (the shot starts .05 s before the word) stopped one part: use Math.max(0, ...).
 - Two episodes together: about 2,950 credits. "Mab cute" is heard as "mab q" by the checker even though the voice alone is clear.
+
+## Added after episodes 31 and 32 (study these as the newest examples)
+- kit/more.js now also has: jslime (the giant slime, `hard`, `fl` melts, `in` draws what is inside it), inslime (inside it), kitch (floor 31), cogw (little gold wheel), bowlc (mum's custard), mumc (mum awake), bcog and dial (clock wheel, clock face), clockin (floor 32), hamr, striker, cuckoo, gsleep (the giant asleep on the stairs).
+- The Parry (skill, power 0) works exactly as written in canon.json. `prr(t,[tap times])` in ep32/shots.js draws Levi tapping falling hammers away: copy it for any parry.
+- Episode 33 starts on the last line of 32: "Something's asleep on those." The stairs up have gone, the giant is asleep on the stairs down and one eye opened a little. Levi has power 3, the spoon and the Parry. The counter is on 31. Rook is still away.
+- Count word numbers from the printed list, not by eye: several gags in the first draft were one word early. `flat(...)` with `o.c` as a text colour breaks the picture: give backgrounds their own option name (`bg`).
+- One guest recording for two episodes: if a very short word starts a line ("Tiny?"), check where the recording is cut, because the timing in the status file can be late.
+- A crunch on the word "bit" hid it. Two episodes together: about 2,700 credits.

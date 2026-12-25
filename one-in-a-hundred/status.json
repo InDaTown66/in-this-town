@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 31,
+  "after_episode": 32,
   "power": 3,
   "weapon": "Mum's wooden spoon. No gear: Mr Tender took everything in episode 30. The ladle and the anchor are safe inside Latch",
-  "kills_since_drop": 29,
-  "next_floor": 32
+  "kills_since_drop": 31,
+  "next_floor": 33
  },
  "episodes": [
   {
@@ -454,9 +454,20 @@
     "tiktok": null,
     "youtube": null
    }
+  },
+  {
+   "n": 32,
+   "file": "ep32.mp4",
+   "approved": false,
+   "title": "At 12 o'clock they hit you TWELVE times",
+   "cover_ms": 5100,
+   "instagram_caption": "At one o'clock, they hit you once. At twelve o'clock, they hit you twelve times. It's nearly twelve o'clock. 🕛🔨\n\nOne in a Hundred – Episode 32 of 60\nHe's lost all his gear. But nobody can take what his hands have learned.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
- "making": {
-  "32": "started 2026-12-25 22:58 UK"
- }
+ "making": {}
 }
