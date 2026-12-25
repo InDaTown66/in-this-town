@@ -107,3 +107,10 @@ Levi slots are 14:00 and 20:00 UK, but only 20:00 on Wednesdays and Sundays (one
 - publish_video.sh is slow or stuck in a fresh session because it fetches the whole history. Use kit/publish_quick.sh NN instead (about 1 minute).
 - Two word checks at once while a render is running are very slow: run them one after the other.
 - An effect on the exact start of a word hid "anchor", "coat" and "dodged it once" from the checker. Put pops and chimes in the gap before the word.
+
+## Added after episodes 25 and 26 (study these as the newest examples)
+- kit/more.js now also has: bow_ (ribbon bow), bonnet (the bonnet monster), plum (Auntie Plum, big or small), teapot, parlour (floor 25), phand (her hand from above), bigham (Mab's true hammer), petals, jar_ (jam jar), dragonb, wiz (wizard), void_ (floor 26: white ground, black sky; `down:1` = looking at the ground), stonelevi (the statue; hat, scarf, gl, flower, face 0 to 2), shad_ (long shadows).
+- The back view of Levi (backTib) now shows the Champion's Coat too.
+- Episode 27 starts on the last line of 26: "Don't turn round." The statue is standing right behind Levi with a finished face, and there are five shadows. The counter is on 99. The statue is number 100 and drops the Second Shadow (Mythic charm). Give it a power number: Nib saw none while it was "just a stone".
+- Two episodes together: Levi in two recordings each, every guest once for both, about 2,700 credits. The echo is a tiny extra Levi recording with the letter L.
+- The word checker writes Mab as "map": that is not a mistake in the voice.

@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 24,
+  "after_episode": 26,
   "power": 60000,
   "weapon": "Anchor of the Sky (Legendary) + Bat Boots (Epic) + Miner's Lamp Hat (Legendary) + Rabbit Gloves (Epic) + Champion's Coat (Legendary)",
-  "kills_since_drop": 98,
-  "next_floor": 25
+  "kills_since_drop": 99,
+  "next_floor": 27
  },
  "episodes": [
   {
@@ -363,10 +363,33 @@
     "tiktok": null,
     "youtube": null
    }
+  },
+  {
+   "n": 25,
+   "file": "ep25.mp4",
+   "approved": false,
+   "title": "Never call her CUTE. This giant just did",
+   "cover_ms": 5600,
+   "instagram_caption": "She patted Mab on the head and called her cute. Six times. 🔨🌸\n\nOne in a Hundred – Episode 25 of 60\nWe're all going to stand behind the teapot.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "n": 26,
+   "file": "ep26.mp4",
+   "approved": false,
+   "title": "No monsters here. So who keeps moving the statue?",
+   "cover_ms": 6900,
+   "instagram_caption": "There are no monsters on this floor. So who keeps moving the statue? 🗿\n\nOne in a Hundred – Episode 26 of 60\nCount the shadows.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
- "making": {
-  "25": "started 2026-12-25 04:50",
-  "26": "started 2026-12-25 04:50"
- }
+ "making": {}
 }

@@ -1,0 +1,40 @@
+h1|T|0.5|There are no monsters on this floor. None. It's completely empty.
+h2|T|1.0|So who keeps moving the statue?
+s1|T|0.5|I was on ninety-nine. One more kill, and I get something. I only needed one monster.
+s2|T|0.7|Floor twenty-six was white. White ground. Black sky. No trees. No doors. No noise. I've never heard so much nothing.
+s3|T|0.6|I said, hello?
+x1|L|0.7|Hello?
+s4|T|0.4|It was only an echo.
+n0|N|0.6|Maybe everybody's out.
+j1|T|0.5|So we went looking. I found a pebble. I hit it with the anchor. It was a pebble.
+j2|T|0.7|I found a chair. I've met chairs that bite. So I hid, and I waited. It was a chair.
+n1|N|0.6|Still ninety-nine.
+j3|T|0.5|And then I remembered that Latch is a monster. And I looked at Latch. And Latch looked at me.
+c1|C|0.6|Levi?
+j4|T|0.7|I said, don't be daft. I'd rather stay on ninety-nine for ever.
+t1|T|0.6|And then we found a statue. Just one. A stone man, with no face.
+n2|N|0.4|No power. It's just a stone.
+m1|M|0.5|He looks lonely.
+t2|T|0.5|So Mab gave him a flower.
+w1|T|0.5|We walked for an hour. In a straight line. And we found another statue.
+w2|T|0.9|It was holding a flower.
+n3|N|0.5|We've gone in a circle.
+w3|T|0.8|But we hadn't. And this time, it was wearing a hat.
+r1|T|0.5|So I used the Lightning Step. I looked as far away as I could. My lamp was very bright. I said I wasn't scared. My hat said I was.
+r2|T|0.5|One mile. Two miles. Three miles.
+r3|T|0.6|And there he was. With his flower. And his hat. And a scarf.
+c2|C|0.5|Levi. That's you.
+r4|T|0.5|It had my hat. It had my scarf. It even had my rabbit gloves. With the ears.
+r5|T|0.8|And its face was nearly finished.
+x2|L|0.9|Hello?
+r6|T|0.5|That was the echo. But I hadn't said anything.
+m2|M|0.5|Can we go now, please?
+r7|T|0.5|I've been bitten. I've been squashed. I've been thrown over a tree. And I've never wanted to leave a floor so much.
+d1|T|0.6|I didn't like it. So I swung the anchor, as high as it goes. And I said, drop.
+d2|T|0.6|It was the loudest thing that's ever happened down there. Bits of stone went everywhere.
+d3|T|0.5|I said, that's it! That's a hundred! What did I get?
+n4|N|0.8|Levi. It's still ninety-nine.
+e1|T|0.7|I looked in the bits. There was no hat. There was no face. There was only a flower.
+e2|T|0.4|And then I looked at our shadows. There was me. There was Nib. There was Latch. There was Mab.
+e3|T|1.3|There were five.
+e4|N|3.4|Don't turn round.

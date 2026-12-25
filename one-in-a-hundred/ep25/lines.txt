@@ -1,0 +1,43 @@
+h1|T|0.4|Never call Mab cute. And never, ever pat her on the head. This giant has just done both.
+h2|T|0.9|So we're all going to stand behind the teapot.
+a1|T|0.4|It started with a hand. It came up the stairs, and it patted Mab. And Nib said, everybody run.
+a2|T|0.7|We got about four steps.
+a3|T|0.5|Floor twenty-five was somebody's living room. The teapot was as big as a church.
+p1|P|0.5|Visitors! Oh, look at your tiny little faces!
+a4|T|0.3|Her name was Auntie Plum.
+n1|N|0.5|Power, three hundred thousand.
+a5|T|0.8|She had pearls, and slippers, and a great big pink bonnet. I didn't like the look of that bonnet.
+f1|T|0.8|I've got sixty thousand. So I dropped the anchor on her toe.
+p2|P|0.5|Ooh! That tickles!
+f2|T|0.7|Then she tried to pick me up. My gloves dodged her hand. But she's got two hands.
+f3|T|0.7|And then I was wearing a bow.
+f4|T|0.4|She had a whole shelf of us. Knights. Wizards. A dragon. All of them in bows.
+c1|C|0.6|I like my bow.
+f5|T|0.4|So I looked at the door, and I used the Lightning Step. Now, that needs three seconds before it works again.
+f6|T|1.2|She only needed two.
+m1|T|0.4|And then she picked up Mab.
+p3|P|0.3|Oh! And you are the cutest one of all!
+m2|T|0.3|I shouted, please don't call her that!
+p4|P|0.6|Cute little nose! Cute little cheeks! Cutie, cutie, cutie!
+m3|T|0.4|I've seen Mab angry. There's shouting. There's fire. This was different.
+m4|T|1.1|She went quiet.
+g1|M|0.9|Put me down, please.
+g2|T|0.6|And then all the light in the room went into her hand. And it started to grow.
+n2|N|0.5|Oh dear. It's a hammer.
+g3|T|0.5|All this time, I thought she was punching. She was only warming up.
+g4|M|2.0|I am not cute!
+k1|T|0.4|Mab can't kill anybody. Whatever she hits gets better. So Auntie Plum got better. And better. And smaller.
+k2|T|0.4|She wasn't a giant at all. She was just a little old lady.
+p5|P|0.5|Ooh, that's lovely. Something's been biting my head for forty years.
+b1|T|0.7|So we all looked up. And the bonnet was still there. And it had teeth.
+n3|N|0.5|Power, ninety thousand.
+b2|T|0.5|It needed a new head. It wanted mine. So I held up my anchor instead. It's about the right shape.
+b3|T|0.6|The bonnet bit it. It wouldn't let go. And I said, drop.
+n4|N|0.6|Ninety-nine. No drop.
+e1|T|0.4|Mab was so tired, she could hardly stand up. And she looked at Auntie Plum, and she said,
+e2|M|0.8|Aah. Isn't she cute?
+e3|T|0.6|And Auntie Plum went very quiet.
+e4|T|0.4|So we ran down the stairs. One more kill. Just one more monster. Any monster.
+e5|N|0.5|There's nothing down there, Levi.
+e6|T|0.6|I said, oh, good. And he said,
+e7|N|3.4|No. Nothing.

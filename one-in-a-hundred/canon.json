@@ -9,7 +9,7 @@
   "L": {
    "name": "Levi (extra recording)",
    "id": "2mltbVQP21Fq8XgIfRQJ",
-   "how": "same as T"
+   "how": "same as T. Also the echo on floor 26 (hollow, far away)."
   },
   "N": {
    "name": "Nib",
@@ -80,9 +80,14 @@
    "name": "Sir Even (the Fair Knight)",
    "id": "fGIZlgPQ75MMlvQ6WxgY",
    "how": "old, posh, jolly, very polite. Delighted by anything fair. From episode 24."
+  },
+  "P": {
+   "name": "Auntie Plum",
+   "id": "xIzR6egd3S3LJZbVW0c1",
+   "how": "warm, cooing old lady, delighted by everything small. Never means any harm. From episode 25."
   }
  },
- "guest_letters": "E F G H I J K O are taken. Next guests: P Q S U V W. Add them here with a voice id the first time they speak, and keep that voice for ever.",
+ "guest_letters": "E F G H I J K O P are taken. Next guests: Q S U V W. Add them here with a voice id the first time they speak, and keep that voice for ever.",
  "looks": {
   "Levi": "always tib() from kit/lib.js: purple hat with cream bobble, red scarf, teal coat, yellow patch. New gear is drawn ON TOP and then stays on in every later episode until lost.",
   "Nib": "always nib(). Flies on the left near Levi.",
@@ -116,7 +121,11 @@
   "Moon herons": "heron() in kit/more.js. White-blue birds on legs a hundred metres tall, long orange beak, one plume. From the ground you only see hleg(), which look like thin trees. Floor 23, power 80,000 each.",
   "Lightning Step": "lstep() in kit/more.js: a jagged gold and white streak from where he was to where he looked. When it is ready the hat, coat and anchor have hum rings round them.",
   "Sir Even": "sireven() in kit/more.js. Round old knight in enormous iron armour, left half silver and right half dark blue, white moustache, a pair of scales on his helmet.",
-  "The moon crab": "mcrab() in kit/more.js. Purple crab as big as a house, two exactly equal claws. Floor 24, power 40,000."
+  "The moon crab": "mcrab() in kit/more.js. Purple crab as big as a house, two exactly equal claws. Floor 24, power 40,000.",
+  "Auntie Plum": "plum() in kit/more.js. big:1 = the giant on floor 25, green-grey skin, power 300,000, always with the pink bonnet. big:0 = who she really is: a little old lady the size of Mab, pink cheeks, grey curls, round gold glasses, pearls, purple flowery dress, pink slippers.",
+  "The bonnet": "bonnet() in kit/more.js. Pink frilly bonnet with yellow eyes, a round mouth full of teeth and ribbons that wave like legs. Floor 25, power 90,000. Killed by the anchor.",
+  "Mab's true hammer": "bigham() in kit/more.js. As big as a house, made of light, gold ends, a pink, a blue and an orange flower on the side, green handle.",
+  "Floor 25": "parlour() in kit/more.js: a giant's living room with purple and pink wallpaper, a window with the wrong moon in it, a table, a shelf. teapot() as big as a church."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -213,6 +222,12 @@
    "power": 12000,
    "does": "The set power. It only works while Levi is wearing three Legendary pieces (now the Miner's Lamp Hat, the Champion's Coat and the Anchor of the Sky). The hat picks the place, the coat does the lightning, the anchor makes him stop. He goes to wherever he is LOOKING, in a straight line, as fast as lightning. Anything in the way gets hit by the lightning. Limits: (1) his lamp's light has to reach the place, and it is only bright when he is scared, so the more scared he is the further he can go; (2) afterwards the three pieces need three seconds before they hum and it works again; (3) it goes where he looks even if he did not mean to look; (4) it does not hold him up: if he steps into the sky, he falls. Take one of the three off and it stops working (and he loses its 12,000 power).",
    "beats": "four Moon Herons of 80,000, one after the other; a moon crab of 40,000"
+  },
+  "Mab's true hammer": {
+   "from": 25,
+   "power": 0,
+   "does": "What Mab's punches turn into when she is angrier than she has ever been. She does not shout: she goes quiet, all the light in the room goes into her hand, and it grows into a hammer as big as a house. ONE swing. Like her punches it cannot kill: whatever it hits gets completely better and turns back into what it really is. It needs somebody to go much too far (Auntie Plum patted her on the head and called her cute or cutie six times). Afterwards she can hardly stand up and has to sleep before she could do it again.",
+   "beats": "Auntie Plum, power 300,000, who got better"
   }
  },
  "facts": [
@@ -304,9 +319,19 @@
   "Sir Even, the Fair Knight, has no power of his own: he always has exactly the same power as whoever he is fighting. He copies the number, not the gear or the tricks. He caught the anchor and gave it back. Hours of draws, four biscuits each. Mab cheered for him too: 'He asked nicely.'",
   "Levi won by getting worse. He took off everything (power 3), so Sir Even was power 3 too, inside solid iron armour he could no longer lift. One bonk with mum's wooden spoon. He is not a kill: he had never lost before and he loved it. He is a friend now.",
   "Levi: 'I know how to be a three. I've done it before.' (Remember this for episodes 30 to 32.)",
-  "Sir Even warned them that floor 25 is not fair at all. Episode 24 ends with a hand as big as a bed coming up the stairs and patting Mab on the head. Nib: 'Everybody run.'"
+  "Sir Even warned them that floor 25 is not fair at all. Episode 24 ends with a hand as big as a bed coming up the stairs and patting Mab on the head. Nib: 'Everybody run.'",
+  "Floor 25 is the living room of Auntie Plum, a giant of power 300,000. She means no harm. She ties a bow on everything small and keeps it on her shelf (knights, wizards, a dragon, a goose). Levi wore a pink bow for most of the episode.",
+  "The gloves dodged her first hand, but she has two. After one Lightning Step he had to wait three seconds, and she put a jam jar on him in two.",
+  "Mab went quiet and used her true hammer for the first time. Auntie Plum got better and smaller: she was never a giant, only a little old lady. Her pink bonnet was a monster that had been biting her head for forty years.",
+  "The bonnet (power 90,000) needed a new head and wanted Levi's. He held up the anchor instead, it bit it and would not let go, and he said drop. 1 kill, number 99.",
+  "Mab called little Auntie Plum cute, and Auntie Plum went very quiet. They ran.",
+  "Episode 25 ends on the stairs to floor 26. Nib: 'There's nothing down there, Levi.' 'Oh, good.' 'No. Nothing.'",
+  "Floor 26 is empty: white ground, black sky, no noise. There is an echo. Levi hit a pebble and hid from a chair. He is stuck on 99 and would not hurt Latch to get to 100: 'I'd rather stay on ninety-nine for ever.'",
+  "The only thing on floor 26 is a stone man on a block, power none. Mab gave him a flower. They walked in a straight line for an hour, and three miles more by Lightning Step, and he was always there first, each time looking more like Levi: the hat, the scarf, the rabbit gloves, and a face that was nearly finished.",
+  "The echo on floor 26 said hello when Levi had not said anything.",
+  "Levi dropped the anchor on the statue. The block broke, but the counter stayed on 99 and there was only a flower in the bits. Then there were five shadows on the ground, and only four of them. Nib: 'Don't turn round.' Episode 27 starts right there."
  ],
- "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Plan: episode 25 has exactly 1 kill (99), episode 26 none (stuck on 99 on the empty floor), and the statue in episode 27 is number 100 and drops the Second Shadow.",
+ "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Plan: the statue in episode 27 is number 100 and drops the Second Shadow.",
  "log": [
   {
    "ep": 1,
@@ -751,6 +776,40 @@
    "kills": [
     1
    ],
+   "drops": [],
+   "gear_on": [
+    "Anchor of the Sky",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves",
+    "Champion's Coat"
+   ]
+  },
+  {
+   "ep": 25,
+   "power_start": 60000,
+   "power_end": 60000,
+   "counter_start": 98,
+   "counter_end": 99,
+   "kills": [
+    1
+   ],
+   "drops": [],
+   "gear_on": [
+    "Anchor of the Sky",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves",
+    "Champion's Coat"
+   ]
+  },
+  {
+   "ep": 26,
+   "power_start": 60000,
+   "power_end": 60000,
+   "counter_start": 99,
+   "counter_end": 99,
+   "kills": [],
    "drops": [],
    "gear_on": [
     "Anchor of the Sky",
