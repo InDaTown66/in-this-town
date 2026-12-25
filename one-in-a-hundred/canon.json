@@ -130,7 +130,16 @@
   "Floor 27": "sgarden() in kit/more.js: a garden in green moonlight with clipped hedges and gravel, full of people turned to stone: sper(k), live:1 once they are saved.",
   "Turnbacks": "turnb() in kit/more.js. Beetles with a round silver shield for a face, dark blue shell, and a soft pink bottom. Floor 28, power 35,000 each.",
   "The Turnback Queen": "tqueen() in kit/more.js. As big as a crater, because she is one. A shield face with a gold crown at each end, soft pink in the middle. Floor 28, power 250,000.",
-  "Floor 28": "mcrater() in kit/more.js: lilac dust, a high rim, the moon very close. o.crack draws the crack in the moon (moonc_())."
+  "Floor 28": "mcrater() in kit/more.js: lilac dust, a high rim, the moon very close. o.crack draws the crack in the moon (moonc_()).",
+  "The moon chick": "mchick() in kit/more.js. What was inside the moon: a round fluffy pale yellow chick as big as a house, with grey moon spots, a curl on its head and an orange beak. She is a girl. From the end of episode 29 she sits in the sky where the moon used to be, glowing, with Latch's pink sock on her head.",
+  "The moon grub": "mgrub() in kit/more.js (front:1 looks at us). A fat pink grub as long as a train, round mouth full of teeth, red and white checked napkin. Floor 29, power 400,000.",
+  "Floor 29": "mstairs() the stairs that go up, eggout() standing at the moon, eggin() inside the moon: warm orange light and a sea of egg. All in kit/more.js.",
+  "Levi's mum awake": "in memories only: mumc() in ep29/shots.js. Long brown hair, blue top, cream apron.",
+  "Mr Tender in person": "tendr() in kit/more.js (banker() with a face that talks), first seen in person in episode 30. The top of his hat was cut off by Levi: use nohat:1 from the end of episode 30 until he buys a new one. His hands reaching in are thand(): dark sleeve, cream cuff, gold button, long pale fingers. He has four arms and is always polite.",
+  "Mr Tender's cupboard": "cupb() in kit/more.js: hidden shelves behind the air, right up to the ceiling, every item with a label that says LEVI (ltag()). airgap() is the hole in the air.",
+  "Biters": "biter() in kit/more.js: dice with teeth, cream, red or blue. Floor 30, power 200,000 each. Whatever number they land on is how many times they bite. Nobody ever lands on a one.",
+  "Floor 30": "dtable() in kit/more.js: a giant's games table with a green carpet, a wooden wall and a huge green lamp.",
+  "Levi aged six": "kid() in ep30/shots.js: Levi with no gear at all, holding a paper that says 1 IN 100."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -160,7 +169,7 @@
    "power": 0,
    "from": 1,
    "to": 1,
-   "does": "Mum's wooden spoon. Cracked at slime 50. He still keeps it in his coat.",
+   "does": "Mum's wooden spoon. Cracked at slime 50. He still keeps it in his coat. In episode 30 it was the only thing Mr Tender could not take: 'This one is not mine. It never dropped.' He gave it back. From episode 31 it is Levi's only weapon again (tspoon() in kit/more.js shows the crack).",
    "looks": "weapon(0)"
   },
   "Bat Boots": {
@@ -168,8 +177,8 @@
    "slot": "boots",
    "power": 207,
    "from": 5,
-   "to": null,
-   "does": "One extra jump in mid-air, then he must touch the ground before he can do it again. No flying, no speed, no soft landing.",
+   "to": 30,
+   "does": "One extra jump in mid-air, then he must touch the ground before he can do it again. No flying, no speed, no soft landing. Taken by Mr Tender in episode 30. Levi does not have it after that.",
    "looks": "purple boots with small lilac bat wings. Drawn automatically by tib() when window.BOOTS is set: put window.BOOTS=0; at the top of shots.js in every episode from 6 on."
   },
   "Miner's Lamp Hat": {
@@ -177,8 +186,8 @@
    "slot": "hat",
    "power": 5150,
    "from": 10,
-   "to": null,
-   "does": "The lamp lights up when Levi is scared: the more scared, the brighter. He cannot turn it on or off himself. When he is happy it is dark. It is only a light: it does no damage. Very bright light makes other people squint. Things that like a light will follow it (episode 21). His friends can make it brighter by scaring him on purpose.",
+   "to": 30,
+   "does": "The lamp lights up when Levi is scared: the more scared, the brighter. He cannot turn it on or off himself. When he is happy it is dark. It is only a light: it does no damage. Very bright light makes other people squint. Things that like a light will follow it (episode 21). His friends can make it brighter by scaring him on purpose. Taken by Mr Tender in episode 30. Levi does not have it after that.",
    "looks": "yellow miner's helmet with a round lamp, worn over the purple hat with the bobble sticking out. Drawn automatically by tib() when window.LAMP is set: put window.BOOTS=0;window.LAMP=0; at the top of shots.js in every episode from 11 on. Brightness follows his face (wow and gulp are brightest)."
   },
   "Rabbit Gloves": {
@@ -186,8 +195,8 @@
    "slot": "gloves",
    "power": 1640,
    "from": 13,
-   "to": null,
-   "does": "Once in every fight, the gloves dodge ONE hit for him: they yank him sideways by the hands, whether he is ready or not. Then the ears go floppy and they do nothing until the fight is over and the ears stand up again. They dodge things that are coming at him. They do not help with traps he walks into himself, and they cannot hit back.",
+   "to": 30,
+   "does": "Once in every fight, the gloves dodge ONE hit for him: they yank him sideways by the hands, whether he is ready or not. Then the ears go floppy and they do nothing until the fight is over and the ears stand up again. They dodge things that are coming at him. They do not help with traps he walks into himself, and they cannot hit back. Taken by Mr Tender in episode 30. Levi does not have it after that.",
    "looks": "fluffy white mittens that are little rabbit faces, long ears, purple cuffs. Drawn automatically by tib() when window.GLOVES is set: put window.BOOTS=0;window.LAMP=0;window.GLOVES=0; at the top of shots.js in every episode from 14 on. window.GFLOP=t=>0..1 makes the ears floppy (1 = dodge used).",
    "beats": "dodged a carrot, then not the second one"
   },
@@ -196,8 +205,8 @@
    "slot": "weapon",
    "power": 14000,
    "from": 16,
-   "to": null,
-   "does": "A ship's anchor on a long gold chain, with a cloud on the other end. The cloud does the lifting, so to Levi it weighs nothing and he can swing it. When he says 'drop', the cloud lets go and it lands with the full weight of a ship. ONE big drop, then the cloud has to sit down and get its breath back. While it rests, nobody can lift the anchor. It cannot lift Levi and he cannot fly with it. In episode 16 and the start of 17 the cloud had a cold and could lift nothing; Mab punched it better in episode 17. In episode 18 it managed one extra small lift so Latch could swallow the anchor.",
+   "to": 29,
+   "does": "A ship's anchor on a long gold chain, with a cloud on the other end. The cloud does the lifting, so to Levi it weighs nothing and he can swing it. When he says 'drop', the cloud lets go and it lands with the full weight of a ship. ONE big drop, then the cloud has to sit down and get its breath back. While it rests, nobody can lift the anchor. It cannot lift Levi and he cannot fly with it. In episode 16 and the start of 17 the cloud had a cold and could lift nothing; Mab punched it better in episode 17. In episode 18 it managed one extra small lift so Latch could swallow the anchor. In episode 29 the moon grub swallowed it, and when Levi said 'drop' it pinned the grub down from the inside. At the end of episode 29 Levi gave it to Latch to look after: it is inside him, unharmed, with the ladle, and he can spit it out once (planned for episode 34).",
    "looks": "weapon(2) / anchor(), chain(), cloud_() in kit/more.js. lva() draws Levi holding it. Sky-blue steel, gold ring and star.",
    "beats": "twenty Featherweights with the wind from landing; thirty-three old swords"
   },
@@ -206,8 +215,8 @@
    "slot": "coat",
    "power": 27000,
    "from": 20,
-   "to": null,
-   "does": "While people are cheering for Levi, nothing can hurt him. The moment they stop, it is just a coat. No cheering, no protection. It does nothing else. The cheering has to be meant: a bored 'Hooray' does not count (episode 22). One person who really means it is enough.",
+   "to": 30,
+   "does": "While people are cheering for Levi, nothing can hurt him. The moment they stop, it is just a coat. No cheering, no protection. It does nothing else. The cheering has to be meant: a bored 'Hooray' does not count (episode 22). One person who really means it is enough. Taken by Mr Tender in episode 30. Levi does not have it after that.",
    "looks": "gold with red and gold tassels, sparkles and a red number 1 badge. Drawn automatically by tib() when window.COAT is set: put window.COAT=0; at the top of shots.js in every episode from 21 on."
   },
   "Second Shadow": {
@@ -215,10 +224,20 @@
    "slot": "charm",
    "power": 40000,
    "from": 27,
-   "to": null,
-   "does": "Once in every fight, for ten seconds, Levi's shadow stands up and there are two of him. The twin has the same power and a fresh copy of everything Levi is wearing, so it can use things that Levi has already used up (episode 28: Levi's cloud was worn out, the twin's was not). It thinks for itself, is polite and rather pleased with itself, and does what Levi would do. Anything it kills counts for Levi, because it is his shadow. Limits: ten seconds only, then it waves and is gone; one time per fight; it needs a light so that Levi has a shadow (his own lamp is enough). It cannot be sent anywhere alone.",
+   "to": 30,
+   "does": "Once in every fight, for ten seconds, Levi's shadow stands up and there are two of him. The twin has the same power and a fresh copy of everything Levi is wearing, so it can use things that Levi has already used up (episode 28: Levi's cloud was worn out, the twin's was not). It thinks for itself, is polite and rather pleased with itself, and does what Levi would do. Anything it kills counts for Levi, because it is his shadow. Limits: ten seconds only, then it waves and is gone; one time per fight; it needs a light so that Levi has a shadow (his own lamp is enough). It cannot be sent anywhere alone. Taken by Mr Tender in episode 30. Levi does not have it after that.",
    "looks": "a black disc with a red edge and a small white moon on it, on a red cord round his neck. Drawn automatically by tib() when window.CHARM is set: put window.CHARM=0; at the top of shots.js in every episode from 28 on. The twin is always twinl(()=>tib(...)) in kit/more.js: Levi in dark purple with a glowing red edge. A clock counts down from 10 while he is there. His voice is letter L.",
    "beats": "the Turnback Queen, power 250,000, with Levi and Rook keeping both her faces busy"
+  },
+  "Moonsplitter": {
+   "rarity": "Legendary",
+   "slot": "weapon",
+   "power": 264000,
+   "from": 29,
+   "to": 30,
+   "does": "It is for taking the top off boiled eggs. One swing makes a thin white line of moonlight right across everything in front of him, as far as he can see. A moment later the top slides off whatever is on the line. Limits: it always cuts flat, straight across, so you can duck under it; it does not know friends from enemies (Rook had to duck); one line for each swing. In episode 30 Levi 'took the top off nothing' and it opened the air where Mr Tender's hidden cupboard was. It does not hurt people's bodies on screen: people lose the top of a hat or some hair. Taken by Mr Tender in episode 30. Levi does not have it after that.",
+   "looks": "weapon(3) / msplit() in kit/more.js: a gold and silver half moon on a long pale handle, with a gold egg cup and an egg on the other end. cutl() is the line, topoff() makes the top of anything slide off.",
+   "beats": "mushrooms, a mountain and a boiled egg (episode 29); twenty Biters (episode 30)"
   }
  },
  "skills": {
@@ -235,8 +254,9 @@
   "Lightning Step": {
    "from": 23,
    "power": 12000,
-   "does": "The set power. It only works while Levi is wearing three Legendary pieces (now the Miner's Lamp Hat, the Champion's Coat and the Anchor of the Sky). The hat picks the place, the coat does the lightning, the anchor makes him stop. He goes to wherever he is LOOKING, in a straight line, as fast as lightning. Anything in the way gets hit by the lightning. Limits: (1) his lamp's light has to reach the place, and it is only bright when he is scared, so the more scared he is the further he can go; (2) afterwards the three pieces need three seconds before they hum and it works again; (3) it goes where he looks even if he did not mean to look; (4) it does not hold him up: if he steps into the sky, he falls. Take one of the three off and it stops working (and he loses its 12,000 power).",
-   "beats": "four Moon Herons of 80,000, one after the other; a moon crab of 40,000"
+   "does": "The set power. It only works while Levi is wearing three Legendary pieces (now the Miner's Lamp Hat, the Champion's Coat and the Anchor of the Sky). The hat picks the place, the coat does the lightning, the anchor makes him stop. He goes to wherever he is LOOKING, in a straight line, as fast as lightning. Anything in the way gets hit by the lightning. Limits: (1) his lamp's light has to reach the place, and it is only bright when he is scared, so the more scared he is the further he can go; (2) afterwards the three pieces need three seconds before they hum and it works again; (3) it goes where he looks even if he did not mean to look; (4) it does not hold him up: if he steps into the sky, he falls. Take one of the three off and it stops working (and he loses its 12,000 power). In episode 29 it took him through the shell of the moon, because his light went through it and he could see inside: if the light gets in, so does he. The grub ate the anchor, so it stopped working until the Moonsplitter made it three Legendary pieces again. It ended in episode 30, when Mr Tender took the Moonsplitter, the hat and the coat: without three Legendary pieces it does not work.",
+   "beats": "four Moon Herons of 80,000, one after the other; a moon crab of 40,000",
+   "to": 29
   },
   "Mab's true hammer": {
    "from": 25,
@@ -355,9 +375,22 @@
   "With two of them it was easy: the beetles looked at Rook and Levi hit them from behind. 8 kills. Levi gave the sandwich back: 'I don't drop parcels.' (He first said it in episode 10.)",
   "The crater was the Turnback Queen (power 250,000) with a shield at each end. The anchor bounced off and Levi's cloud had to sit down. Rook went left, Levi went right, she ran out of faces, and the twin dropped his own fresh anchor in the middle. One boss, 50 kills, no drop. Nib allowed it because it was Levi's shadow.",
   "Rook never turns his back on anybody. At the end of episode 28 he sat down and turned his back on Levi: 'You watch that side.' That means he trusts him.",
-  "Episode 28 ends with a crack in the moon and something inside it knocking. Latch: 'I told you. I told you it was looking at me.' Rook is still with them when episode 29 starts."
+  "Episode 28 ends with a crack in the moon and something inside it knocking. Latch: 'I told you. I told you it was looking at me.' Rook is still with them when episode 29 starts.",
+  "Episode 29: the stairs to floor 29 go up, to the moon. The moon was an egg. The knocking was a baby chick asking for help, and the crunching was a moon grub eating its way round the shell. Rook knew it was asking for help: 'I know what it sounds like now.'",
+  "Mab was called cute and punched the shell, and that mended the crack. Levi got in by accident: his mum holds eggs up to a lamp to see inside, so he put his lamp against the moon, saw the grub's eye, and went where he looked.",
+  "The moon grub (power 400,000) ate the anchor. It had eaten a line all the way round the moon except for one little bit. Levi said drop, the anchor in its tummy pinned it down, the twin held the baby, and Levi tapped the last bit with his mum's wooden spoon. The top of the moon came off like a boiled egg and landed on the grub. One boss, 50 kills, 108, and the Moonsplitter dropped.",
+  "The moon chick had been looking at Latch for eight floors, right through the shell. She thinks he is her mum. He gave her a sock. She is the moon now.",
+  "Episode 29 ends with Nib: 'Levi. The numbers are wrong.' 'Which ones?' 'All of them.'",
+  "Episode 30: Nib worked it out. Everybody else gets a drop 1 time in 10 and Levi 1 in 100, because nine out of every ten of his drops have been stolen since he was six. He was never unlucky: 'You're one in ten. Same as everybody. There was never anything wrong with you.' That his drops are so good is his own real luck.",
+  "Levi took the tops off twenty Biters in two swings (20 kills). Nib watched the floor instead of Levi and saw a gold helmet drop. One of Mr Tender's hands came out of the air and took it.",
+  "Levi took the top off nothing with the Moonsplitter and the air came open: Mr Tender's cupboard, with everything Levi ever should have had. Mr Tender: 'Nine for me. One for you. If I took all ten, you would have stopped swinging.'",
+  "Mr Tender took everything that ever dropped for Levi, very politely: the Moonsplitter, the lamp hat, the coat (nothing could hurt Levi while his friends cheered, so he undid the buttons), the Second Shadow with the twin still in it ('I'm so sorry about this'), the gloves and the boots. The gloves dodged one hand, but he has four. Mab could not get angry because he was so polite. Power 3 again.",
+  "Mr Tender did not look inside Latch. The Thunder Ladle and the Anchor of the Sky are still in there, and he does not know (for episode 34).",
+  "Mr Tender said 'And thank you for counting, little bird' to Nib. Nib did not know what he meant. (For episode 46. Nobody has talked about it yet.)",
+  "Rook went ahead at the start of episode 30 to find breakfast and did not see any of this. He is not with them in episode 31.",
+  "Episode 30 ends on floor 30 with a squelch behind them. 'It's a slime.' 'Oh, good.' 'No, Levi. Run.' Episode 31 starts right there: Levi has power 3, his own teal coat, purple hat, brown shoes and mum's spoon. The counter is on 28."
  ],
- "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Episode 27: 1 kill (100, Second Shadow drops, counter 0, power 100,000). Episode 28: 8 small ones and a boss (58). Plan: the boss in episode 29 counts 50, passes 100 and drops the Moonsplitter (Legendary weapon, replaces the Anchor's 14,000). For power to end on exactly 350,000 with Lightning Step still working, the Moonsplitter must be power 264,000.",
+ "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Episode 27: 1 kill (100, Second Shadow drops, counter 0, power 100,000). Episode 28: 8 small ones and a boss (58). Plan: the boss in episode 29 counts 50, passes 100 and drops the Moonsplitter (Legendary weapon, replaces the Anchor's 14,000). For power to end on exactly 350,000 with Lightning Step still working, the Moonsplitter must be power 264,000. Episode 29: the grub (50) made 108, the Moonsplitter dropped, counter 8, power 350,000. Episode 30: 20 kills (28), no drop, all gear taken, power 3. Episode 31: a slime, no more than a few kills; the counter keeps going from 28 and must be past 100 with no drop in episode 36, 199 in 37 and about 250 in 39.",
  "log": [
   {
    "ep": 1,
@@ -886,6 +919,51 @@
    "drops": [],
    "gear_on": [
     "Anchor of the Sky",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves",
+    "Champion's Coat",
+    "Second Shadow"
+   ]
+  },
+  {
+   "ep": 29,
+   "power_start": 100000,
+   "power_end": 350000,
+   "counter_start": 58,
+   "counter_end": 8,
+   "kills": [
+    50
+   ],
+   "drops": [
+    "Moonsplitter"
+   ],
+   "gear_on": [
+    "Moonsplitter",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves",
+    "Champion's Coat",
+    "Second Shadow"
+   ],
+   "lost": [
+    "Anchor of the Sky"
+   ]
+  },
+  {
+   "ep": 30,
+   "power_start": 350000,
+   "power_end": 3,
+   "counter_start": 8,
+   "counter_end": 28,
+   "kills": [
+    10,
+    10
+   ],
+   "drops": [],
+   "gear_on": [],
+   "lost": [
+    "Moonsplitter",
     "Bat Boots",
     "Miner's Lamp Hat",
     "Rabbit Gloves",

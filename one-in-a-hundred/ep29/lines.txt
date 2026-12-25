@@ -1,0 +1,45 @@
+h1|T|0.35|That isn't a moon. It's an egg.
+h2|T|0.6|And I'm stuck inside it, with the thing that's eating it.
+s1|T|0.4|The stairs to floor twenty-nine went up. And up. And up. All the way to the moon.
+c1|C|0.4|It's been looking at me for eight floors. I don't want to go.
+s2|T|0.5|Up close, it was warm. So I put my ear on it. I heard a knock. And then I heard a crunch.
+n1|N|0.5|There are two things in there.
+s4|T|0.5|There was a baby in the egg. And something was in there with it, eating its way round.
+r1|R|0.5|It isn't knocking to get out. It's asking for help.
+s5|T|0.35|I said, how do you know?
+r2|R|0.9|I know what it sounds like now.
+b1|T|0.5|So we had to get in. Rook tried both his swords. Nothing.
+b2|T|0.8|I dropped the anchor on it. Ping.
+b3|T|0.5|So I called Mab cute. And she punched it, really hard. And the crack got better.
+m1|M|0.4|Oh dear. I've mended it.
+g1|T|0.5|My mum holds her eggs up to a lamp. If the light gets through, you can see what's inside.
+g2|T|0.5|And I've got a lamp on my head. So I put my face right up against the moon.
+g3|T|0.6|And I saw a chick. It was tiny. It was only as big as a house.
+g4|T|0.7|And then I saw an eye.
+g5|T|1.0|My hat went very, very bright. And I forgot. I go wherever I look.
+i1|T|0.4|So now I was inside.
+n2|N|0.4|Power, four hundred thousand! Good luck!
+i2|T|0.6|It was a grub, as long as a train. And it was wearing a napkin.
+f1|T|0.5|It went for me. My gloves pulled me out of the way.
+f2|T|0.6|I threw the anchor at it. And it ate that, too.
+f3|T|0.7|No anchor. No lightning. And I was up to my knees in egg.
+p1|T|0.6|And then I saw where it had been eating. It had made a line. All the way round the moon. With only one little bit left.
+p2|T|0.6|And I thought, I know what this is. This is a boiled egg.
+p3|T|0.5|So I said, drop. And the anchor was still in its tummy.
+p4|T|0.4|Now it couldn't move. So I got my shadow to hold the baby.
+l1|L|0.5|Who's a big girl, then?
+p5|T|1.5|And I got out my mum's wooden spoon. And I gave the moon a little tap.
+k1|T|0.8|And the top came off. And it landed on the grub.
+n3|N|0.7|One hundred and eight. Drop.
+k2|T|0.5|It's called the Moonsplitter. And it's for taking the top off boiled eggs.
+n4|N|0.5|Power, three hundred and fifty thousand.
+k3|T|0.6|One swing, and whatever's in front of me loses its top. I tried it on a mountain. Rook had to duck.
+a1|T|0.5|Latch looked after the anchor. And that's when the chick saw him.
+c2|C|0.4|Why is it looking at me?
+a2|T|0.6|It had been looking at him for eight floors. It thought he was its mum.
+c3|C|0.6|Would it like a sock?
+a3|T|0.6|Then it flew up, and it sat down where the moon used to be.
+z1|T|0.4|Everybody was happy. Except for Nib.
+z2|N|0.5|Levi. The numbers are wrong.
+z3|T|0.4|I said, which ones?
+z4|N|3.4|All of them.
