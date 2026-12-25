@@ -60,8 +60,8 @@ M={
 'hist30':("The theft that made the Mona Lisa famous",12.2,"Thousands of people queued up to look at an empty wall. 🖼️\n\nThe Mona Lisa was stolen in 1911, and it made her a star.","#history #strangehistory #monalisa"),
 'myth31':("The boy who crashed the sun",2.6,"Dad begged him not to. Even Zeus couldn't drive it. He took the sun out anyway. ☀️\n\nThis is Phaethon, from the Roman poet Ovid.","#mythology #greekmythology #phaethon"),
 'hist31':("The spy with medals from both sides",4.2,"He made up 27 spies. The Germans paid for all of them. 🕵️\n\nThis is Juan Pujol, known as Agent Garbo.","#history #strangehistory #ww2"),
-'myth32':("The house on chicken legs",1.6,"She was sent to the witch for a light. She brought one home. 🔥💀\n\nThis is Vasilisa and Baba Yaga, an old Russian tale.","#mythology #folklore #babayaga"),
-'hist32':("The fairies that fooled Sherlock's creator",3.0,"Two girls, one camera, and a few hatpins. 🧚\n\nThe Cottingley fairies fooled the man who invented Sherlock Holmes.","#history #strangehistory #cottingleyfairies"),
+'myth32':("The house on chicken legs",4.2,"She was sent to the witch for a light. She brought one home. 🔥💀\n\nThis is Vasilisa and Baba Yaga, an old Russian tale.","#mythology #folklore #babayaga"),
+'hist32':("The fairies that fooled Sherlock's creator",4.2,"Two girls, one camera, and a few hatpins. 🧚\n\nThe Cottingley fairies fooled the man who invented Sherlock Holmes.","#history #strangehistory #cottingleyfairies"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
