@@ -56,8 +56,8 @@ M={
 'hist28':("The army that fought with balloons",29.3,"Blow-up tanks. Fake noise. Real war. 🎈\n\nThe Ghost Army of the Second World War. Many of them were artists.","#history #strangehistory #ww2"),
 'myth29':("The bet the Monkey King lost",5.8,"He flew to the edge of the world and signed his name. Then he looked down. 🐒\n\nThis is Sun Wukong, from the Chinese classic Journey to the West.","#mythology #chinesemythology #monkeyking"),
 'hist29':("The day Napoleon ran from rabbits",21.0,"The most feared man in Europe, chased by a thousand bunnies. 🐇\n\nOne of his own generals wrote it down. He may have enjoyed it a bit too much.","#history #strangehistory #napoleon"),
-'myth30':("The baby who stole fifty cows",0.9,"Born at dawn. Bored by lunch. A cow thief by bedtime. 👶🐄\n\nThis is Hermes, from an old Greek hymn.","#mythology #greekmythology #hermes"),
-'hist30':("The theft that made the Mona Lisa famous",3.0,"Thousands of people queued up to look at an empty wall. 🖼️\n\nThe Mona Lisa was stolen in 1911, and it made her a star.","#history #strangehistory #monalisa"),
+'myth30':("The baby who stole fifty cows",3.3,"Born at dawn. Bored by lunch. A cow thief by bedtime. 👶🐄\n\nThis is Hermes, from an old Greek hymn.","#mythology #greekmythology #hermes"),
+'hist30':("The theft that made the Mona Lisa famous",12.2,"Thousands of people queued up to look at an empty wall. 🖼️\n\nThe Mona Lisa was stolen in 1911, and it made her a star.","#history #strangehistory #monalisa"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
