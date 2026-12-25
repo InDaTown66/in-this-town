@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 29,
-  "power": 350000,
-  "weapon": "Moonsplitter (Legendary) + Bat Boots (Epic) + Miner's Lamp Hat (Legendary) + Rabbit Gloves (Epic) + Champion's Coat (Legendary) + Second Shadow (Mythic charm)",
-  "kills_since_drop": 8,
-  "next_floor": 30
+  "after_episode": 30,
+  "power": 3,
+  "weapon": "Mum's wooden spoon. No gear: Mr Tender took everything in episode 30. The ladle and the anchor are safe inside Latch",
+  "kills_since_drop": 28,
+  "next_floor": 31
  },
  "episodes": [
   {
@@ -428,9 +428,20 @@
     "tiktok": null,
     "youtube": null
    }
+  },
+  {
+   "n": 30,
+   "file": "ep30.mp4",
+   "approved": false,
+   "title": "Somebody has been ROBBING him since he was SIX",
+   "cover_ms": 1700,
+   "instagram_caption": "Nine out of ten. Every single day. Since he was six. 🪙\n\nOne in a Hundred – Episode 30 of 60\nNib has done the sums. Somebody owes Levi a LOT of loot.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
- "making": {
-  "30": "started 2026-12-25 16:53 UK"
- }
+ "making": {}
 }

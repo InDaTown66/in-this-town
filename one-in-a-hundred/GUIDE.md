@@ -122,3 +122,11 @@ Levi slots are 14:00 and 20:00 UK, but only 20:00 on Wednesdays and Sundays (one
 - Latch's eyes are hidden by the captions unless a big Latch stands at y 1770 or higher. A huge face (scale 3.5) needs y about 2430, or the captions cover the mouth.
 - If check_words.py mishears a line, run check_voice.py. If the voice alone is unclear too, record only that line again as letter L (about 30 credits) and leave the old one out with a null pause, as ep27 line x2b/x3 does.
 - Two episodes together: about 3,050 credits.
+
+## Added after episodes 29 and 30 (study these as the newest examples)
+- kit/more.js now also has: msplit (Moonsplitter, `weapon(3)`; `weapon('none')` = empty hands), cutl (its white line), topoff (makes the top of ANY drawing slide off), mchick (moon chick), mgrub (moon grub, `front:1`), mstairs, eggout, eggin (floor 29), tspoon (mum's spoon with the crack), tendr (Mr Tender in person, talks; `nohat:1` from now on), thand (one of his hands; negative size = from the right), airgap (hole in the air), cupb (his cupboard), lootit, ltag (LEVI label), dtable (floor 30), biter and pips (dice), crown_, ghelm (gold helmet).
+- Episode 31 starts on the last line of 30: a slime behind them on floor 30, "No, Levi. Run." Levi has POWER 3 and NO gear: do NOT set BOOTS, LAMP, GLOVES, COAT or CHARM. He holds tspoon(). The counter is on 28. Rook is away. The ladle and the anchor are still inside Latch.
+- endcard() shows the wooden spoon for episodes 30 to 38. Change it in kit/more.js when he gets a new weapon.
+- To lose gear bit by bit, copy the `gt(...)` lines at the top of ep30/shots.js. `kid()` there is Levi aged six.
+- A render that says "done" can still be broken: check that r.log shows four parts and that the length matches lines.json. A list index that is negative for the first few frames of a shot (the shot starts .05 s before the word) stopped one part: use Math.max(0, ...).
+- Two episodes together: about 2,950 credits. "Mab cute" is heard as "mab q" by the checker even though the voice alone is clear.

@@ -1,0 +1,43 @@
+h1|T|0.35|Somebody's been robbing me. Every single day. Since I was six years old.
+h2|N|0.6|Nine out of ten, Levi.
+s1|T|0.5|Floor thirty was a great big table, with a green carpet. Rook had gone ahead to find breakfast. So it was just us.
+n1|N|0.4|Everybody else gets a drop one time in ten. You get one in a hundred.
+s2|T|0.4|I said, I know. I was there.
+n2|N|0.5|But yours are always brilliant. Nobody's that unlucky, and that lucky. So hit ten things. I'll watch.
+b1|T|0.4|And then the dice turned up.
+n3|N|0.4|Biters. Power, two hundred thousand each.
+b2|T|0.5|They're dice, with teeth. And whatever number they land on, that's how many times they bite you.
+b3|T|0.6|Nobody ever lands on a one.
+b4|T|0.5|So I waited till they were all in a row. And I took their tops off.
+n4|N|0.5|Eighteen. No drop.
+b5|T|0.3|I said, did you see anything?
+n5|N|0.5|No. I was watching you. Everybody watches you. Do it again.
+b6|T|0.6|So ten more rolled in. And this time, Nib didn't look at me. He looked at the floor.
+n6|N|0.5|Twenty-eight. Levi, something dropped.
+r1|T|0.5|And I saw it. A gold helmet, spinning on the carpet. And then a hand came out of nowhere, and it took it.
+o1|T|0.6|The Moonsplitter takes the top off anything. So I took the top off nothing.
+o2|T|0.5|And the air came open. And behind it there was a room, full of shelves. Right up to the ceiling.
+o3|T|0.6|Slime ten, a sword. Slime twenty, a shield. Slime thirty, a crown. And every single label said the same thing. Levi.
+n7|N|0.9|You're not one in a hundred. You're one in ten. Same as everybody. There was never anything wrong with you.
+o4|T|0.8|I didn't know what to say. I'd been unlucky since I was six.
+d1|D|0.5|Good evening, Levi. You have found my cupboard.
+t1|T|0.5|It was Mister Tender. He's a lot taller when he isn't on a coin.
+d2|D|0.6|Nine for me. One for you. If I took all ten, you would have stopped swinging.
+t2|T|0.5|So I swung at him. And I took the top off his hat.
+d3|D|0.5|I would like my things back now, please.
+x1|T|0.5|My gloves dodged his hand. But he's got four of them. He took the Moonsplitter. And he took my lamp.
+x2|T|0.6|My friends all cheered, so he couldn't hurt me. He didn't hurt me. He undid my buttons.
+x3|T|0.3|My shadow stood up to help.
+l1|L|0.5|I'm so sorry about this.
+x4|T|0.4|Mab tried to get angry. But he was ever so polite.
+d4|D|0.5|Good evening, madam.
+x5|T|0.7|Then he took my gloves. And he took my boots. And I was back to three.
+w1|T|0.5|And then he found my mum's wooden spoon. And he looked at it for a long time.
+d5|D|0.7|This one is not mine. It never dropped.
+w2|T|0.5|And he gave it back.
+d6|D|0.9|Goodbye, Levi. And thank you for counting, little bird.
+z1|T|0.6|Then the air shut, and he was gone. Floor thirty. Power, three.
+z2|T|0.5|And then something behind us went squelch.
+z3|N|0.4|It's a slime.
+z4|T|0.4|I said, oh, good.
+z5|N|3.4|No, Levi. Run.
