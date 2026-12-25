@@ -134,12 +134,20 @@
   "The moon chick": "mchick() in kit/more.js. What was inside the moon: a round fluffy pale yellow chick as big as a house, with grey moon spots, a curl on its head and an orange beak. She is a girl. From the end of episode 29 she sits in the sky where the moon used to be, glowing, with Latch's pink sock on her head.",
   "The moon grub": "mgrub() in kit/more.js (front:1 looks at us). A fat pink grub as long as a train, round mouth full of teeth, red and white checked napkin. Floor 29, power 400,000.",
   "Floor 29": "mstairs() the stairs that go up, eggout() standing at the moon, eggin() inside the moon: warm orange light and a sea of egg. All in kit/more.js.",
-  "Levi's mum awake": "in memories only: mumc() in ep29/shots.js. Long brown hair, blue top, cream apron.",
+  "Levi's mum awake": "in memories only: mumc() in kit/more.js (first drawn in ep29). Long brown hair, blue top, cream apron.",
   "Mr Tender in person": "tendr() in kit/more.js (banker() with a face that talks), first seen in person in episode 30. The top of his hat was cut off by Levi: use nohat:1 from the end of episode 30 until he buys a new one. His hands reaching in are thand(): dark sleeve, cream cuff, gold button, long pale fingers. He has four arms and is always polite.",
   "Mr Tender's cupboard": "cupb() in kit/more.js: hidden shelves behind the air, right up to the ceiling, every item with a label that says LEVI (ltag()). airgap() is the hole in the air.",
   "Biters": "biter() in kit/more.js: dice with teeth, cream, red or blue. Floor 30, power 200,000 each. Whatever number they land on is how many times they bite. Nobody ever lands on a one.",
   "Floor 30": "dtable() in kit/more.js: a giant's games table with a green carpet, a wooden wall and a huge green lamp.",
-  "Levi aged six": "kid() in ep30/shots.js: Levi with no gear at all, holding a paper that says 1 IN 100."
+  "Levi aged six": "kid() in ep30/shots.js: Levi with no gear at all, holding a paper that says 1 IN 100.",
+  "Floor 31": "kitch() in kit/more.js: a giant's kitchen. Red and cream floor tiles, green-blue cupboards, a cooker, everything as big as a house. v 0 the whole kitchen, 1 on the floor, 2 looking down.",
+  "The big slime": "jslime() in kit/more.js (inside it: inslime()). The same green slime and the same face as floor 1, but as big as a van. Power 220,000. Floors 30 and 31. hard:1 = it has gone hard, with brick lines.",
+  "The little gold wheel": "cogw() in kit/more.js. The lump that was in the slime (floor 31). It is a missing piece of the clock on floor 32 and it never stops ticking.",
+  "Mum's custard": "bowlc() in kit/more.js: blue bowl with white spots, yellow custard. Memories only.",
+  "Floor 32": "clockin() in kit/more.js: the inside of a clock. Dark blue-green walls, brass wheels (bcog()), wooden floor. dial() is the clock face; from inside, the numbers are the wrong way round.",
+  "The Strikers": "striker() in kit/more.js, hammers are hamr(). Two painted tin men, one red (c:0) and one blue (c:1), tall hats with a gold star, big black moustaches, a wind-up key in the back. Power 300,000 each. Floor 32.",
+  "The cuckoo": "cuckoo() in kit/more.js. Blue-green bird with a pink crest. Lives in a little house in the clock on floor 32 and does not like visitors.",
+  "The giant on the stairs": "gsleep() in kit/more.js. A huge shaggy purple head with a pink snout, two small tusks and big ears, asleep on the stairs down to floor 33. At the very end of episode 32 one yellow eye opens a tiny bit (e:'peep')."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -170,7 +178,8 @@
    "from": 1,
    "to": 1,
    "does": "Mum's wooden spoon. Cracked at slime 50. He still keeps it in his coat. In episode 30 it was the only thing Mr Tender could not take: 'This one is not mine. It never dropped.' He gave it back. From episode 31 it is Levi's only weapon again (tspoon() in kit/more.js shows the crack).",
-   "looks": "weapon(0)"
+   "looks": "weapon(0)",
+   "beats": "the big slime of floor 31, power 220,000, by being gentle (episode 31)"
   },
   "Bat Boots": {
    "rarity": "Epic",
@@ -263,6 +272,12 @@
    "power": 0,
    "does": "What Mab's punches turn into when she is angrier than she has ever been. She does not shout: she goes quiet, all the light in the room goes into her hand, and it grows into a hammer as big as a house. ONE swing. Like her punches it cannot kill: whatever it hits gets completely better and turns back into what it really is. It needs somebody to go much too far (Auntie Plum patted her on the head and called her cute or cutie six times). Afterwards she can hardly stand up and has to sleep before she could do it again.",
    "beats": "Auntie Plum, power 300,000, who got better"
+  },
+  "Parry": {
+   "from": 32,
+   "power": 0,
+   "does": "One little tap on the SIDE of a blow, just as it goes past, so that it misses. Levi cannot stop a big hit, but he can show it where to go. Limits: he needs something in his hand (the spoon is enough); he has to see it coming and tap at exactly the right moment; one tap for one blow; it only moves the blow to the side, so it does no damage by itself. If there is something else standing where he sends the blow, that gets hit instead. It is not loot, it is what his hands have learned in thirty-one floors, so Mr Tender can never take it: 'It never dropped.'",
+   "beats": "two Strikers, power 300,000 each: he sent both of their last hammers into each other's heads"
   }
  },
  "facts": [
@@ -388,9 +403,20 @@
   "Mr Tender did not look inside Latch. The Thunder Ladle and the Anchor of the Sky are still in there, and he does not know (for episode 34).",
   "Mr Tender said 'And thank you for counting, little bird' to Nib. Nib did not know what he meant. (For episode 46. Nobody has talked about it yet.)",
   "Rook went ahead at the start of episode 30 to find breakfast and did not see any of this. He is not with them in episode 31.",
-  "Episode 30 ends on floor 30 with a squelch behind them. 'It's a slime.' 'Oh, good.' 'No, Levi. Run.' Episode 31 starts right there: Levi has power 3, his own teal coat, purple hat, brown shoes and mum's spoon. The counter is on 28."
+  "Episode 30 ends on floor 30 with a squelch behind them. 'It's a slime.' 'Oh, good.' 'No, Levi. Run.' Episode 31 starts right there: Levi has power 3, his own teal coat, purple hat, brown shoes and mum's spoon. The counter is on 28.",
+  "Episode 31: the slime from the end of floor 30 looked the same as the slimes on floor 1 but had power 220,000. They fell down the stairs to floor 31, a giant's kitchen.",
+  "The slime is like Levi's mum's custard: hit it and it goes hard as a brick, and the harder you hit it the harder it goes. If you are gentle the spoon goes straight in. Everybody down here is strong and hits hard, so nobody had ever tried being nice.",
+  "Levi's spoon bounced off, Latch lost a tooth (his best one), and Mab's punch only cured its cold, so it felt great. It jumped on Levi and he was stuck inside it until he stopped fighting. He remembered his mum ('you have to get the lump out') and Rook ('you swing it like you're angry with it'), stirred it gently and lifted the lump out. It went flat. 1 kill, 29, no drop.",
+  "Nib said Levi is 'a very good three'. Nib now watches the floor after every kill, not Levi, in case Mr Tender takes the drop again.",
+  "The lump was a little gold wheel with teeth. It is not a drop, it is something the slime ate. Episode 31 ends with Latch: 'Levi? Why is it ticking?'",
+  "Floor 32 is the inside of a clock that had stopped. The door down only opens at twelve o'clock. Levi delivered the little gold wheel back to its place and the clock started, a hundred years behind and in a hurry.",
+  "The Strikers hit the bell every hour, one hit at one o'clock and twelve at twelve o'clock. Their bell fell off years ago, so they used the next round thing: Levi's head. One of them only touched his arm and it went the wrong way round. Mab punched it better after he said she had tiny little feet.",
+  "Levi hid in a cupboard that was the cuckoo's house. She threw him out.",
+  "Levi said 'He took everything. I've got nothing left.' Nib said 'You've got your hands. They've been swinging things for thirty-one floors. I counted.' At nine o'clock his hand tapped a hammer aside without thinking: that was the Parry. 'It's just like posting letters.'",
+  "At twelve he tapped eleven hammers away, then stood in the middle and sent the last two into each other. 2 kills, 31, no drop. Power still 3.",
+  "At the end of episode 32 the stairs up have gone (a brick wall), so they cannot go back, and a giant is asleep on the stairs down. Nib: 'Something's asleep on those.' Episode 33 starts right there. One of its eyes opened a little."
  ],
- "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Episode 27: 1 kill (100, Second Shadow drops, counter 0, power 100,000). Episode 28: 8 small ones and a boss (58). Plan: the boss in episode 29 counts 50, passes 100 and drops the Moonsplitter (Legendary weapon, replaces the Anchor's 14,000). For power to end on exactly 350,000 with Lightning Step still working, the Moonsplitter must be power 264,000. Episode 29: the grub (50) made 108, the Moonsplitter dropped, counter 8, power 350,000. Episode 30: 20 kills (28), no drop, all gear taken, power 3. Episode 31: a slime, no more than a few kills; the counter keeps going from 28 and must be past 100 with no drop in episode 36, 199 in 37 and about 250 in 39.",
+ "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Episode 27: 1 kill (100, Second Shadow drops, counter 0, power 100,000). Episode 28: 8 small ones and a boss (58). Plan: the boss in episode 29 counts 50, passes 100 and drops the Moonsplitter (Legendary weapon, replaces the Anchor's 14,000). For power to end on exactly 350,000 with Lightning Step still working, the Moonsplitter must be power 264,000. Episode 29: the grub (50) made 108, the Moonsplitter dropped, counter 8, power 350,000. Episode 30: 20 kills (28), no drop, all gear taken, power 3. Episode 31: a slime, no more than a few kills; the counter keeps going from 28 and must be past 100 with no drop in episode 36, 199 in 37 and about 250 in 39. Episode 31: 1 kill (29). Episode 32: 2 kills (31).",
  "log": [
   {
    "ep": 1,
@@ -970,6 +996,31 @@
     "Champion's Coat",
     "Second Shadow"
    ]
+  },
+  {
+   "ep": 31,
+   "power_start": 3,
+   "power_end": 3,
+   "counter_start": 28,
+   "counter_end": 29,
+   "kills": [
+    1
+   ],
+   "drops": [],
+   "gear_on": []
+  },
+  {
+   "ep": 32,
+   "power_start": 3,
+   "power_end": 3,
+   "counter_start": 29,
+   "counter_end": 31,
+   "kills": [
+    1,
+    1
+   ],
+   "drops": [],
+   "gear_on": []
   }
  ]
 }

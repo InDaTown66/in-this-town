@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 30,
+  "after_episode": 31,
   "power": 3,
   "weapon": "Mum's wooden spoon. No gear: Mr Tender took everything in episode 30. The ladle and the anchor are safe inside Latch",
-  "kills_since_drop": 28,
-  "next_floor": 31
+  "kills_since_drop": 29,
+  "next_floor": 32
  },
  "episodes": [
   {
@@ -441,7 +441,22 @@
     "tiktok": null,
     "youtube": null
    }
+  },
+  {
+   "n": 31,
+   "file": "ep31.mp4",
+   "approved": false,
+   "title": "This slime BEAT everyone. He's got a spoon",
+   "cover_ms": 2900,
+   "instagram_caption": "Power 220,000. And it's a slime. I've got power 3, and a spoon. 🥄\n\nOne in a Hundred – Episode 31 of 60\nThe harder you hit it, the harder it gets. So what happens if you're nice?\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
- "making": {"31": "started 2026-12-25 22:58 UK", "32": "started 2026-12-25 22:58 UK"}
+ "making": {
+  "32": "started 2026-12-25 22:58 UK"
+ }
 }

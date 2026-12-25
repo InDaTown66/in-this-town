@@ -1,0 +1,38 @@
+h1|T|0.35|This slime has got power two hundred and twenty thousand.
+h2|T|0.7|I've got power three. And a spoon.
+s1|T|0.4|Mister Tender took all my gear. And then a slime turned up. I wasn't worried. I've killed a hundred of those.
+n1|N|0.4|Not that sort. Look at the number.
+s2|T|0.5|It was green. It wobbled. It had exactly the same face. So I looked at the number.
+s3|T|0.8|And I ran.
+s4|T|0.4|We fell all the way down to floor thirty-one. And it was a kitchen. A really, really big one.
+s5|T|0.5|And I thought, good. I've got a spoon.
+b1|T|0.5|So I hit it, as hard as I could. And the spoon just stopped. It was like hitting a wall.
+n2|N|0.5|I don't think it noticed.
+b2|T|0.35|So Latch bit it.
+c1|C|0.5|Ow! That was my best tooth!
+b3|T|0.5|So I called Mab cute, and she punched it. And that made it worse. Because it had a bit of a cold. And now it felt great.
+m1|M|0.5|It does look well.
+b4|T|0.9|And then it jumped on me.
+i1|T|0.5|So now I was inside a slime. And that's the second thing I've been stuck inside this week.
+i2|T|0.5|I kicked it. And it went hard. So I kicked it harder. And it went harder.
+i3|T|0.6|I couldn't move my arms. I couldn't move my legs. And I was running out of air.
+i4|T|0.9|And I thought, that's it, then. Thirty-one floors. And I got beaten by a slime.
+i5|T|0.7|So I stopped fighting.
+i6|T|0.9|And it went soft.
+g1|T|0.5|And I knew what it was. It was my mum's custard.
+g2|T|0.6|When I was little, she let me play with it. If you hit it, it's a brick. But if you're gentle, the spoon goes straight in.
+g3|T|0.5|Everybody down here is really strong. So everybody hits it really hard. Nobody ever tried being nice.
+g4|T|0.6|And Rook told me once. You swing it like you're angry with it. So I stopped being angry.
+f1|T|0.6|I moved my spoon. Really, really slowly. And I gave it a little stir.
+f2|T|0.5|And right in the middle, I found a lump.
+f3|T|0.5|There's always a lump. And my mum says, you have to get the lump out.
+f4|T|1.3|So I got my spoon under it. And I was ever so gentle. And I lifted it out.
+k1|T|0.6|And the whole slime just went flat. Like a pudding.
+n3|N|0.5|Twenty-nine. No drop. And I was watching the floor.
+k2|T|0.5|I beat two hundred and twenty thousand, with a wooden spoon. And I'm still only a three.
+n4|N|0.7|Yes. But you're a very good three.
+m2|M|0.4|What was the lump?
+z1|T|0.5|So I wiped it on my coat. And it was a little gold wheel, with teeth.
+n5|N|0.5|That's not a drop. That's something it ate.
+z2|T|0.6|And I held it up to my ear.
+c2|C|3.4|Levi? Why is it ticking?

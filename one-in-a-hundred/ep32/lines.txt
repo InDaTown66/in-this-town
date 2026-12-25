@@ -1,0 +1,40 @@
+h1|T|0.35|At one o'clock, they hit you once. At twelve o'clock, they hit you twelve times.
+h2|T|0.7|It's nearly twelve o'clock.
+s1|T|0.4|Floor thirty-two is a clock. We were inside it. And it had stopped.
+s2|T|0.3|There was a door to go down. And it had a sign on it.
+n1|N|0.5|Opens at twelve o'clock.
+s3|T|0.5|But one of the wheels was missing. And I had a little gold wheel in my pocket, and it wouldn't stop ticking.
+s4|T|1.5|I'm a delivery boy. So I delivered it.
+n2|N|0.5|Strikers. Power, three hundred thousand each.
+e1|T|0.5|They've only got one job. Every hour, they hit the bell. But the bell fell off, years ago.
+e2|T|0.7|So they looked for something else that was round. And I've got quite a round head.
+o1|T|1.4|One o'clock.
+o2|T|0.5|It only missed because I fell over.
+n3|N|0.5|It's got a hundred years to catch up. It's going to be quick.
+o3|T|0.8|Two o'clock. I hid behind Latch. And Latch hid behind me.
+o4|T|0.5|At four o'clock, one of them just touched my arm. And my arm went the wrong way round.
+o5|T|0.35|So I told Mab she had tiny little feet.
+m1|M|1.0|Tiny?
+o6|T|0.5|So that was my arm fixed. At six o'clock, I hid in a cupboard. But it wasn't a cupboard. It was where the cuckoo lives.
+o7|T|0.6|By eight o'clock, I'd run out of places to hide. And I'd run out of puff.
+q1|T|0.8|And I said, I can't do this. He took everything. I've got nothing left.
+n4|N|0.4|You've got your hands.
+q2|T|0.35|I said, what about them?
+n5|N|0.8|They've been swinging things for thirty-one floors. I counted. They know more than you do.
+p1|T|0.6|Nine o'clock. And a hammer came down. And I didn't even think. My hand just moved.
+p2|T|1.1|It was only a little tap. On the side, just as it went past.
+p3|T|0.5|And it missed me.
+p4|T|0.5|You can't stop a hammer. But you can show it where to go.
+n6|N|0.4|Do it again.
+p5|T|0.5|Ten o'clock. And I tapped every single one. It's just like posting letters.
+n7|N|0.8|That's called a parry. And he can't take it off you, Levi. It never dropped.
+t1|T|0.5|And then it was twelve.
+t2|T|0.5|They both came at once. One from the left. One from the right.
+t3|T|2.8|Eleven hammers. Eleven taps.
+t4|T|0.5|And for number twelve, I stood right in the middle. And I showed them both where to go.
+t5|T|1.5|They hit each other on the head. And it went, bong.
+n8|N|0.5|Thirty-one. No drop.
+x1|T|0.5|And the door opened. I still had power three. And I felt brilliant.
+z1|N|0.5|Levi. The stairs up have gone.
+z2|T|0.4|I said, that's fine. We're going down.
+z3|N|3.4|Something's asleep on those.
