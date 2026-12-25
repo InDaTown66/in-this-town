@@ -52,8 +52,8 @@ M={
 'hist26':("The Emperor of the United States",5.0,"He was broke. He was the Emperor. San Francisco said fine. 👑\n\nEmperor Norton the First, 1859 to 1880.","#history #strangehistory #emperornorton"),
 'myth27':("Thor lost a fight to an old lady",3.3,"The strongest god of all, beaten by somebody's old nurse. 👵\n\nThis is Thor in the giant king's castle, from the old Norse stories.","#mythology #norsemythology #thor"),
 'hist27':("The prank that jammed London",35.0,"One bet. One house. At least a thousand letters. ✉️\n\nThe Berners Street Hoax of 1810. Poor Mrs Tottenham.","#history #strangehistory #prank"),
-'myth28':("He came home 300 years late",3.0,"A few days under the sea. Three hundred years at home. 🐢\n\nThis is Urashima Taro, one of the oldest stories in Japan.","#mythology #japanesemythology #urashimataro"),
-'hist28':("The army that fought with balloons",5.0,"Blow-up tanks. Fake noise. Real war. 🎈\n\nThe Ghost Army of the Second World War. Many of them were artists.","#history #strangehistory #ww2"),
+'myth28':("He came home 300 years late",5.3,"A few days under the sea. Three hundred years at home. 🐢\n\nThis is Urashima Taro, one of the oldest stories in Japan.","#mythology #japanesemythology #urashimataro"),
+'hist28':("The army that fought with balloons",29.3,"Blow-up tanks. Fake noise. Real war. 🎈\n\nThe Ghost Army of the Second World War. Many of them were artists.","#history #strangehistory #ww2"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
