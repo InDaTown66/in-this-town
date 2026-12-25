@@ -9,7 +9,7 @@
   "L": {
    "name": "Levi (extra recording)",
    "id": "2mltbVQP21Fq8XgIfRQJ",
-   "how": "same as T. Also the echo on floor 26 (hollow, far away)."
+   "how": "same as T. The echo on floor 26 (hollow, far away). From episode 27 it is also the twin from the Second Shadow (same voice, polite, a little too pleased with himself)."
   },
   "N": {
    "name": "Nib",
@@ -125,7 +125,12 @@
   "Auntie Plum": "plum() in kit/more.js. big:1 = the giant on floor 25, green-grey skin, power 300,000, always with the pink bonnet. big:0 = who she really is: a little old lady the size of Mab, pink cheeks, grey curls, round gold glasses, pearls, purple flowery dress, pink slippers.",
   "The bonnet": "bonnet() in kit/more.js. Pink frilly bonnet with yellow eyes, a round mouth full of teeth and ribbons that wave like legs. Floor 25, power 90,000. Killed by the anchor.",
   "Mab's true hammer": "bigham() in kit/more.js. As big as a house, made of light, gold ends, a pink, a blue and an orange flower on the side, green handle.",
-  "Floor 25": "parlour() in kit/more.js: a giant's living room with purple and pink wallpaper, a window with the wrong moon in it, a table, a shelf. teapot() as big as a church."
+  "Floor 25": "parlour() in kit/more.js: a giant's living room with purple and pink wallpaper, a window with the wrong moon in it, a table, a shelf. teapot() as big as a church.",
+  "The statue and what was in it": "the statue is stonelevi() / copyst(k) in kit/more.js (k = how much of it has taken Levi's colours). What was inside is umbra(): a black shadow in Levi's shape with white eyes, a big grin and a red edge. Power 200,000. Floors 26 and 27.",
+  "Floor 27": "sgarden() in kit/more.js: a garden in green moonlight with clipped hedges and gravel, full of people turned to stone: sper(k), live:1 once they are saved.",
+  "Turnbacks": "turnb() in kit/more.js. Beetles with a round silver shield for a face, dark blue shell, and a soft pink bottom. Floor 28, power 35,000 each.",
+  "The Turnback Queen": "tqueen() in kit/more.js. As big as a crater, because she is one. A shield face with a gold crown at each end, soft pink in the middle. Floor 28, power 250,000.",
+  "Floor 28": "mcrater() in kit/more.js: lilac dust, a high rim, the moon very close. o.crack draws the crack in the moon (moonc_())."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -204,6 +209,16 @@
    "to": null,
    "does": "While people are cheering for Levi, nothing can hurt him. The moment they stop, it is just a coat. No cheering, no protection. It does nothing else. The cheering has to be meant: a bored 'Hooray' does not count (episode 22). One person who really means it is enough.",
    "looks": "gold with red and gold tassels, sparkles and a red number 1 badge. Drawn automatically by tib() when window.COAT is set: put window.COAT=0; at the top of shots.js in every episode from 21 on."
+  },
+  "Second Shadow": {
+   "rarity": "Mythic",
+   "slot": "charm",
+   "power": 40000,
+   "from": 27,
+   "to": null,
+   "does": "Once in every fight, for ten seconds, Levi's shadow stands up and there are two of him. The twin has the same power and a fresh copy of everything Levi is wearing, so it can use things that Levi has already used up (episode 28: Levi's cloud was worn out, the twin's was not). It thinks for itself, is polite and rather pleased with itself, and does what Levi would do. Anything it kills counts for Levi, because it is his shadow. Limits: ten seconds only, then it waves and is gone; one time per fight; it needs a light so that Levi has a shadow (his own lamp is enough). It cannot be sent anywhere alone.",
+   "looks": "a black disc with a red edge and a small white moon on it, on a red cord round his neck. Drawn automatically by tib() when window.CHARM is set: put window.CHARM=0; at the top of shots.js in every episode from 28 on. The twin is always twinl(()=>tib(...)) in kit/more.js: Levi in dark purple with a glowing red edge. A clock counts down from 10 while he is there. His voice is letter L.",
+   "beats": "the Turnback Queen, power 250,000, with Levi and Rook keeping both her faces busy"
   }
  },
  "skills": {
@@ -329,9 +344,20 @@
   "Floor 26 is empty: white ground, black sky, no noise. There is an echo. Levi hit a pebble and hid from a chair. He is stuck on 99 and would not hurt Latch to get to 100: 'I'd rather stay on ninety-nine for ever.'",
   "The only thing on floor 26 is a stone man on a block, power none. Mab gave him a flower. They walked in a straight line for an hour, and three miles more by Lightning Step, and he was always there first, each time looking more like Levi: the hat, the scarf, the rabbit gloves, and a face that was nearly finished.",
   "The echo on floor 26 said hello when Levi had not said anything.",
-  "Levi dropped the anchor on the statue. The block broke, but the counter stayed on 99 and there was only a flower in the bits. Then there were five shadows on the ground, and only four of them. Nib: 'Don't turn round.' Episode 27 starts right there."
+  "Levi dropped the anchor on the statue. The block broke, but the counter stayed on 99 and there was only a flower in the bits. Then there were five shadows on the ground, and only four of them. Nib: 'Don't turn round.' Episode 27 starts right there.",
+  "Episode 27: the statue followed them to floor 27, a garden full of people who had blinked. It only moves when nobody is looking. Levi knows the game from school and was terrible at it.",
+  "It was not copying Levi, it was swapping with him: every blink it got more like him and he got more like a statue (one foot, two feet, both knees). While you look at it, it is only a stone and cannot be killed. Mab saw that its shadow was moving: the thing inside was a shadow, power 200,000.",
+  "Levi remembered Rook ('hit him where he's going to be'). It wanted to be him, so he put the anchor over his own head and everybody shut their eyes. The rabbit gloves pulled Levi out of the way. The shadow had his gloves too, but its gloves were made of stone. That was kill 100 and dropped the Second Shadow, his first Mythic. Nib said 'Drop' again.",
+  "Mythic is red and is better than Legendary. Nobody knows the odds.",
+  "The stone people on floor 27 all came back, sneezing. One of them asked if it was still Tuesday. Levi's legs went back to normal.",
+  "Episode 27 ends on the last step with Rook's cheese sandwich, one bite out of it. Nib: 'He didn't put it down, Levi. He dropped it.'",
+  "Floor 28 is a crater. Rook had been stuck in a ring of Turnbacks for three days. They always turn their shield to whoever they look at, so one fighter alone never sees the soft bit at the back. Rook had never asked anybody for help before: 'Levi. I would like some help. Please.'",
+  "With two of them it was easy: the beetles looked at Rook and Levi hit them from behind. 8 kills. Levi gave the sandwich back: 'I don't drop parcels.' (He first said it in episode 10.)",
+  "The crater was the Turnback Queen (power 250,000) with a shield at each end. The anchor bounced off and Levi's cloud had to sit down. Rook went left, Levi went right, she ran out of faces, and the twin dropped his own fresh anchor in the middle. One boss, 50 kills, no drop. Nib allowed it because it was Levi's shadow.",
+  "Rook never turns his back on anybody. At the end of episode 28 he sat down and turned his back on Levi: 'You watch that side.' That means he trusts him.",
+  "Episode 28 ends with a crack in the moon and something inside it knocking. Latch: 'I told you. I told you it was looking at me.' Rook is still with them when episode 29 starts."
  ],
- "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Plan: the statue in episode 27 is number 100 and drops the Second Shadow.",
+ "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Episode 27: 1 kill (100, Second Shadow drops, counter 0, power 100,000). Episode 28: 8 small ones and a boss (58). Plan: the boss in episode 29 counts 50, passes 100 and drops the Moonsplitter (Legendary weapon, replaces the Anchor's 14,000). For power to end on exactly 350,000 with Lightning Step still working, the Moonsplitter must be power 264,000.",
  "log": [
   {
    "ep": 1,
@@ -817,6 +843,54 @@
     "Miner's Lamp Hat",
     "Rabbit Gloves",
     "Champion's Coat"
+   ]
+  },
+  {
+   "ep": 27,
+   "power_start": 60000,
+   "power_end": 100000,
+   "counter_start": 99,
+   "counter_end": 0,
+   "kills": [
+    1
+   ],
+   "drops": [
+    "Second Shadow"
+   ],
+   "gear_on": [
+    "Anchor of the Sky",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves",
+    "Champion's Coat",
+    "Second Shadow"
+   ]
+  },
+  {
+   "ep": 28,
+   "power_start": 100000,
+   "power_end": 100000,
+   "counter_start": 0,
+   "counter_end": 58,
+   "kills": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    50
+   ],
+   "drops": [],
+   "gear_on": [
+    "Anchor of the Sky",
+    "Bat Boots",
+    "Miner's Lamp Hat",
+    "Rabbit Gloves",
+    "Champion's Coat",
+    "Second Shadow"
    ]
   }
  ]

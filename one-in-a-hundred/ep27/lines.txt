@@ -1,0 +1,44 @@
+h1|T|.35|Don't turn round, said Nib. So I turned round.
+h2|T|1.0|And I was already there.
+s1|T|.4|The statue from floor twenty-six had followed us. It had my hat. It had my scarf. And now, it had my face.
+n1|N|.4|Don't blink.
+s2|T|.7|I said, why not? And I blinked.
+s3|T|.9|It was closer.
+r1|T|.6|So we ran. Down the stairs, to floor twenty-seven. It was a garden. And it was full of statues.
+r2|T|.6|Knights. Archers. A man with a sandcastle. And every single one of them looked surprised.
+n2|N|.5|They blinked.
+g1|T|.4|It only moves when nobody's looking. I know this game. We played it at school. I was terrible at it.
+g2|T|.6|So we all stood in a line, and we stared at it. Nobody blinked. Nobody breathed.
+g3|T|.9|And then Latch sneezed.
+g4|T|.5|And it was standing on my foot. And my foot had gone grey.
+n3|N|.5|It's not copying you, Levi. It's swapping.
+f1|T|.4|Every blink, it got a bit more like me. And I got a bit more like a statue. One foot. Two feet. Both my knees.
+f2|T|.7|So I couldn't run. I hit it with the anchor. It didn't even scratch.
+n4|N|.5|It's a stone. You can't kill a stone.
+m1|M|.6|Then why is its shadow moving?
+f3|T|.5|We all looked down. The statue was standing still. And its shadow was waving at us.
+n5|N|.6|Oh. Power, two hundred thousand.
+f4|T|.6|So it's only a stone while you're looking. When you shut your eyes, it's something else. And you can hit something else.
+p1|T|.4|Then I thought about Rook. Don't hit him where he is. Hit him where he's going to be.
+p2|T|.7|And I knew where it was going to be. It wanted to be me.
+p3|T|.5|So I put the anchor up in the sky. Right over my own head.
+c1|C|.4|Levi, that's over your head!
+p4|T|.4|And I said, everybody, shut your eyes.
+n6|N|.7|I hate this one.
+d1|T|.7|It went dark. I heard a footstep. And another one. And then something breathed on my nose.
+d2|T|1.5|And I whispered, drop.
+k1|T|.5|My gloves dodge one hit in every fight. They pulled me out of the way by my hands.
+k2|T|.7|It had my gloves, too. But its gloves were made of stone.
+n7|N|.9|One hundred. Drop.
+k3|T|.4|It was red. I'd never seen a red one. Red means Mythic.
+k4|T|.5|It's called the Second Shadow. And for ten seconds, there are two of me.
+l1|L|.4|Hello.
+x1|T|.4|I said, hello.
+l2|L|.4|You've got something on your face.
+c2|C|.3|Two Levis!
+n8|N|.6|One was plenty.
+x2|T|.35|Then he waved, and he was gone. And all over the garden, people started sneezing.
+x3|L|.6|One of them asked me, is it still Tuesday?
+z1|T|.5|So we went down the stairs. And on the last step, there was a cheese sandwich. With one bite out of it.
+z2|T|.6|I know that sandwich. That's Rook's. And Rook never puts his sandwich down.
+z3|N|3.4|He didn't put it down, Levi. He dropped it.

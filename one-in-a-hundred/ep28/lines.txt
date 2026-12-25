@@ -1,0 +1,44 @@
+h1|T|.4|This is the best fighter in the whole Stack. And he's about to be squashed by beetles.
+h2|T|.3|I said, do you need any help?
+r1|R|.9|No.
+s1|T|.5|We found his sandwich on the stairs. So I picked it up, and I ran. I'm a delivery boy. It was a delivery.
+s2|T|.4|Floor twenty-eight was a great big crater. And in the middle of it, there was a wall. And in the middle of the wall, there was Rook.
+s3|T|.6|And then the wall turned round, and looked at me.
+n1|N|.5|Turnbacks. Power, thirty-five thousand each.
+b1|T|.4|They're beetles with a shield for a face. Nothing gets through the shield. The soft bit is at the back.
+b2|T|.7|But whichever way you go, they turn round to look at you. So you never, ever see the back.
+b3|T|.5|Rook had been trying for three days.
+b4|T|.3|I said, are you sure you don't want any help?
+r2|R|.6|I'm fine.
+b5|T|.6|The wall moved in. Now he was fine on one leg.
+b6|T|.5|I don't think he'd ever asked anybody before. I don't think he knew how it went.
+r3|R|.9|Levi. I would like some help. Please.
+f1|T|.4|So I jumped in. And all the beetles looked at Rook. Everybody always looks at Rook. Nobody ever looks at me.
+f2|T|.7|And from behind, a Turnback is just a big, soft, pink bottom.
+f3|T|.4|One. Two. Three. Four.
+r4|R|.5|Duck.
+f4|T|.4|So I ducked. Then they all turned round to look at me. And that was a mistake, because now they had their backs to Rook.
+f5|T|.6|He'd make one look at him, and I'd hit it. Then he'd trip one up, and I'd hit that, too.
+n2|N|.6|Eight. No drop.
+d1|T|.5|So I gave him his sandwich. He looked at it for a long time.
+r5|R|.4|You brought it back.
+d2|T|1.0|I said, I don't drop parcels.
+e1|T|.7|And then the crater stood up.
+n3|N|.6|Power, two hundred and fifty thousand.
+e2|T|.5|It wasn't a crater. It was the Queen. And she had two shields. One at the front, and one at the back.
+e3|T|.7|I dropped the anchor on her. It bounced. And my cloud had to go and sit down.
+r6|R|.4|Two shields. And two of us.
+e4|T|.5|And I said, no. There's three.
+l1|L|.5|Hello again.
+e5|T|.4|We had ten seconds. Rook went left. I went right. She looked at him. And she looked at me. And then she'd run out of faces.
+e6|T|.4|My cloud was worn out. But his wasn't.
+l2|L|1.5|Drop.
+k1|T|.3|I said, does it count, if it was my shadow?
+n4|N|.8|I'll allow it. Fifty-eight. No drop.
+k2|T|.4|Then Rook sat down to finish his sandwich. And he turned his back on me.
+k3|T|.6|That sounds rude. But Rook never turns his back on anybody. Not ever.
+r7|R|.7|You watch that side.
+k4|T|.8|I think that's the nicest thing he's ever said.
+z1|T|.6|And then something went crack. We all looked at Latch. It wasn't Latch.
+z2|T|.6|So we all looked up. There was a crack in the moon. And something inside it was knocking.
+z3|C|3.4|I told you. I told you it was looking at me.

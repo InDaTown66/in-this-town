@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 26,
-  "power": 60000,
-  "weapon": "Anchor of the Sky (Legendary) + Bat Boots (Epic) + Miner's Lamp Hat (Legendary) + Rabbit Gloves (Epic) + Champion's Coat (Legendary)",
-  "kills_since_drop": 99,
-  "next_floor": 27
+  "after_episode": 28,
+  "power": 100000,
+  "weapon": "Anchor of the Sky (Legendary) + Bat Boots (Epic) + Miner's Lamp Hat (Legendary) + Rabbit Gloves (Epic) + Champion's Coat (Legendary) + Second Shadow (Mythic charm)",
+  "kills_since_drop": 58,
+  "next_floor": 29
  },
  "episodes": [
   {
@@ -389,10 +389,33 @@
     "tiktok": null,
     "youtube": null
    }
+  },
+  {
+   "n": 27,
+   "file": "ep27.mp4",
+   "approved": false,
+   "title": "Don't BLINK. This statue only moves when you do",
+   "cover_ms": 113600,
+   "instagram_caption": "Don't blink. Every time you do, it gets closer. And it's wearing his face. 🗿\n\nOne in a Hundred – Episode 27 of 60\nHow do you hit something that only moves when your eyes are shut?\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
+  },
+  {
+   "n": 28,
+   "file": "ep28.mp4",
+   "approved": false,
+   "title": "The best fighter alive won't admit he needs HELP",
+   "cover_ms": 2200,
+   "instagram_caption": "He's the best fighter in the whole Stack. He's stuck in a wall of beetles. And he's \"fine\". 🪲\n\nOne in a Hundred – Episode 28 of 60\nDelivery for Rook: one sandwich.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
- "making": {
-  "27": "started 25 Dec 10:52",
-  "28": "started 25 Dec 10:52"
- }
+ "making": {}
 }

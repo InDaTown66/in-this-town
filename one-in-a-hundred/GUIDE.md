@@ -114,3 +114,11 @@ Levi slots are 14:00 and 20:00 UK, but only 20:00 on Wednesdays and Sundays (one
 - Episode 27 starts on the last line of 26: "Don't turn round." The statue is standing right behind Levi with a finished face, and there are five shadows. The counter is on 99. The statue is number 100 and drops the Second Shadow (Mythic charm). Give it a power number: Nib saw none while it was "just a stone".
 - Two episodes together: Levi in two recordings each, every guest once for both, about 2,700 credits. The echo is a tiny extra Levi recording with the letter L.
 - The word checker writes Mab as "map": that is not a mistake in the voice.
+
+## Added after episodes 27 and 28 (study these as the newest examples)
+- From Episode 28 on, start shots.js with `window.BOOTS=0;window.LAMP=0;window.GLOVES=0;window.COAT=0;window.CHARM=0;` (Second Shadow, the red charm round his neck).
+- kit/more.js now also has: inkd (draw anything tinted or filtered), twinl (Levi's shadow twin, ALWAYS use this), stoned, umbra (the shadow from the statue), copyst, sper (stone people), sgarden (floor 27), lids (our eyes shutting), turnb (Turnback beetle, f 1 front, 0 side, -1 bottom), tqueen (the Queen), mcrater (floor 28), moonc_ (the moon with its crack), rookback (Rook from behind). rook() takes ll/lr for his legs. window.STONE=t=>0..3 turns Levi's feet and knees to stone.
+- Episode 29 starts on the last line of 28: the moon has a crack in it and something inside is knocking. Rook is with them. The counter is on 58, so a boss (50) makes 108: the Moonsplitter drops and the counter goes to 8. The Moonsplitter must be power 264,000 so that he ends on exactly 350,000 with Lightning Step still working (see counter_plan in canon.json).
+- Latch's eyes are hidden by the captions unless a big Latch stands at y 1770 or higher. A huge face (scale 3.5) needs y about 2430, or the captions cover the mouth.
+- If check_words.py mishears a line, run check_voice.py. If the voice alone is unclear too, record only that line again as letter L (about 30 credits) and leave the old one out with a null pause, as ep27 line x2b/x3 does.
+- Two episodes together: about 3,050 credits.
