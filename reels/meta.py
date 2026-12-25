@@ -62,6 +62,10 @@ M={
 'hist31':("The spy with medals from both sides",4.2,"He made up 27 spies. The Germans paid for all of them. 🕵️\n\nThis is Juan Pujol, known as Agent Garbo.","#history #strangehistory #ww2"),
 'myth32':("The house on chicken legs",4.2,"She was sent to the witch for a light. She brought one home. 🔥💀\n\nThis is Vasilisa and Baba Yaga, an old Russian tale.","#mythology #folklore #babayaga"),
 'hist32':("The fairies that fooled Sherlock's creator",4.2,"Two girls, one camera, and a few hatpins. 🧚\n\nThe Cottingley fairies fooled the man who invented Sherlock Holmes.","#history #strangehistory #cottingleyfairies"),
+'myth33':("He won a race around the world without leaving home",49.9,"His brother flew around the whole planet. He walked around his mum and dad. 🐘🥭\n\nThis is Ganesha and Kartikeya, a much-loved story from India.","#mythology #indianmythology #ganesha"),
+'hist33':("Caesar told his kidnappers to ask for more",2.2,"They asked for twenty. He was insulted. 🏴‍☠️💰\n\nJulius Caesar and the pirates, about 75 BC. He probably told this story a lot.","#history #strangehistory #juliuscaesar"),
+'myth34':("The raven who stole daylight by crying",50.5,"The greatest robbery ever, and he did it in a nappy. 🐦‍⬛☀️\n\nThis is Raven and the box of daylight, told by the Tlingit people of Alaska.","#mythology #nativeamericanstories #raven"),
+'hist34':("The man who posted himself to freedom",4.6,"The label said this side up. Nobody read the label. 📦\n\nHenry 'Box' Brown, 1849. One of the bravest escapes from slavery ever made.","#history #strangehistory #blackhistory"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
