@@ -717,3 +717,43 @@ const tcar=(t,i=0,o={})=>{const gl=o.gl||0,C=gl>.5?'#ffd75a':['#2f7a6a','#8a2f3a
 // the whole train on any path: pos(s) gives [x,y] for a distance s along it. s0 = where the engine is, z = size, n carriages
 const trnp=(t,pos,s0,z,n,o={})=>{const A5=(s,f)=>{const[x,y]=pos(s),[a,b]=pos(s-20),[c,d]=pos(s+20);at(x,y,z,f,Math.atan2(d-b,c-a))};for(let i=n;i>0;i--)A5(s0-i*470*z-10*z,()=>tcar(t,i,o));A5(s0,()=>teng(t,o))};
 
+
+//@ tom
+// a giant tomato (floor 35). s=1 is about 300 wide
+const tom=(x,y,s,r=0)=>at(x,y,s,()=>{P('M0 -120 Q90 -160 146 -70 Q186 50 90 118 Q0 160 -90 118 Q-186 50 -146 -70 Q-90 -160 0 -120Z','#e5452f',11);P('M-104 -56 Q-84 -96 -44 -98',null,0);X.strokeStyle='rgba(255,255,255,.75)';X.lineWidth=15;X.stroke(LP);P('M0 -122 L-66 -146 L-34 -112 L-86 -78 L-16 -96 L4 -48 L22 -98 L88 -82 L38 -114 L70 -150 L10 -126 Q14 -160 34 -184','#4f9a3f',8)},r);
+
+//@ ghouse
+// floor 35, a giant's greenhouse. v 0 wide (people stand at y 1480), 1 in among the stalks, 2 mossy clearing with daisies (y 1480), 3 looking up at the glass roof. o.dark 0-1
+const ghouse=(t,o={})=>{const{v=0,dark=0}=o,bars=()=>{flat('#bfe9ea','#e6f6da','#fdf0bf');el(800,430,150,150,'#fff7cf',0);glow(800,430,330,'#fff3b0',.25);X.beginPath();for(let i=-1;i<8;i++){X.moveTo(i*180,1500);X.lineTo(i*180,560);X.lineTo(540+(i*180-540)*.22,150)}for(const y of[560,860,1160]){X.moveTo(-60,y);X.lineTo(1140,y)}X.moveTo(360,150);X.lineTo(720,150);X.lineWidth=26;X.strokeStyle=K;X.stroke();X.lineWidth=13;X.strokeStyle='#f7fbf4';X.stroke()},leaf=(x,y,s,r,c)=>at(x,y,s,()=>{P('M0 0 Q-90 -90 -56 -190 Q-30 -160 -20 -210 Q0 -250 10 -300 Q40 -230 60 -190 Q84 -200 90 -170 Q96 -80 0 0Z',c,10);P('M0 0 Q0 -140 8 -260 M0 -90 L-40 -140 M4 -130 L56 -170',null,6)},r+.02*sin(t*1.4+x)),stalk=(x,w,c='#5fa34a')=>{P(`M${x-w} 1520 Q${x-w*.4} 900 ${x-w*.8} -80 L${x+w*.8} -80 Q${x+w*1.3} 800 ${x+w} 1520Z`,c,11);for(let i=0;i<4;i++)P(`M${x-w*.3} ${200+i*320} q${w*.3} 90 0 190`,null,5)};
+ if(v==3){flat('#9fdcf0','#d8f2dc');for(let i=0;i<12;i++){P(`M540 700 L${540+cos(i*.5236)*1700} ${700+sin(i*.5236)*1700}`,null,28);X.strokeStyle='#f7fbf4';X.lineWidth=14;X.stroke(LP)}for(const r of[260,560,900]){X.beginPath();X.arc(540,700,r,0,7);X.lineWidth=26;X.strokeStyle=K;X.stroke();X.lineWidth=13;X.strokeStyle='#f7fbf4';X.stroke()}for(const[x,y,s,r]of[[60,1500,2,.7],[1020,1400,2,-.7],[100,300,1.6,2],[1000,260,1.6,-2]])leaf(x,y,s,r,'#6fb552')}
+ else{bars();if(v==0){for(const[x,h]of[[170,330],[930,420]]){stalk(x,30);leaf(x-20,900,1,-1.2,'#7fc25e');leaf(x+20,1080,1,1.2,'#6fb552');leaf(x,520,1.1,-.8,'#6fb552');P(`M${x-170} 1200 L${x+170} 1200 L${x+130} 1490 L${x-130} 1490Z`,'#d8794a',13);rr(x-190,1140,380,74,16,'#e58c5a',12)}tom(330,650,.9,.1);tom(780,770,1.0,-.1);tom(110,380,.75,.1);P('M330 540 Q300 480 200 470 M780 640 Q800 560 910 560',null,16)}
+  if(v==1){for(const[x,w]of[[110,80],[470,54],[930,96]])stalk(x,w);for(const[x,y,s,r]of[[200,600,1.5,1],[820,420,1.7,-1],[420,950,1.3,-1.2],[560,300,1.2,1.1],[1000,1100,1.5,-1.1],[60,1200,1.4,1]])leaf(x,y,s,r,(x%3)?'#6fb552':'#7fc25e');tom(690,900,1.25,.1);tom(260,330,.9,-.1)}
+  if(v==2){for(const[x,w]of[[-20,70],[1090,80]])stalk(x,w);leaf(80,700,1.6,.9,'#6fb552');leaf(1010,620,1.6,-.9,'#7fc25e');P('M-60 1330 Q200 1230 460 1310 Q760 1240 1140 1320 L1140 1500 L-60 1500Z','#8fc46a',11)}
+  P('M-60 1480 L1140 1480 L1140 1990 L-60 1990Z',v==2?'#6fae55':'#8a5f42',13);if(v==2){for(let i=0;i<12;i++){const x=40+i*94+30*rnd(i),y=1530+((i*97)%360);P(`M${x} ${y+30} L${x} ${y}`,null,9);for(let k=0;k<6;k++)el(x+cos(k*1.047)*14,y+sin(k*1.047)*14,9,9,'#fff',4);el(x,y,9,9,'#ffc94a',4)}}else for(let i=0;i<16;i++)el(rnd(i)*1100,1520+rnd(i+30)*420,16+20*rnd(i+5),10+10*rnd(i+8),i%3?'#6f4a34':'#a87a58',5)}
+ if(dark){X.fillStyle=`rgba(10,24,24,${dark})`;X.fillRect(-90,-90,1300,2200)}};
+
+//@ mantis
+// Garden Mantis, floor 35. Faces left; feet at 0,0; about 640 high. o.u 0 folded to 1 struck, o.br breath 0-1, o.ft 0-1 front foot lifted, o.eye 0-1 open, o.c 0 green 1 pink 2 yellow, o.dz dizzy
+const mantis=(t,o={})=>{const{u=0,br=0,ft=0,eye=1,c=0,dz=0}=o,[A1,A2]=[['#8fce5a','#5f9e3c'],['#ff9fc0','#d8668f'],['#f0c95a','#c2952e']][c],sw=8*sin(t*1.6+c*2);X.save();X.rotate(.012*sin(t*1.6+c*2));
+ for(const[a,b,e,g]of[[90,190,-330,300],[60,40,-300,90]]){limb([a,-230],[b,e],[g,20],20,A2)}
+ P(`M60 -270 Q190 ${-330-10*br} 340 ${-250+sw} Q470 -180 500 ${-70+sw} Q360 -90 230 -130 Q110 -160 50 -190Z`,A1,11);P(`M130 -280 Q250 -230 460 ${-100+sw}`,null,6);P(`M200 ${-296} Q210 -210 190 -150 M290 -276 Q300 -190 280 -120`,null,5);
+ limb([20,-230],[-70,-320],[-60-70*ft,20-90*ft],20,A2);limb([70,-230],[150,-300],[190,20],20,A2);
+ P(`M${-10-12*br} -210 Q${-90-34*br} -340 -76 -500 L-14 -500 Q30 -380 96 -240 Q60 -180 ${-10-12*br} -210Z`,A1,11);
+ const arm=(dx,k)=>{const E=[mix(-150,-270,u)+dx,mix(-330,-470,u)],a=mix(-1.45,-2.95,u)+k*.12;limb([-50+dx*.4,-440],[-100+dx,mix(-360,-470,u)],E,30,A2);at(E[0],E[1],1,()=>{P('M-10 26 Q90 34 200 6 Q290 -20 330 -76 Q240 -44 150 -42 Q60 -40 -10 -26Z','#eef4e2',10);for(let i=0;i<6;i++)P(`M${40+i*40} ${-34-i*1.5} l14 -20 l14 18`,null,6);el(0,0,24,24,A2,8)},a)};arm(46,1);
+ X.save();X.translate(-46,-520);X.rotate(.10*sin(t*1.1+c)+(dz?.2*sin(t*7):0));P('M-20 -60 Q-60 -150 -140 -170 M24 -60 Q30 -160 -20 -210',null,8);P('M-92 -56 Q0 -112 92 -56 Q74 26 6 74 Q-10 80 -22 68 Q-84 20 -92 -56Z',A1,11);for(const q of[-1,1]){el(q*66,-46,38,48,'#fff6c9',9,q*.25);if(dz)P(`M${q*66-16} -62 l32 32 M${q*66+16} -62 l-32 32`,null,8);else if(eye<.3)P(`M${q*66-30} -44 q30 14 60 0`,null,9);else el(q*66-8,-42,9,13*eye,K,0)}P('M-16 44 q12 12 26 0',null,7);X.restore();arm(-26,0);X.restore()};
+
+//@ tell
+// Read the Swing: a pulsing gold ring round the thing that gives the blow away. k 0-1
+const tell=(x,y,r,t,k=1)=>{if(k<=0)return;const p=1+.08*sin(t*12);X.globalAlpha=cl(k);for(const[w,c]of[[26,K],[13,'#ffe07a']]){X.beginPath();X.arc(x,y,r*p*mix(1.8,1,cl(k)),0,7);X.lineWidth=w;X.strokeStyle=c;X.stroke()}X.globalAlpha=1};
+
+//@ gswing
+// Read the Swing: where the blow is GOING to go, before it goes (dashed gold line). d = path, k 0-1
+const gswing=(d,t,k=1)=>{if(k<=0)return;X.save();X.globalAlpha=cl(k);X.setLineDash([46,34]);X.lineDashOffset=-t*260;P(d,null,34);X.strokeStyle='#ffe07a';X.lineWidth=18;X.stroke(LP);X.setLineDash([]);X.restore()};
+
+//@ wcan
+// the giant watering can (floor 35)
+const wcan=()=>{P('M-150 -40 L-330 -260 L-374 -230 L-190 60Z','#4f8fc4',12);P('M-316 -300 L-420 -210 L-396 -186 L-292 -262Z','#6fb0dc',11);P('M120 -240 Q330 -300 300 -80 Q280 60 150 60',null,56);X.strokeStyle='#4f8fc4';X.lineWidth=32;X.stroke(LP);P('M-170 -260 L170 -260 L190 160 L-190 160Z','#6fb0dc',13);P('M-176 -150 L176 -150 M-184 60 L184 60',null,8);el(0,-262,172,34,'#2f5f8a',11)};
+
+//@ rks
+// Rook with his swords OUT. ra / la = sword angles, o.ar o.al hands (use null angle for an empty hand)
+const rks=(x,y,s,o={},r=0)=>at(x,y,s,()=>{const ar=o.ar||[120,-190,150,-170],al=o.al||[-120,-190,-150,-170];if(o.la!=null)at(al[2],al[3]+6,.95,redsword,o.la);if(o.ra!=null)at(ar[2],ar[3]+6,.95,redsword,o.ra);rook({swords:0,...o,ar,al})},r);

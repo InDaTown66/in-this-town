@@ -1,0 +1,42 @@
+h1|T|0.4|I'm on ninety-nine. I need one more. And the whole funfair is watching.
+h2|H|0.7|Ladies and gentlemen! Number one hundred!
+s1|T|0.4|But let's go back a bit. The sign said, a prize every time. And floor thirty-six is a funfair.
+b1|H|0.4|Everybody wins! Every single time!
+s2|T|0.5|It was Bellows, from the Arena. He does weekends.
+s3|T|0.4|So Mab had a go, and she won a balloon. And Latch won a bun. And Rook won a bear.
+r1|R|0.6|I did not want a bear.
+s4|T|0.5|And then I had a go. You have to hook a duck. And every duck's got a prize on the bottom.
+s5|T|1.0|Mine said, sorry.
+b2|H|0.5|That has never happened before!
+s6|T|0.6|I said, it's fine. I'm on ninety-six. I've only got four to go.
+e1|T|0.6|And then the merry-go-round stopped. And the horses got off.
+n1|N|0.5|Painted horses. Power, four hundred thousand each.
+e2|T|0.6|They've been going round for a hundred years, with people sitting on them. And they'd had enough.
+f1|T|0.5|But I can read a swing now. And they've all got a pole. When the pole goes up, it's going to kick. When it goes down, it's going to bite.
+f2|T|1.5|So the first one kicked. But it didn't kick me. It kicked the big bell.
+n2|N|0.4|Ninety-seven.
+f3|T|1.3|The second one chased me down the slide. And horses don't do corners.
+n3|N|0.4|Ninety-eight.
+f4|T|1.5|The third one tried to bite me. So I gave it a tap, and it bit the bumper cars. And they're electric.
+n4|N|0.6|Ninety-nine.
+g1|T|0.5|And everything stopped. Even the ghosts came out of the ghost train to have a look.
+g2|T|0.7|It was the big one. The gold one. And the pole went up. And I waited.
+g3|T|2.6|And the pole came down. And I tapped it, just once, into the fireworks.
+n5|N|2.4|One hundred.
+p1|T|1.6|And we waited.
+b3|H|1.2|Any second now.
+p2|T|0.5|I looked under the horse. I looked in the bin. I looked in Latch.
+c1|C|0.6|It's just buns.
+p3|T|0.4|I said, Nib, count it again.
+n6|N|0.6|I have. Nine times.
+p4|T|0.4|I said, did he take it? Was it a hand?
+n7|N|0.7|I watched the floor. Nothing ever touched it.
+p5|T|0.5|It's always a hundred. Mister Tender takes nine, and I get one. It's a rubbish deal. But it's my deal.
+q1|T|1.1|And there was one left. It wasn't even a horse. It was an ostrich. And I didn't even look. I just held out my spoon.
+n8|N|0.8|One hundred and one.
+q2|T|0.6|I've never heard him say that before.
+m1|M|0.5|Maybe it's just late.
+q3|T|0.4|And Rook gave me his bear.
+r2|R|0.8|He is good at listening.
+z1|T|0.7|So I asked the bear. What if it was never the rule? What if I was just lucky? And what if it's run out?
+n9|N|3.6|No drop.

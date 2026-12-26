@@ -1,0 +1,47 @@
+h1|T|0.4|The best fighter in the whole Stack is losing to me. On purpose. And he's really bad at it.
+h2|R|0.9|Ow.
+s1|T|0.5|So, he'd asked me who did this. And I told him. All of it.
+s2|T|0.5|And Rook didn't say anything. He just stood up, and he got out both of his swords.
+r1|R|0.4|Where is he?
+s3|T|0.6|And I said, you can't. He's got four arms. And he's got all of my stuff.
+s4|T|0.7|And then I said something I've never said to anybody. I said, teach me.
+r2|R|0.7|Breakfast first.
+a1|T|0.4|Floor thirty-five is a greenhouse. The tomatoes are as big as houses.
+a2|T|0.8|And I thought, this is nice. And then Rook's sandwich fell into four little triangles.
+r3|R|0.6|That was my breakfast.
+n1|N|0.5|Mantis. Power, three hundred and fifty thousand.
+b1|T|0.5|Now, I can tap a hammer out of the way, because I can see a hammer coming. I couldn't see this at all.
+b2|T|1.2|It didn't move. It just looked at us. And then the watering can fell in half.
+b3|T|0.5|And that's how we got away. We got washed away.
+r4|R|0.4|You look at the blade.
+b4|T|0.5|I said, of course I look at the blade. That's the bit that hurts.
+r5|R|0.6|Look at me instead. I will lose. Watch how.
+t1|T|0.6|So I tapped him on the knee, with my spoon.
+r6|R|0.9|Ow. You got me.
+t2|T|0.5|And he lay down. Really carefully. And he folded his hands.
+m1|M|0.3|Is he all right?
+n2|N|0.6|He's acting.
+t3|T|0.5|He lost to me twenty times. He lost to a daisy. He lost to Latch, and Latch was asleep.
+c1|C|0.6|I won?
+t4|T|0.5|And then he did one, and I said, hang on. You fell over before I hit you.
+r7|R|0.6|How did you know I would fall?
+t5|T|0.4|Because your shoulder went down. It always goes down first.
+r8|R|0.8|Yes.
+t6|T|0.5|And I got it. He wasn't teaching me how to win. He was teaching me how to watch.
+t7|T|0.6|Everybody tells you what they're going to do, just before they do it. A shoulder. A foot. A little breath in.
+n3|N|0.5|That's a new skill. Read the Swing.
+t8|T|2.4|And then Rook stopped losing. And he still didn't hit me.
+r9|R|0.4|Good. Now them.
+f1|T|0.5|There were three of them now.
+f2|T|1.1|So I didn't look at the blades. I looked at them. And the first one breathed in.
+f3|T|0.9|So I moved. And it hit its friend.
+f4|T|1.1|Then it lifted one foot. So I gave it a tap. And it hit the flowerpot.
+f5|T|1.6|And the last one was really good. It didn't do anything at all. It just blinked.
+f6|T|1.3|So I ducked. And it cut down a tomato.
+n4|N|0.5|Ninety-six. No drop.
+r10|R|0.4|You did not hit anything.
+x1|T|0.6|I said, no. I just knew where not to be.
+x2|T|0.6|And I said, but Mister Tender's got four arms.
+r11|R|0.9|Then he has four shoulders.
+z1|T|0.5|And then we heard music, coming up the stairs. And there was a big sign. It said, a prize every time.
+n5|N|3.4|Oh no.

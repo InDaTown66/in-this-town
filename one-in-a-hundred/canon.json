@@ -158,7 +158,11 @@
   "Norman's alarm clock": "alrm() in kit/more.js. Red, two gold bells.",
   "Latch's sock": "sockp() in kit/more.js (pink; other colours for the others).",
   "Floor 34": "statn() in kit/more.js: an underground station. v 0 the platform (people stand at y 1480), 1 inside the tunnel (lit 0-1), 2 a bridge over nothing (track height trkY(x,ramp)).",
-  "The Late Train": "trnf() from the front, teng() the engine and tcar() a carriage from the side, trnp() the whole train on any path, in kit/more.js. Dark red engine with a face, yellow eyes and teeth. gl:1 = full of lightning (gold). Power 500,000. Floor 34."
+  "The Late Train": "trnf() from the front, teng() the engine and tcar() a carriage from the side, trnp() the whole train on any path, in kit/more.js. Dark red engine with a face, yellow eyes and teeth. gl:1 = full of lightning (gold). Power 500,000. Floor 34.",
+  "Floor 35": "ghouse() in kit/more.js: a giant's greenhouse. v 0 the whole greenhouse, 1 in among the stalks, 2 a mossy clearing with daisies (people stand at y 1480 to 1500), 3 looking up. tom() is a tomato as big as a house, wcan() the giant watering can.",
+  "Garden Mantis": "mantis() in kit/more.js. Long arms like garden shears. c 0 green, 1 pink, 2 yellow. u = how far the blade has gone (0 folded, 1 struck), br breath in, ft front foot lifted, eye blink. Floor 35, power 350,000 each. They strike faster than anybody can see.",
+  "Rook with his swords out": "rks() in kit/more.js (rook() with swords:0 and a red sword in each hand).",
+  "Read the Swing": "tell() in kit/more.js: a pulsing gold ring round the thing that gives a blow away. gswing(): a dashed gold line where the blow is going to go."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -289,6 +293,12 @@
    "power": 0,
    "does": "One little tap on the SIDE of a blow, just as it goes past, so that it misses. Levi cannot stop a big hit, but he can show it where to go. Limits: he needs something in his hand (the spoon is enough); he has to see it coming and tap at exactly the right moment; one tap for one blow; it only moves the blow to the side, so it does no damage by itself. If there is something else standing where he sends the blow, that gets hit instead. It is not loot, it is what his hands have learned in thirty-one floors, so Mr Tender can never take it: 'It never dropped.' It does not work on a train (episode 34): the tap was fine, but there is nowhere to send something that big in a tunnel.",
    "beats": "two Strikers, power 300,000 each: he sent both of their last hammers into each other's heads"
+  },
+  "Read the Swing": {
+   "from": 35,
+   "power": 0,
+   "does": "Everybody tells you what they are going to do just before they do it: a shoulder goes down, a foot lifts, they breathe in, they blink. Levi looks at the person and not at the blade, and then he knows where the blow is going before it starts. Limits: he has to watch them properly first, because everybody has a different tell; it only tells him where the blow will go, so he still has to move, duck or tap it (Parry) himself; it does no damage; it needs something alive, or something that moves like it is alive, so it does not work on traps or things that just fall. Rook taught him by losing to him on purpose, very badly. Nobody can take it.",
+   "beats": "three Garden Mantises, power 350,000 each: one hit its friend, one hit a flowerpot that fell on it, one cut down a tomato that fell on it"
   }
  },
  "facts": [
@@ -438,7 +448,13 @@
   "Mr Tender never took the anchor or the ladle because he never looked inside Latch: 'He never looked in me. Nobody ever does.' Levi: 'You're the best chest in the whole world.'",
   "Levi dropped the anchor on the track, not on the train. The train took off, and in mid-air he hit it with the ladle's last lightning. One boss, 50 kills, 93, no drop. Power is 3 again.",
   "Rook is back. He had only gone to find breakfast and did not know about Mr Tender. He looked at Levi's spoon and coat and put his sandwich down on a bench. He never puts his sandwich down.",
-  "Episode 34 ends with Rook: 'Levi. Who did this?' Episode 35 starts right there."
+  "Episode 34 ends with Rook: 'Levi. Who did this?' Episode 35 starts right there.",
+  "Episode 35: Levi told Rook everything about Mr Tender. Rook stood up, took out both swords and said 'Where is he?' Levi said 'You can't' and then said something he had never said to anybody: 'Teach me.'",
+  "A mantis cut Rook's sandwich into four little triangles. 'That was my breakfast.' (He had put it down at the end of episode 34 and then picked it up again: 'Breakfast first.')",
+  "Rook lost to Levi on purpose twenty times, then to a daisy, then to Latch, who was asleep. He is a terrible actor: 'Ow. You got me.' Levi saw that Rook's shoulder goes down before he falls. 'He wasn't teaching me how to win. He was teaching me how to watch.'",
+  "Then Rook stopped losing and still could not hit Levi. 3 kills, 96, no drop. Rook: 'You did not hit anything.' Levi: 'No. I just knew where not to be.'",
+  "Levi said Mr Tender has four arms. Rook: 'Then he has four shoulders.' (Remember this for episodes 57 to 59.)",
+  "Episode 35 ends with music coming up the stairs and a big sign: A PRIZE EVERY TIME. Nib: 'Oh no.' Episode 36 starts right there. Rook is with them."
  ],
  "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Episode 27: 1 kill (100, Second Shadow drops, counter 0, power 100,000). Episode 28: 8 small ones and a boss (58). Plan: the boss in episode 29 counts 50, passes 100 and drops the Moonsplitter (Legendary weapon, replaces the Anchor's 14,000). For power to end on exactly 350,000 with Lightning Step still working, the Moonsplitter must be power 264,000. Episode 29: the grub (50) made 108, the Moonsplitter dropped, counter 8, power 350,000. Episode 30: 20 kills (28), no drop, all gear taken, power 3. Episode 31: a slime, no more than a few kills; the counter keeps going from 28 and must be past 100 with no drop in episode 36, 199 in 37 and about 250 in 39. Episode 31: 1 kill (29). Episode 32: 2 kills (31). Episode 33: 12 kills (43). Episode 34: 50 (93), no drop. Episode 35: a few kills at most (it must stay under 100). Episode 36: passes 100 and ends on 101 with NO drop. The rule book check will ask for drop_exception there: Mr Tender is still stealing (do not wrap the counter to 0; the bar may show more than 100).",
  "log": [
@@ -1071,6 +1087,20 @@
    "counter_end": 93,
    "kills": [
     50
+   ],
+   "drops": [],
+   "gear_on": []
+  },
+  {
+   "ep": 35,
+   "power_start": 3,
+   "power_end": 3,
+   "counter_start": 93,
+   "counter_end": 96,
+   "kills": [
+    1,
+    1,
+    1
    ],
    "drops": [],
    "gear_on": []
