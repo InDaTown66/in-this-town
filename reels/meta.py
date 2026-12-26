@@ -81,7 +81,7 @@ M={
 'myth41':("The god who won five days off the Moon",4.2,"Your year is five days too long. Blame the Moon. 🌙🎲\n\nThis is Thoth, the Moon and the sky goddess Nut, from ancient Egypt, as told by the Greek writer Plutarch.","#mythology #egyptianmythology #thoth"),
 'hist41':("The army that came home with an extra man",5.3,"Eighty men went to war. Eighty one came back. 🎖️🏔️\n\nThis is Liechtenstein's army, 1866. Nobody is quite sure who the extra man was.","#history #strangehistory #liechtenstein"),
 'myth42':("Something ate six of our moons",4,"There used to be seven moons. Keep a saucepan ready. 🌕🐉\n\nThis is Bakunawa, the moon eater, a story from the Visayas in the Philippines.","#mythology #philippinemythology #bakunawa"),
-'hist42':("They blew up a whale with dynamite",4,"The plan was half a ton of dynamite. The plan was bad. 🐋💥\n\nThis is the exploding whale of Florence, Oregon, November 1970.","#history #strangehistory #oregon"),
+'hist42':("They blew up a whale with dynamite",5.9,"The plan was half a ton of dynamite. The plan was bad. 🐋💥\n\nThis is the exploding whale of Florence, Oregon, November 1970.","#history #strangehistory #oregon"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
