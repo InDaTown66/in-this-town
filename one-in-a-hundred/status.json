@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 38,
-  "power": 100000,
-  "weapon": "Mum's wooden spoon, the Parry and Read the Swing. Gear: Merry-go-round Boots (99,997). The ladle (power 0) is in his coat",
-  "kills_since_drop": 209,
-  "next_floor": 39
+  "after_episode": 39,
+  "power": 108000,
+  "weapon": "the Hundredth Blade (Mythic letter opener, 8,000 + 8,000 for every kill), the Parry and Read the Swing. Gear: Merry-go-round Boots (99,997). The spoon and the ladle are in his coat",
+  "kills_since_drop": 0,
+  "next_floor": 40
  },
  "episodes": [
   {
@@ -545,10 +545,22 @@
     "tiktok": null,
     "youtube": null
    }
+  },
+  {
+   "n": 39,
+   "file": "ep39.mp4",
+   "approved": false,
+   "title": "He waited 250 monsters for THIS",
+   "cover_ms": 900,
+   "instagram_caption": "250 monsters. 250 times nothing. And then the whole floor goes silent. 🎻🤫\n\nOne in a Hundred – Episode 39 of 60\nIt goes ting.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
  "making": {
-  "39": "started 2026-12-26 22:55",
   "40": "started 2026-12-26 22:55"
  }
 }
