@@ -788,7 +788,7 @@ const bear_=(o={})=>{const c='#ff9fc0',d='#ffd0de';for(const q of[-1,1]){el(q*13
 
 //@ hduck
 // a hook-a-duck duck. o.under = turned over to show its bottom with o.s written on it
-const hduck=(o={})=>{if(o.under){el(0,0,150,120,'#ffd65a',12);el(0,0,112,84,'#fff6df',9);tx(o.s||'',0,4,(o.s||'').length>5?52:66,K);return}P('M-110 -10 Q-120 -80 -50 -70 Q-20 -70 0 -90 Q-14 -160 50 -164 Q112 -160 104 -96 Q100 -70 84 -56 Q110 10 40 30 L-60 30 Q-104 24 -110 -10Z','#ffd65a',10);P('M98 -116 L152 -104 L98 -86Z','#ff9a3a',8);el(62,-120,9,11,K,0);P('M-64 -26 q40 34 84 -6',null,7);P('M40 -166 q4 -36 24 -40 q20 14 -2 28',null,8)};
+const hduck=(o={})=>{if(o.under){el(0,0,150,120,'#ffd65a',12);el(0,0,112,84,'#fff6df',9);tx(o.s||'',0,4,(o.s||'').length>4?52:66,K);return}P('M-110 -10 Q-120 -80 -50 -70 Q-20 -70 0 -90 Q-14 -160 50 -164 Q112 -160 104 -96 Q100 -70 84 -56 Q110 10 40 30 L-60 30 Q-104 24 -110 -10Z','#ffd65a',10);P('M98 -116 L152 -104 L98 -86Z','#ff9a3a',8);el(62,-120,9,11,K,0);P('M-64 -26 q40 34 84 -6',null,7);P('M40 -166 q4 -36 24 -40 q20 14 -2 28',null,8)};
 
 //@ stt
 // the test-your-strength tower. Base at 0,0. k 0-1 how high the puck is, o.nobell the bell has come off

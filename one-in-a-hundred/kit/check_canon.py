@@ -14,7 +14,7 @@ if n>1:
 k=e['counter_start'];d=0
 for x in e['kills']:
     k+=x
-    if k>=100:k-=100;d+=1
+    if k>=100 and not e.get('drop_exception'):k-=100;d+=1 # with a drop_exception the counter goes on past 100 (episodes 36 to 38, planned)
 if k!=e['counter_end']:bad.append(f"kills add up to counter {k}, not {e['counter_end']}")
 if d!=len(e['drops']) and not e.get('drop_exception'):bad.append(f"{d} drops earned but {len(e['drops'])} listed (if the story breaks the rule on purpose, add drop_exception with the reason)")
 for g in e['gear_on']+e['drops']:

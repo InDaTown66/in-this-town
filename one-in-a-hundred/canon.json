@@ -162,7 +162,12 @@
   "Floor 35": "ghouse() in kit/more.js: a giant's greenhouse. v 0 the whole greenhouse, 1 in among the stalks, 2 a mossy clearing with daisies (people stand at y 1480 to 1500), 3 looking up. tom() is a tomato as big as a house, wcan() the giant watering can.",
   "Garden Mantis": "mantis() in kit/more.js. Long arms like garden shears. c 0 green, 1 pink, 2 yellow. u = how far the blade has gone (0 folded, 1 struck), br breath in, ft front foot lifted, eye blink. Floor 35, power 350,000 each. They strike faster than anybody can see.",
   "Rook with his swords out": "rks() in kit/more.js (rook() with swords:0 and a red sword in each hand).",
-  "Read the Swing": "tell() in kit/more.js: a pulsing gold ring round the thing that gives a blow away. gswing(): a dashed gold line where the blow is going to go."
+  "Read the Swing": "tell() in kit/more.js: a pulsing gold ring round the thing that gives a blow away. gswing(): a dashed gold line where the blow is going to go.",
+  "Floor 36": "fair() in kit/more.js: a funfair at night (v 0 with the big wheel, 1 tents only, 2 open sky; on 0-1 the lights). Also merry() the merry-go-round, helt() the slide, stt() the test-your-strength tower, bcar() a bumper car, ghst() the ghosts, hduck() a hook-a-duck duck, fwk() a firework.",
+  "Painted Horses": "phorse() in kit/more.js. Merry-go-round horses with a gold pole through them: k 0 white, 1 blue, 2 pink, 3 black, 4 the big gold one. Pole up = it is going to kick, pole down = it is going to bite. Floor 36, power 400,000 each.",
+  "The ostrich": "ostr() in kit/more.js. The last one on the merry-go-round, floor 36.",
+  "Rook's bear": "bear_() in kit/more.js. An enormous pink bear with a purple bow that Rook won on floor 36 and gave to Levi.",
+  "The hidden pocket": "hidpock() in kit/more.js: a tiny zip in the air. Seen for one second in episode 36, after kill 100: something gold falls out of the fireworks and goes into it. Nobody in the story notices. It is how the Bank's collector takes the drops (for episode 38)."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -454,9 +459,15 @@
   "Rook lost to Levi on purpose twenty times, then to a daisy, then to Latch, who was asleep. He is a terrible actor: 'Ow. You got me.' Levi saw that Rook's shoulder goes down before he falls. 'He wasn't teaching me how to win. He was teaching me how to watch.'",
   "Then Rook stopped losing and still could not hit Levi. 3 kills, 96, no drop. Rook: 'You did not hit anything.' Levi: 'No. I just knew where not to be.'",
   "Levi said Mr Tender has four arms. Rook: 'Then he has four shoulders.' (Remember this for episodes 57 to 59.)",
-  "Episode 35 ends with music coming up the stairs and a big sign: A PRIZE EVERY TIME. Nib: 'Oh no.' Episode 36 starts right there. Rook is with them."
+  "Episode 35 ends with music coming up the stairs and a big sign: A PRIZE EVERY TIME. Nib: 'Oh no.' Episode 36 starts right there. Rook is with them.",
+  "Episode 36: floor 36 is a funfair where everybody wins a prize every time. Bellows from the Arena runs it at weekends. Mab won a balloon, Latch won a bun, Rook won an enormous bear ('I did not want a bear'). Levi hooked a duck and it said SORRY: the first time in a hundred years that anybody has not won.",
+  "Levi used Read the Swing on the painted horses: he watched their poles. One kicked the big bell and it fell on it, one could not turn the corner on the slide, one bit an electric bumper car, and the gold one went into the fireworks: number 100.",
+  "Nothing dropped at 100. Levi looked under the horse, in the bin and in Latch. Nib counted it nine times and was watching the floor: 'Nothing ever touched it.' (True: it never reached the floor. See the hidden pocket.)",
+  "Levi about the numbers: 'Mister Tender takes nine, and I get one. It's a rubbish deal. But it's my deal.'",
+  "The last one was an ostrich. Levi did not even look, he just held out his spoon. 5 kills in the episode, counter 101, no drop, power 3. Nib had never said 'one hundred and one' before.",
+  "Rook gave Levi the bear: 'He is good at listening.' Levi asked it: 'What if it was never the rule? What if I was just lucky? And what if it's run out?' Episode 36 ends with Nib in the dark: 'No drop.' Episode 37 starts from there. Rook is with them."
  ],
- "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Episode 27: 1 kill (100, Second Shadow drops, counter 0, power 100,000). Episode 28: 8 small ones and a boss (58). Plan: the boss in episode 29 counts 50, passes 100 and drops the Moonsplitter (Legendary weapon, replaces the Anchor's 14,000). For power to end on exactly 350,000 with Lightning Step still working, the Moonsplitter must be power 264,000. Episode 29: the grub (50) made 108, the Moonsplitter dropped, counter 8, power 350,000. Episode 30: 20 kills (28), no drop, all gear taken, power 3. Episode 31: a slime, no more than a few kills; the counter keeps going from 28 and must be past 100 with no drop in episode 36, 199 in 37 and about 250 in 39. Episode 31: 1 kill (29). Episode 32: 2 kills (31). Episode 33: 12 kills (43). Episode 34: 50 (93), no drop. Episode 35: a few kills at most (it must stay under 100). Episode 36: passes 100 and ends on 101 with NO drop. The rule book check will ask for drop_exception there: Mr Tender is still stealing (do not wrap the counter to 0; the bar may show more than 100).",
+ "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Episode 27: 1 kill (100, Second Shadow drops, counter 0, power 100,000). Episode 28: 8 small ones and a boss (58). Plan: the boss in episode 29 counts 50, passes 100 and drops the Moonsplitter (Legendary weapon, replaces the Anchor's 14,000). For power to end on exactly 350,000 with Lightning Step still working, the Moonsplitter must be power 264,000. Episode 29: the grub (50) made 108, the Moonsplitter dropped, counter 8, power 350,000. Episode 30: 20 kills (28), no drop, all gear taken, power 3. Episode 31: a slime, no more than a few kills; the counter keeps going from 28 and must be past 100 with no drop in episode 36, 199 in 37 and about 250 in 39. Episode 31: 1 kill (29). Episode 32: 2 kills (31). Episode 33: 12 kills (43). Episode 34: 50 (93), no drop. Episode 35: a few kills at most (it must stay under 100). Episode 36: passes 100 and ends on 101 with NO drop. The rule book check will ask for drop_exception there: Mr Tender is still stealing (do not wrap the counter to 0; the bar may show more than 100). Episode 35: 3 kills (96). Episode 36: 5 kills (101), no drop, drop_exception used: from here the counter does not wrap until the next real drop (episode 39). Episode 37 should end on 199.",
  "log": [
   {
    "ep": 1,
@@ -1104,6 +1115,23 @@
    ],
    "drops": [],
    "gear_on": []
+  },
+  {
+   "ep": 36,
+   "power_start": 3,
+   "power_end": 3,
+   "counter_start": 96,
+   "counter_end": 101,
+   "kills": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "drops": [],
+   "gear_on": [],
+   "drop_exception": "The plan for episode 36: the counter passes 100 and nothing drops, because the Bank is still stealing the drops (hidden pocket). The counter keeps counting past 100 until the next real drop."
   }
  ]
 }
