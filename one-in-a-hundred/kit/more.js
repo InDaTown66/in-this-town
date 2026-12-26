@@ -757,3 +757,63 @@ const wcan=()=>{P('M-150 -40 L-330 -260 L-374 -230 L-190 60Z','#4f8fc4',12);P('M
 //@ rks
 // Rook with his swords OUT. ra / la = sword angles, o.ar o.al hands (use null angle for an empty hand)
 const rks=(x,y,s,o={},r=0)=>at(x,y,s,()=>{const ar=o.ar||[120,-190,150,-170],al=o.al||[-120,-190,-150,-170];if(o.la!=null)at(al[2],al[3]+6,.95,redsword,o.la);if(o.ra!=null)at(ar[2],ar[3]+6,.95,redsword,o.ra);rook({swords:0,...o,ar,al})},r);
+
+//@ fair
+// floor 36, a funfair at night. People stand at y 1480. o.on 0-1 the lights, o.v 0 big wheel and tents, 1 plain (tents only), 2 open sky (for fireworks)
+const FP=['#ff6f91','#ffc94a','#7be0b4','#8fb8ff'];
+const fair=(t,o={})=>{const{on=1,v=0}=o,lt=(x,y,r,i)=>el(x,y,r,r,on>.5&&(i+Math.floor(t*4))%3?FP[i%4]:'#4a3f66',5);flat('#14123a','#3a2a6a','#a8507a');for(let i=0;i<22;i++)el(rnd(i)*1080,60+rnd(i+40)*700,4,4,'rgba(255,255,255,.7)',0);
+ const tent=(x,y,s,a,b)=>at(x,y,s,()=>{P('M-200 0 L-180 -230 L180 -230 L200 0Z',a,11);for(let i=0;i<3;i++)P(`M${-120+i*110} 0 L${-108+i*98} -230 L${-56+i*98} -230 L${-62+i*110} 0Z`,b,0);P('M-200 0 L-180 -230 L180 -230 L200 0Z',null,11);P('M-226 -220 Q-60 -290 0 -430 Q60 -290 226 -220Z',a,11);P('M-60 -262 Q-20 -320 0 -430 Q20 -320 60 -262Z',b,7);P('M0 -430 L0 -500 L70 -474 L4 -452',FP[1],8);for(let i=0;i<8;i++)el(-196+i*56,-214,12,12,on>.5&&(i+Math.floor(t*4))%2?'#fff2a8':'#6a5a7a',5)});
+ if(v==0)at(720,760,1,()=>{P('M-10 0 L-190 740 M10 0 L190 740',null,44);X.strokeStyle='#6a5aa8';X.lineWidth=26;X.stroke(LP);for(const r of[400,330]){X.beginPath();X.arc(0,0,r,0,7);X.lineWidth=26;X.strokeStyle=K;X.stroke();X.lineWidth=12;X.strokeStyle='#ff8ab0';X.stroke()}for(let i=0;i<10;i++){const a=t*.22*(on>.5?1:0)+i*TAU/10;P(`M0 0 L${cos(a)*400} ${sin(a)*400}`,null,13);lt(cos(a+.3)*400,sin(a+.3)*400,15,i);at(cos(a)*400,sin(a)*400,1,()=>{P('M-48 10 L48 10 L36 74 L-36 74Z',FP[i%4],10);P('M-46 10 Q0 -40 46 10',null,8)})}el(0,0,44,44,'#ffc94a',11)});
+ if(v<2){tent(130,1490,1.15,'#e0506a','#fbeccb');tent(960,1490,1.0,'#4f8fc4','#fbeccb');P('M-60 560 Q240 760 540 600 Q840 760 1140 560',null,9);for(let i=0;i<13;i++){const x=-30+i*95,u=((x+60)%600)/600;lt(x,575+170*Math.sin(u*PI)*.62,17,i)}}
+ P('M-60 1480 L1140 1480 L1140 1990 L-60 1990Z','#4a7a5a',13);for(let i=0;i<14;i++)P(`M${rnd(i)*1080} ${1540+rnd(i+20)*380} l12 -26 l10 26`,null,7);if(on<.5){X.fillStyle=`rgba(8,6,26,${.5*(1-on)})`;X.fillRect(-90,-90,1300,2200)}};
+
+//@ phorse
+// Painted Horse from the merry-go-round, floor 36. Faces left, hooves at 0,0, about 520 tall without the pole. o.pole -1 down to 1 up (up = it will kick, down = it will bite), o.kick 0-1, o.bite 0-1, o.r gallop, o.k colour 0 white 1 blue 2 pink 3 black 4 gold (the big one), o.dz
+const phorse=(t,o={})=>{const{pole=0,kick=0,bite=0,r=null,k=0,dz=0}=o,[c,m,s]=[['#fff6ea','#e0506a','#4f8fc4'],['#8fc4f0','#fff6ea','#e0506a'],['#ffb0cc','#7a4fae','#ffc94a'],['#3a3350','#ff8a4a','#7be0b4'],['#ffc94a','#fff6ea','#c93f4b']][k],py=-90*pole,tw=(y0,y1)=>{rr(6,y0,30,y1-y0,8,'#ffd65a',8);X.save();X.beginPath();X.rect(10,y0+4,22,y1-y0-8);X.clip();for(let y=y0-40;y<y1;y+=44)P(`M0 ${y+30} L44 ${y}`,null,0),X.strokeStyle='#fff6df',X.lineWidth=13,X.stroke(LP);X.restore()};
+ tw(-700+py,-270);tw(-150,-30+py);el(21,-706+py,24,24,'#ff6f91',8);X.save();X.rotate(-.30*kick+.16*bite);
+ const g=q=>r===null?0:sin(r+q),leg=(x,q,b)=>{const a=b?mix(g(q)*70,190,kick):g(q)*70,y=b?mix(0,-190,kick):0;limb([x,-160],[x+(b?40:-30)+a*.3,-90+y*.6],[x+a,-14+y-20*Math.abs(g(q+1))],30,c);at(x+a,-6+y-20*Math.abs(g(q+1)),1,()=>rr(-24,-18,48,30,8,m,8))};
+ leg(-90,0,0);leg(140,2.2,1);P(`M196 -270 Q${290+16*sin(t*3)} -330 ${300+20*sin(t*3)} -200 Q300 -120 ${336+20*sin(t*3)} -80 Q240 -90 236 -180 Q232 -230 190 -226Z`,m,10);
+ P('M-150 -262 Q-40 -316 120 -300 Q216 -290 206 -200 Q196 -126 90 -134 Q-50 -112 -136 -140 Q-196 -196 -150 -262Z',c,11);leg(-120,1.6,0);leg(112,3.8,1);
+ P('M-36 -296 Q30 -316 96 -300 L110 -190 Q30 -170 -46 -190Z',s,9);P('M-24 -300 Q-30 -346 10 -340 M70 -306 Q80 -350 110 -330',null,14);for(let i=0;i<4;i++)el(-20+i*38,-196,8,8,'#fff2b0',4);
+ X.save();X.translate(-96,-250);X.rotate(-.08*sin(t*2)+.30*bite-.1*kick);P('M-40 30 Q-70 -110 -96 -170 Q-70 -230 -20 -214 Q40 -120 70 -40Z',c,11);for(let i=0;i<5;i++)P(`M${-26+i*19} ${-208+i*36} q56 -10 52 44 q-34 -4 -44 -14Z`,m,8);P('M-40 -206 L-34 -268 L4 -214Z',c,9);
+ X.save();X.translate(-66,-176);const op=.05+.5*bite;X.save();X.rotate(-op*.75);P('M10 26 Q-60 40 -118 62 Q-138 84 -112 94 Q-40 90 20 70Z',c,9);for(let i=0;i<5;i++)rr(-108+i*20,48-i*3,17,20,3,'#fff',5);X.restore();P('M36 -44 Q-40 -60 -104 -12 Q-160 24 -146 48 Q-130 66 -96 54 L24 50Z',c,11);for(let i=0;i<6;i++)rr(-130+i*20,40-i*1,17,20,3,'#fff',5);el(-122,20,7,9,K,0);dz?P('M-40 -34 l28 28 M-12 -34 l-28 28',null,8):(el(-26,-18,20,20,'#fff',7),el(-31,-15,9,10,K,0),P('M-58 -46 L-6 -34',null,11));P('M-70 -36 Q-60 20 -76 48 M-70 -8 L20 -20',null,12);X.strokeStyle=s;X.lineWidth=6;X.stroke(LP);X.restore();X.restore();X.restore()};
+
+//@ ostr
+// the merry-go-round ostrich, floor 36. Faces left, feet at 0,0, about 620 tall. o.r run, o.dz
+const ostr=(t,o={})=>{const{r=0,dz=0}=o,b=14*Math.abs(sin(r));for(const q of[0,1]){const a=sin(r+q*PI);limb([20+q*50,-230-b],[60+q*30+a*60,-130],[10+q*50+a*110,-10-60*Math.max(0,cos(r+q*PI))],20,'#ffb06a')}rr(26,-640,26,330,8,'#ffd65a',8);el(39,-650,22,22,'#ff6f91',8);P(`M170 ${-330-b} Q290 -420 330 -330 Q300 -330 340 -280 Q290 -280 300 -230 Q220 -230 170 -270Z`,'#fff6ea',10);P(`M-120 ${-300-b} Q-80 ${-400-b} 60 ${-390-b} Q210 ${-380-b} 200 ${-280-b} Q170 ${-190-b} 20 ${-196-b} Q-120 ${-200-b} -120 ${-300-b}Z`,'#7a4fae',11);P(`M0 ${-330-b} q70 -40 130 10 q-60 70 -130 -10Z`,'#a97fe0',9);X.save();X.translate(-90,-300-b);X.rotate(.12*sin(r*2)+(dz?.5:0));limb([10,0],[-90,-90],[-60,-290],30,'#ffb0cc');el(-66,-330,56,48,'#ffb0cc',10);P('M-108 -340 Q-190 -330 -196 -306 Q-150 -296 -106 -312Z','#ffa63d',9);for(const q of[-1,1])P(`M${-56+q*14} -372 q${q*10} -30 ${q*24} -44`,null,8);dz?P('M-92 -352 l28 28 M-64 -352 l-28 28',null,8):(el(-72,-342,18,22,'#fff',7),el(-78,-340,7,8,K,0),P('M-100 -374 L-52 -362',null,9));X.restore()};
+
+//@ bear_
+// the enormous pink bear Rook wins on floor 36. Sits with its bottom at 0,0; about 520 tall
+const bear_=(o={})=>{const c='#ff9fc0',d='#ffd0de';for(const q of[-1,1]){el(q*130,-30,84,60,c,11,q*.3);el(q*150,-34,44,36,d,7);limb([q*110,-260],[q*190,-200],[q*176,-120],54,c)}el(0,-150,156,160,c,12);el(0,-130,92,100,d,8);for(const q of[-1,1]){el(q*108,-468,52,52,c,11);el(q*108,-468,26,26,d,6)}el(0,-376,150,132,c,12);el(0,-340,68,52,d,8);P('M-20 -362 Q0 -372 20 -362 Q12 -340 0 -338 Q-12 -340 -20 -362Z',K,0);P('M0 -338 L0 -322 M-22 -318 q22 16 44 0',null,7);for(const q of[-1,1]){el(q*56,-394,13,16,K,0);el(q*56+4,-400,5,5,'#fff',0)}P('M0 -250 L-70 -286 L-70 -214Z M0 -250 L70 -286 L70 -214Z','#7a4fae',9);el(0,-250,20,20,'#a97fe0',8)};
+
+//@ hduck
+// a hook-a-duck duck. o.under = turned over to show its bottom with o.s written on it
+const hduck=(o={})=>{if(o.under){el(0,0,150,120,'#ffd65a',12);el(0,0,112,84,'#fff6df',9);tx(o.s||'',0,4,(o.s||'').length>5?52:66,K);return}P('M-110 -10 Q-120 -80 -50 -70 Q-20 -70 0 -90 Q-14 -160 50 -164 Q112 -160 104 -96 Q100 -70 84 -56 Q110 10 40 30 L-60 30 Q-104 24 -110 -10Z','#ffd65a',10);P('M98 -116 L152 -104 L98 -86Z','#ff9a3a',8);el(62,-120,9,11,K,0);P('M-64 -26 q40 34 84 -6',null,7);P('M40 -166 q4 -36 24 -40 q20 14 -2 28',null,8)};
+
+//@ stt
+// the test-your-strength tower. Base at 0,0. k 0-1 how high the puck is, o.nobell the bell has come off
+const stt=(t,k=0,o={})=>{rr(-54,-900,108,900,16,'#c93f4b',12);rr(-20,-860,40,800,10,'#241c36',7);['WEAK','OK','STRONG','HERO'].forEach((s,i)=>{rr(60,-190-i*190,s.length*26+34,60,10,'#fbeccb',7);tx(s,77+s.length*13,-159-i*190,36,K)});rr(-44,-110-740*k,88,44,10,'#ffc94a',9);rr(-250,-46,220,46,12,'#8a5030',11);el(-150,-54,84,22,'#ffc94a',9);if(!o.nobell)at(0,-930,1.15,()=>bell_(0,40,.9))};
+
+//@ helt
+// the helter skelter (slide). Base at 0,0, 1200 tall
+const helt=t=>{P('M-190 0 L-110 -980 L110 -980 L190 0Z','#ffc94a',13);for(let i=0;i<5;i++)P(`M${-176+i*14} ${-150-i*190} L${176-i*14} ${-60-i*190} L${170-i*14} ${20-i*190-10} L${-182+i*14} ${-70-i*190}Z`,'#e0506a',9);P('M-150 -960 L0 -1200 L150 -960Z','#7a4fae',12);P('M0 -1200 L0 -1290 L80 -1260 L4 -1236','#7be0b4',8);for(let i=0;i<5;i++)P(`M${-230+i*20} ${-40-i*200} Q0 ${60-i*200} ${230-i*20} ${-130-i*200}`,null,64),X.strokeStyle='#4f8fc4',X.lineWidth=40,X.stroke(LP)};
+
+//@ bcar
+// a bumper car with its pole and sparks. c colour
+const bcar=(t,c='#4f8fc4',sp=0)=>{P('M100 -110 L120 -520',null,12);if(sp)zz(120,-520,t,60,3);P('M-150 -20 Q-170 -110 -60 -120 L60 -120 Q90 -170 140 -120 Q170 -100 160 -20Z',c,12);P('M-70 -116 L-40 -170 M-60 -170 l44 -4',null,12);el(-104,-70,18,18,'#fff2a8',8);rr(-184,-40,368,46,22,'#3a3350',12)};
+
+//@ merry
+// the merry-go-round. Base at 0,0, about 1000 wide. o.hs horses still on it (list of colours), a = how far round
+const merry=(t,a=0,o={})=>{const hs=o.hs||[0,1,2,3,4];P('M-480 0 L480 0 L450 -70 L-450 -70Z','#c93f4b',13);for(let i=0;i<9;i++)el(-420+i*105,-34,15,15,(i+Math.floor(t*5))%2?'#fff2a8':'#8a5a3a',6);rr(-90,-720,180,650,10,'#fbeccb',12);for(let i=0;i<3;i++)rr(-60+i*44,-690,32,590,6,FP[i],6);const L=hs.map((k,i)=>({k,z:cos(a+i*TAU/hs.length),x:sin(a+i*TAU/hs.length)})).sort((p,q)=>p.z-q.z);for(const h of L)if(h.z<=0)at(h.x*380,-110-10*h.z,.42,()=>{inkd(()=>phorse(t,{k:h.k,pole:sin(a*3+h.k)}),{col:'#1a1440',a:.35})});for(const h of L)if(h.z>0)at(h.x*380,-70,.56,()=>phorse(t,{k:h.k,pole:sin(a*3+h.k)}));P('M-520 -700 Q-200 -800 0 -1000 Q200 -800 520 -700 L490 -620 Q0 -560 -490 -620Z','#fbeccb',13);for(const q of[-1,0,1])P(`M${q*330-60} ${-742+Math.abs(q)*30} Q${q*120-10} -860 0 -1000 Q${q*150+20} -860 ${q*330+60} ${-742+Math.abs(q)*30}Z`,'#e0506a',8);for(let i=0;i<9;i++)P(`M${-490+i*109} -640 q54 90 109 0Z`,FP[i%4],8);P('M0 -1000 L0 -1080 L70 -1054 L4 -1030','#ffc94a',8)};
+
+//@ ghst
+// a ghost from the ghost train. o.e 'boo'|'wow'
+const ghst=(t,o={})=>{const w=8*sin(t*4);P(`M-90 0 Q-110 -240 0 -250 Q110 -240 90 0 Q${60+w} -34 45 0 Q${20+w} -34 0 0 Q${-25+w} -34 -45 0 Q${-65+w} -34 -90 0Z`,'#eaf2ff',11);for(const q of[-1,1])el(q*32,-160,o.e=='wow'?20:14,o.e=='wow'?26:18,K,0);el(4,-104,o.e=='wow'?16:11,o.e=='wow'?22:12,'#5a4a7a',0)};
+
+//@ fwk
+// a firework: u seconds since it burst
+const fwk=(x,y,u,c='#ffc94a',R=300,n=16)=>{if(u<0||u>1.5)return;const k=1-Math.pow(1-cl(u/.9),3),a=1-ss(.7,1.5,u);X.globalAlpha=a;for(let i=0;i<n;i++){const q=i*TAU/n,r1=R*k,r0=r1*(.35+.5*cl(u));for(const[w,l]of[[20,K],[11,c]]){X.beginPath();X.moveTo(x+cos(q)*r0,y+sin(q)*r0+120*u*u);X.lineTo(x+cos(q)*r1,y+sin(q)*r1+120*u*u);X.lineWidth=w;X.strokeStyle=l;X.stroke()}el(x+cos(q)*r1*.55,y+sin(q)*r1*.55+120*u*u,8,8,'#fff',0)}X.globalAlpha=1};
+
+//@ hidpock
+// the hidden pocket (first seen for a moment in episode 36, nobody notices it): a little zip in the air. k 0-1 open
+const hidpock=(t,x,y,s,k)=>at(x,y,s,()=>{P(`M-90 0 Q0 ${-70*k} 90 0 Q0 ${70*k} -90 0Z`,'#0d0820',10);for(let i=0;i<8;i++){const u=i/7,d=Math.sin(u*PI)*35*k;for(const q of[-1,1])rr(-92+i*24,q*d-(q<0?12:0),12,12,2,'#ffd65a',4)}rr(mix(80,-90,k)-12,-10,26,34,6,'#e8a93a',7)});

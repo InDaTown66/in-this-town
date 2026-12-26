@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 34,
+  "after_episode": 35,
   "power": 3,
-  "weapon": "Mum's wooden spoon, and the Parry. No gear. The ladle has lost its lightning (power 0, in his coat). The anchor is stuck in the track on floor 34",
-  "kills_since_drop": 93,
-  "next_floor": 35
+  "weapon": "Mum's wooden spoon, the Parry and Read the Swing. No gear. The ladle (power 0) is in his coat",
+  "kills_since_drop": 96,
+  "next_floor": 36
  },
  "episodes": [
   {
@@ -493,7 +493,22 @@
     "tiktok": null,
     "youtube": null
    }
+  },
+  {
+   "n": 35,
+   "file": "ep35.mp4",
+   "approved": false,
+   "title": "He's losing on PURPOSE. And he's a terrible actor",
+   "cover_ms": 3000,
+   "instagram_caption": "The best fighter in the whole Stack just lost to me. And to a daisy. And to a sleeping chest. 🌼⚔️\n\nOne in a Hundred – Episode 35 of 60\nHe's not teaching me how to win. He's teaching me how to watch.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
- "making": {"35": "started 2026-12-26 10:50 UK", "36": "started 2026-12-26 10:50 UK"}
+ "making": {
+  "36": "started 2026-12-26 10:50 UK"
+ }
 }
