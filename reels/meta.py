@@ -70,6 +70,10 @@ M={
 'hist35':("The princess nobody could understand",18.9,"A sailor translated every word she said. There was just one problem. 👑🤔\n\nThis is Princess Caraboo, near Bristol, in 1817.","#history #strangehistory #princesscaraboo"),
 'myth36':("The chair that trapped a queen",3.3,"Never sit on a gift from someone you threw off a mountain. 🪑🍷\n\nThis is Hephaestus and Hera, from Greek myth.","#mythology #greekmythology #hephaestus"),
 'hist36':("The warship that lasted twenty minutes",4.0,"They stopped the test. They did not stop the ship. 🚢💨\n\nThis is the Vasa, Stockholm, 1628.","#history #strangehistory #vasa"),
+'myth37':("The goddess who poisoned the Sun",3.9,"She needed one thing from him. His real name. 🐍☀️\n\nThis is Isis and Ra, from an ancient Egyptian spell.","#mythology #egyptianmythology #isis"),
+'hist37':("The bomb steered by pigeons",4.4,"Three pigeons. One bomb. The tests went well. Nobody took it seriously. 🐦💣\n\nThis is Project Pigeon, America, the Second World War.","#history #strangehistory #ww2"),
+'myth38':("The frog who drank all the water",20.0,"He drank every river. Then somebody had to make him laugh. 🐸💧\n\nThis is Tiddalik, a story of the Gunaikurnai people of south-east Australia.","#mythology #aboriginalstories #tiddalik"),
+'hist38':("The day spaghetti grew on trees",5.2,"Millions watched. Hundreds rang in to ask how to grow one. 🍝🌳\n\nThis is the BBC spaghetti tree, 1 April 1957.","#history #strangehistory #aprilfools"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
