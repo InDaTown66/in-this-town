@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 39,
-  "power": 108000,
-  "weapon": "the Hundredth Blade (Mythic letter opener, 8,000 + 8,000 for every kill), the Parry and Read the Swing. Gear: Merry-go-round Boots (99,997). The spoon and the ladle are in his coat",
-  "kills_since_drop": 0,
-  "next_floor": 40
+  "after_episode": 40,
+  "power": 900000,
+  "weapon": "the Hundredth Blade (800,000 at 99 kills, as long as a bus), the Parry and Read the Swing. Gear: Merry-go-round Boots (99,997). The spoon and the ladle are in his coat",
+  "kills_since_drop": 99,
+  "next_floor": 41
  },
  "episodes": [
   {
@@ -557,10 +557,23 @@
     "instagram": null,
     "tiktok": null,
     "youtube": null
-   }
+   },
+   "library": "NOT on the library page yet: its file storage was full on 26 December 23:20. Add it as soon as there is room (seconds 172, proposed slot 2027-01-14 14:00)."
+  },
+  {
+   "n": 40,
+   "file": "ep40.mp4",
+   "approved": false,
+   "title": "He's on 99. DON'T let him step on that snail",
+   "cover_ms": 600,
+   "instagram_caption": "One more kill and I lose everything. And there's a snail on the step. 🐌\n\nOne in a Hundred – Episode 40 of 60\nTen floors up. Ten floors down. One very big letter opener.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   },
+   "library": "NOT on the library page yet: its file storage was full on 26 December 23:20. Add it as soon as there is room (seconds 179, proposed slot 2027-01-14 20:00)."
   }
  ],
- "making": {
-  "40": "started 2026-12-26 22:55"
- }
+ "making": {}
 }

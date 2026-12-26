@@ -164,3 +164,13 @@ Levi slots are 14:00 and 20:00 UK, but only 20:00 on Wednesdays and Sundays (one
 - To check only a few lines after a sound change, run check_words.py on those lines (a full check takes about 7 minutes).
 - A heart beat or wind on the start of a word hid "luck". Shots with X.transform fail: use rotate or scale.
 - Two episodes together: about 2,980 credits. SPACE: the library page is nearly full (see list_assets). About one more video fits after episode 38.
+
+## Added after episodes 39 and 40 (study these as the newest examples)
+- LIBRARY PAGE FULL: on 26 December its file storage held 1,069 MB of 1,074 MB and refused Episode 39. Episodes 39 and 40 are finished and on the videos branch, but NOT on the page (see `library` in status.json). First thing each run: check list_assets (limit 1, usage). If there is room, make copies of 39 and 40 and add them before anything else, then remove `library` from status.json. If it is still full, make nothing new and tell the user. Never delete anything there without his yes.
+- `MB=8.5 bash reels/library_copy_small.sh in out cover poster` makes a far sharper copy for the same size than library_copy.sh (two passes, about 5 minutes). library_copy.sh at 7 MB looks bad: do not use it below 9.
+- `kit/align.py` lines the recordings up with the script by itself and shares guests between episodes: transcribe every recording (free once completed), save that status result, write a small plan, run it. All 13 recordings matched first time.
+- The Hundredth Blade: `hblade(k)`, `weapon(4)`, `window.BLADE=t=>kills`. Power is 8,000 + 8,000 for each kill on the counter, so PV must be worked out from KV: `100000+8000*(1+KV(t))`. check_canon.py knows this (`per_kill` in canon.json). `bla(x,y,s,k,o,r,angle)` in ep40/shots.js draws Levi holding it. The spoon and ladle are in his coat.
+- From Episode 41 on, still start with `window.HOOFS=0;`. The counter is on 99 and the NEXT kill drops something, and then the blade goes back to a letter opener. Mab carries Gerald the snail on her head: `at(560,1040,1.25,()=>snail(t))` over mb(540,1960,2.3). Tuppence stayed on floor 39.
+- Episode 41 starts on the last line of 40: Nib, "Look at their hands." Thousands of people, all holding half of something (`half_(k)`, `camp40()`), and the boy with two swords has one.
+- kit/more.js now also has: hall39, inst (six instruments), notes_, condr and stick_, trian, tring (sound rings), bun, paper_ (Nib's notes), knck and lionk (the door of floor 40), snail, bus_, half_, camp40. kit/autosnd.py has new music `orch` (brass march) and sounds ting, trom, parp, stab.
+- Two episodes together: about 3,020 credits.
