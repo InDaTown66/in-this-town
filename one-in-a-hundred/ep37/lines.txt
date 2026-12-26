@@ -1,0 +1,50 @@
+h1|T|0.4|That's a hundred and ninety-nine monsters, and not one drop. Nobody's ever had luck this bad.
+n0|N|0.8|It's a record.
+s1|T|0.5|So, my luck had run out. And then we got to floor thirty-seven. And it was raining. Indoors.
+s2|T|0.5|Everything on floor thirty-seven is bad luck. Every single door is number thirteen.
+s3|T|0.9|Latch walked under a ladder.
+c1|C|0.6|Who turned the lights off?
+s4|T|0.7|Rook stepped on a crack.
+r1|R|0.6|I am fine.
+s5|T|1.2|And all I did was look in a mirror.
+m1|M|0.7|I found you a lucky clover! Oh. It had four a minute ago.
+e1|T|0.6|And then, all the way down the street, the umbrellas went up.
+n1|N|0.4|Umbrellas. Power, four hundred and twenty thousand each.
+e2|T|0.4|I said, how many?
+n2|N|0.8|Ninety-eight.
+f1|T|0.5|Now, an umbrella's really hard to read. It hasn't got a shoulder. It hasn't got a face.
+f2|T|0.5|But just before it goes for you, it gives itself a little shake. Like a dog does.
+f3|T|1.3|So I waited for the shake. And I gave it a tap.
+n3|N|0.7|One hundred and two. No drop.
+g1|T|0.9|And I sat down. In a puddle.
+g2|T|0.7|I said, what's the point? I could do this for ever, and nothing's ever going to fall out.
+r2|R|0.5|When you deliver a parcel, and nobody is in. What do you do?
+g3|T|0.5|I said, you go back tomorrow.
+r3|R|0.5|And if nobody is in tomorrow?
+g4|T|0.9|You go back the next day.
+g5|T|0.8|And I thought, I didn't come down here for a hat. I came down here for my mum.
+g6|T|0.4|So I got up.
+n4|N|0.4|There's ninety-seven left.
+g7|T|0.6|I said, good.
+f4|T|0.9|Shake. Tap. Shake. Tap.
+n5|N|0.5|One hundred and ten. No drop.
+f5|T|0.5|And here's the funny thing. When you stop waiting for something to fall out, you get really good.
+n6|N|0.5|One hundred and thirty. No drop.
+f6|T|1.0|One of them tried to sneak up behind me. But I could hear it dripping.
+n7|N|0.6|One hundred and fifty-nine. No drop. My throat hurts.
+b1|T|0.5|And then the last forty did something horrible. They all held hands.
+b2|T|0.6|And they made one really, really big one.
+c2|C|0.4|Can we go inside?
+n8|N|0.7|We are inside.
+b3|T|0.6|And it folded itself up. And it pointed at me. And the whole street gave a little shake.
+b4|T|1.5|So I took one step to the left.
+b5|T|0.5|And it went right down a crack in the pavement. And there's nothing under floor thirty-seven. It's just wind.
+b6|T|2.4|And you know what wind does to an umbrella.
+n9|N|0.9|One hundred and ninety-nine.
+z1|T|0.6|I said, I know. No drop. Come on. And it stopped raining.
+z2|T|0.4|And Latch said he'd look after the bear.
+c3|C|0.8|He's very warm.
+z3|T|0.5|But Nib didn't move.
+n10|N|0.5|Levi. Did you hear that?
+z4|T|0.6|I said, hear what?
+n11|N|3.4|A zip.

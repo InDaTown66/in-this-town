@@ -90,9 +90,14 @@
    "name": "Norman (the giant)",
    "id": "UmQN7jS1Ee8B1czsUtQh",
    "how": "very deep, very slow, half asleep, gentle. Never cross. From episode 33."
+  },
+  "S": {
+   "name": "Tuppence (the collector)",
+   "id": "SDARFhQygpPvpLh7Ad1B",
+   "how": "nervous, awkward, very polite, a little crack in his voice, whispers when he is frightened. From episode 38."
   }
  },
- "guest_letters": "E F G H I J K O P Q are taken. Next guests: S U V W. Add them here with a voice id the first time they speak, and keep that voice for ever.",
+ "guest_letters": "E F G H I J K O P Q S are taken. Next guests: U V W. Add them here with a voice id the first time they speak, and keep that voice for ever.",
  "looks": {
   "Levi": "always tib() from kit/lib.js: purple hat with cream bobble, red scarf, teal coat, yellow patch. New gear is drawn ON TOP and then stays on in every later episode until lost.",
   "Nib": "always nib(). Flies on the left near Levi.",
@@ -167,7 +172,14 @@
   "Painted Horses": "phorse() in kit/more.js. Merry-go-round horses with a gold pole through them: k 0 white, 1 blue, 2 pink, 3 black, 4 the big gold one. Pole up = it is going to kick, pole down = it is going to bite. Floor 36, power 400,000 each.",
   "The ostrich": "ostr() in kit/more.js. The last one on the merry-go-round, floor 36.",
   "Rook's bear": "bear_() in kit/more.js. An enormous pink bear with a purple bow that Rook won on floor 36 and gave to Levi.",
-  "The hidden pocket": "hidpock() in kit/more.js: a tiny zip in the air. Seen for one second in episode 36, after kill 100: something gold falls out of the fireworks and goes into it. Nobody in the story notices. It is how the Bank's collector takes the drops (for episode 38)."
+  "The hidden pocket": "hidpock() in kit/more.js: a tiny zip in the air. Seen for one second in episode 36, after kill 100: something gold falls out of the fireworks and goes into it. Nobody in the story notices. It is how the Bank's collector takes the drops (for episode 38).",
+  "Floor 37": "ustreet() in kit/more.js: a street that is indoors. Brick ceiling, rain, every door is number 13 (udoor()), cracked pavement. v 0 houses from the front, 1 a wall, 2 looking down the street, 3 the ceiling; dry:1 = the rain has stopped. Under it there is nothing but wind.",
+  "Umbrellas": "umb() in kit/more.js. No face, no shoulder. Six colours (c 0 to 5). k 1 open to 0 folded, sh = the little shake that gives them away, inv:1 = turned inside out (beaten). big:1 = the one the last forty made together. Floor 37, power 420,000 each.",
+  "Floor 38": "cloak() in kit/more.js: a cloakroom for giants. Coats as big as churches (gcoat(), six colours) on a rail, wooden floor, zips and pockets everywhere (gzip()). v 0 a row of coats, 1 up against the cloth, 2 far away with tiny people.",
+  "Moths": "moth() in kit/more.js. As big as a car, one big spotted wing, feathery feelers. c 0 brown, 1 purple, 2 green. fl 1 = feelers flat = it is about to dive. Floor 38, power 450,000 each. mball() are the giant mothballs.",
+  "Tuppence": "tupp() in kit/more.js. The Bank's collector, voice S. About as big as Latch: grey mole face, pink nose, big round glasses, dark red cap, green suit made of nothing but pockets, white gloves. Shy and polite. Goes bright red (red 0-1).",
+  "The hidden pocket up close": "zipgap() in kit/more.js: a gold zip in the air that opens like a mouth, dark with gold sparkles inside. hidpock() is the same thing small. Just before it opens, the air goes wrinkly.",
+  "Merry-go-round Boots": "hoofb() in kit/life.js: gold with a white star, pink and white striped cuff, red hoof. Drawn by tib() when window.HOOFS is set."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -267,6 +279,16 @@
    "does": "It is for taking the top off boiled eggs. One swing makes a thin white line of moonlight right across everything in front of him, as far as he can see. A moment later the top slides off whatever is on the line. Limits: it always cuts flat, straight across, so you can duck under it; it does not know friends from enemies (Rook had to duck); one line for each swing. In episode 30 Levi 'took the top off nothing' and it opened the air where Mr Tender's hidden cupboard was. It does not hurt people's bodies on screen: people lose the top of a hat or some hair. Taken by Mr Tender in episode 30. Levi does not have it after that.",
    "looks": "weapon(3) / msplit() in kit/more.js: a gold and silver half moon on a long pale handle, with a gold egg cup and an egg on the other end. cutl() is the line, topoff() makes the top of anything slide off.",
    "beats": "mushrooms, a mountain and a boiled egg (episode 29); twenty Biters (episode 30)"
+  },
+  "Merry-go-round Boots": {
+   "rarity": "Legendary",
+   "slot": "boots",
+   "power": 99997,
+   "from": 38,
+   "to": null,
+   "does": "They gallop as fast as a painted horse, but only round and round in a circle, with whatever is in the middle staying in the middle. They cannot run in a straight line, so you cannot run away in them. They stop when he stops wanting to run. They do not fly and they do not kick. In episode 38 Levi could not run away from Mr Tender's hand, so he ran round it, and tied its sleeve to a coat stand in a bow. They dropped from the big gold horse, kill number 100 in episode 36, and Tuppence kept them in his pocket because he wanted one go.",
+   "looks": "hoofb() in kit/life.js. Put window.HOOFS=0; at the top of shots.js in every episode from 39 on. Then Levi always wears them.",
+   "beats": "one of Mr Tender's four hands (tied up, not beaten)"
   }
  },
  "skills": {
@@ -302,7 +324,7 @@
   "Read the Swing": {
    "from": 35,
    "power": 0,
-   "does": "Everybody tells you what they are going to do just before they do it: a shoulder goes down, a foot lifts, they breathe in, they blink. Levi looks at the person and not at the blade, and then he knows where the blow is going before it starts. Limits: he has to watch them properly first, because everybody has a different tell; it only tells him where the blow will go, so he still has to move, duck or tap it (Parry) himself; it does no damage; it needs something alive, or something that moves like it is alive, so it does not work on traps or things that just fall. Rook taught him by losing to him on purpose, very badly. Nobody can take it.",
+   "does": "Everybody tells you what they are going to do just before they do it: a shoulder goes down, a foot lifts, they breathe in, they blink. Levi looks at the person and not at the blade, and then he knows where the blow is going before it starts. Limits: he has to watch them properly first, because everybody has a different tell; it only tells him where the blow will go, so he still has to move, duck or tap it (Parry) himself; it does no damage; it needs something alive, or something that moves like it is alive, so it does not work on traps or things that just fall. Rook taught him by losing to him on purpose, very badly. Nobody can take it. In episode 37 it worked on umbrellas (they shake themselves first). In episode 38 it worked on a thief: the air next to a falling drop goes wrinkly just before the hidden pocket opens.",
    "beats": "three Garden Mantises, power 350,000 each: one hit its friend, one hit a flowerpot that fell on it, one cut down a tomato that fell on it"
   }
  },
@@ -465,9 +487,23 @@
   "Nothing dropped at 100. Levi looked under the horse, in the bin and in Latch. Nib counted it nine times and was watching the floor: 'Nothing ever touched it.' (True: it never reached the floor. See the hidden pocket.)",
   "Levi about the numbers: 'Mister Tender takes nine, and I get one. It's a rubbish deal. But it's my deal.'",
   "The last one was an ostrich. Levi did not even look, he just held out his spoon. 5 kills in the episode, counter 101, no drop, power 3. Nib had never said 'one hundred and one' before.",
-  "Rook gave Levi the bear: 'He is good at listening.' Levi asked it: 'What if it was never the rule? What if I was just lucky? And what if it's run out?' Episode 36 ends with Nib in the dark: 'No drop.' Episode 37 starts from there. Rook is with them."
+  "Rook gave Levi the bear: 'He is good at listening.' Levi asked it: 'What if it was never the rule? What if I was just lucky? And what if it's run out?' Episode 36 ends with Nib in the dark: 'No drop.' Episode 37 starts from there. Rook is with them.",
+  "Episode 37: floor 37 is all bad luck. Latch walked under a ladder, Rook stepped on a crack ('I am fine'), Levi looked in a mirror, Mab's lucky clover lost a leaf.",
+  "The ninety-eight Umbrellas (power 420,000 each) have no shoulder and no face, so they were hard to read. Their tell: just before they go for you, they give themselves a little shake, like a wet dog. One tap (Parry) turns them inside out.",
+  "Levi sat down in a puddle and gave up: 'What's the point?' Rook sat down next to him: 'When you deliver a parcel, and nobody is in. What do you do?' 'You go back tomorrow.' 'And if nobody is in tomorrow?' 'You go back the next day.' Levi: 'I didn't come down here for a hat. I came down here for my mum.' He got up. He is not frightened of 'No drop' any more: 'When you stop waiting for something to fall out, you get really good.'",
+  "The last forty Umbrellas hooked their handles together into one enormous umbrella. Levi took one step to the left, it went down a crack in the pavement, and the wind under floor 37 turned it inside out. 98 kills in the episode, counter 199, no drop, power 3. The rain stopped.",
+  "Rook's bear came along to floor 37. At the end Latch swallowed him to look after him: 'He's very warm.'",
+  "Episode 37 ends with Nib: 'Levi. Did you hear that?' 'Hear what?' 'A zip.' Viewers see the hidden pocket close in the air behind Levi. (A drop was stolen at kill 199.)",
+  "Episode 38: floor 38 is a giant's cloakroom with about a million zips. Latch found a toffee. A moth ate a whole coat, buttons and everything.",
+  "The Moths (power 450,000 each): just before they dive, their feelers go flat. Ten of them, tapped into the mothballs and away. 10 kills, counter 209, no drop.",
+  "Levi worked it out: everybody gets one in ten, so nine times it really is nothing, and the tenth time somebody takes it before it touches the floor. Rook: 'Then do not watch the moth. Watch the thief.' Everybody tells you, just before they do it, even a thief: the air goes wrinkly next to the drop.",
+  "At kill 209 a gold crown fell out. Levi did not grab the crown, he grabbed the hand that came for it, and pulled Tuppence out of his pocket. The crown was gone: drops go straight up a tube to Mr Tender.",
+  "Tuppence is the Bank's collector. He had kept one thing back: the Merry-go-round Boots from kill number 100. 'I only wanted one go.' So Levi's luck never ran out. 'It was in his pocket.' Levi made him say it properly: 'Delivery for Levi?'",
+  "The boots were handed back, they did not drop, so the counter did not go back to 0. Levi's power is 100,000 (3 + 99,997).",
+  "Mr Tender put a hand through the pocket: 'Those are mine, I think.' Levi ran round it in the boots and tied it to a coat stand in a bow. 'Ah.' It is the first time anybody has ever got anything back from him. Latch spat out Rook's bear, which is now stuck in the zip on floor 38, so that pocket cannot open. 'He's very good at being in the way.'",
+  "Episode 38 ends with Tuppence: 'He told me one thing. Never let that boy get to two hundred and fifty.' 'What happens at two hundred and fifty?' 'He won't say. He just goes pale.' Nib: 'You're on two hundred and nine.' Episode 39 starts right there. Rook is with them. What Tuppence does next has not been said yet."
  ],
- "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Episode 27: 1 kill (100, Second Shadow drops, counter 0, power 100,000). Episode 28: 8 small ones and a boss (58). Plan: the boss in episode 29 counts 50, passes 100 and drops the Moonsplitter (Legendary weapon, replaces the Anchor's 14,000). For power to end on exactly 350,000 with Lightning Step still working, the Moonsplitter must be power 264,000. Episode 29: the grub (50) made 108, the Moonsplitter dropped, counter 8, power 350,000. Episode 30: 20 kills (28), no drop, all gear taken, power 3. Episode 31: a slime, no more than a few kills; the counter keeps going from 28 and must be past 100 with no drop in episode 36, 199 in 37 and about 250 in 39. Episode 31: 1 kill (29). Episode 32: 2 kills (31). Episode 33: 12 kills (43). Episode 34: 50 (93), no drop. Episode 35: a few kills at most (it must stay under 100). Episode 36: passes 100 and ends on 101 with NO drop. The rule book check will ask for drop_exception there: Mr Tender is still stealing (do not wrap the counter to 0; the bar may show more than 100). Episode 35: 3 kills (96). Episode 36: 5 kills (101), no drop, drop_exception used: from here the counter does not wrap until the next real drop (episode 39). Episode 37 should end on 199.",
+ "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Episode 27: 1 kill (100, Second Shadow drops, counter 0, power 100,000). Episode 28: 8 small ones and a boss (58). Plan: the boss in episode 29 counts 50, passes 100 and drops the Moonsplitter (Legendary weapon, replaces the Anchor's 14,000). For power to end on exactly 350,000 with Lightning Step still working, the Moonsplitter must be power 264,000. Episode 29: the grub (50) made 108, the Moonsplitter dropped, counter 8, power 350,000. Episode 30: 20 kills (28), no drop, all gear taken, power 3. Episode 31: a slime, no more than a few kills; the counter keeps going from 28 and must be past 100 with no drop in episode 36, 199 in 37 and about 250 in 39. Episode 31: 1 kill (29). Episode 32: 2 kills (31). Episode 33: 12 kills (43). Episode 34: 50 (93), no drop. Episode 35: a few kills at most (it must stay under 100). Episode 36: passes 100 and ends on 101 with NO drop. The rule book check will ask for drop_exception there: Mr Tender is still stealing (do not wrap the counter to 0; the bar may show more than 100). Episode 35: 3 kills (96). Episode 36: 5 kills (101), no drop, drop_exception used: from here the counter does not wrap until the next real drop (episode 39). Episode 37 should end on 199. Episode 37: 98 kills (199), no drop. Episode 38: 10 kills (209), no drop; the Merry-go-round Boots from kill 100 are handed back, which is a return and not a drop, so the counter goes on. Episode 39: 41 more kills make 250, then the real drop. For power to end on exactly 900,000 in episode 40 with the boots still on (100,000), the Hundredth Blade must reach power 800,000 by then.",
  "log": [
   {
    "ep": 1,
@@ -1132,6 +1168,38 @@
    "drops": [],
    "gear_on": [],
    "drop_exception": "The plan for episode 36: the counter passes 100 and nothing drops, because the Bank is still stealing the drops (hidden pocket). The counter keeps counting past 100 until the next real drop."
+  },
+  {
+   "ep": 37,
+   "power_start": 3,
+   "power_end": 3,
+   "counter_start": 101,
+   "counter_end": 199,
+   "kills": [
+    1,
+    57,
+    40
+   ],
+   "drops": [],
+   "gear_on": [],
+   "drop_exception": "Planned for 37: the Bank's collector is still taking the drops. The counter keeps counting past 100 until the next real drop (episode 39)."
+  },
+  {
+   "ep": 38,
+   "power_start": 3,
+   "power_end": 100000,
+   "counter_start": 199,
+   "counter_end": 209,
+   "kills": [
+    1,
+    8,
+    1
+   ],
+   "drops": [],
+   "gear_on": [
+    "Merry-go-round Boots"
+   ],
+   "drop_exception": "Planned for 38: the collector takes the drop. The Merry-go-round Boots are the stolen drop from kill 100 handed back, which is a return and not a new drop, so the counter goes on until the real drop at 250 (episode 39)."
   }
  ]
 }
