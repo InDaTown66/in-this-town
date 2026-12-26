@@ -78,6 +78,10 @@ M={
 'hist39':("The clowns who beat up the firemen",3.3,"The clowns won the fight. Then the firemen came back with axes. 🤡🚒\n\nThis is the Toronto circus riot, July 1855.","#history #strangehistory #toronto"),
 'myth40':("The man who said no to living forever",1.6,"All he had to do was take one bite. 🍞✨\n\nThis is Adapa, one of the oldest stories in the world, from Mesopotamia.","#mythology #mesopotamia #adapa"),
 'hist40':("The carrot lie your nan still believes",1.9,"Carrots won't give you night vision. Britain just had a very big secret. 🥕✈️\n\nThis is the Second World War carrot story.","#history #strangehistory #ww2"),
+'myth41':("The god who won five days off the Moon",4.2,"Your year is five days too long. Blame the Moon. 🌙🎲\n\nThis is Thoth, the Moon and the sky goddess Nut, from ancient Egypt, as told by the Greek writer Plutarch.","#mythology #egyptianmythology #thoth"),
+'hist41':("The army that came home with an extra man",5.3,"Eighty men went to war. Eighty one came back. 🎖️🏔️\n\nThis is Liechtenstein's army, 1866. Nobody is quite sure who the extra man was.","#history #strangehistory #liechtenstein"),
+'myth42':("Something ate six of our moons",4,"There used to be seven moons. Keep a saucepan ready. 🌕🐉\n\nThis is Bakunawa, the moon eater, a story from the Visayas in the Philippines.","#mythology #philippinemythology #bakunawa"),
+'hist42':("They blew up a whale with dynamite",4,"The plan was half a ton of dynamite. The plan was bad. 🐋💥\n\nThis is the exploding whale of Florence, Oregon, November 1970.","#history #strangehistory #oregon"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
