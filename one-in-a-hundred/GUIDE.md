@@ -138,3 +138,11 @@ Levi slots are 14:00 and 20:00 UK, but only 20:00 on Wednesdays and Sundays (one
 - Count word numbers from the printed list, not by eye: several gags in the first draft were one word early. `flat(...)` with `o.c` as a text colour breaks the picture: give backgrounds their own option name (`bg`).
 - One guest recording for two episodes: if a very short word starts a line ("Tiny?"), check where the recording is cut, because the timing in the status file can be late.
 - A crunch on the word "bit" hid it. Two episodes together: about 2,700 credits.
+
+## Added after episodes 33 and 34 (study these as the newest examples)
+- kit/more.js now also has: gsleep with `e:'open'|'doze'` and `op` 0-1 (Norman awake, voice Q), nstars, nbed and tumy (his bedroom, floor 33), npocket, flea, alrm (alarm clock), neye (his eye as big as a door), brickw, sockp, noisem (a noise meter for silent fights), statn and trkY (station, tunnel, bridge, floor 34), trnf, teng, tcar, trnp (the Late Train). `window.SOCKS=t=>true` puts Levi in socks.
+- Episode 35 starts on the last line of 34: Rook, "Levi. Who did this?", on the station platform, his sandwich on the bench. Rook is with them again. The counter is on 93: keep it under 100, episode 36 passes it. Latch is empty now.
+- Tiny people under the captions: feet at y 1890 to 1900 and scale .6 or less, because the camera cuts off the bottom.
+- A hiccup is heard as "gasp" by the checker: that is right. Very short words in a guest recording had wrong times (three of the four "Hic"): measure the loudness of the recording before splitting it.
+- When one tapped thing has to fly past Levi, send it in an arc over his head (fpair in ep33/shots.js), or it hides the spoon.
+- Two episodes together: about 2,720 credits. A render takes about 4 minutes.

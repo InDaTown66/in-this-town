@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 33,
+  "after_episode": 34,
   "power": 3,
-  "weapon": "Mum's wooden spoon, and the Parry. No gear. The ladle and the anchor are inside Latch",
-  "kills_since_drop": 43,
-  "next_floor": 34
+  "weapon": "Mum's wooden spoon, and the Parry. No gear. The ladle has lost its lightning (power 0, in his coat). The anchor is stuck in the track on floor 34",
+  "kills_since_drop": 93,
+  "next_floor": 35
  },
  "episodes": [
   {
@@ -480,9 +480,20 @@
     "tiktok": null,
     "youtube": null
    }
+  },
+  {
+   "n": 34,
+   "file": "ep34.mp4",
+   "approved": false,
+   "title": "This train is 100 YEARS late. And it's got TEETH",
+   "cover_ms": 26200,
+   "instagram_caption": "The next train is a hundred years late. It's really, really cross about it. 🚂😤\n\nOne in a Hundred – Episode 34 of 60\nAnd Latch is about to be sick. There's a big one coming.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
- "making": {
-  "34": "started 2026-12-26 04:50 UK"
- }
+ "making": {}
 }
