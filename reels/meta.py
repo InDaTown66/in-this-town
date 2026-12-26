@@ -66,6 +66,10 @@ M={
 'hist33':("Caesar told his kidnappers to ask for more",2.2,"They asked for twenty. He was insulted. 🏴‍☠️💰\n\nJulius Caesar and the pirates, about 75 BC. He probably told this story a lot.","#history #strangehistory #juliuscaesar"),
 'myth34':("The raven who stole daylight by crying",50.5,"The greatest robbery ever, and he did it in a nappy. 🐦‍⬛☀️\n\nThis is Raven and the box of daylight, told by the Tlingit people of Alaska.","#mythology #nativeamericanstories #raven"),
 'hist34':("The man who posted himself to freedom",4.6,"The label said this side up. Nobody read the label. 📦\n\nHenry 'Box' Brown, 1849. One of the bravest escapes from slavery ever made.","#history #strangehistory #blackhistory"),
+'myth35':("Someone hit the moon with a rabbit",6.3,"The moon used to be as bright as the sun. Then came the rabbit. 🌕🐇\n\nThis is an Aztec story from Mexico, about how the sun and the moon were made.","#mythology #aztec #moonrabbit"),
+'hist35':("The princess nobody could understand",18.9,"A sailor translated every word she said. There was just one problem. 👑🤔\n\nThis is Princess Caraboo, near Bristol, in 1817.","#history #strangehistory #princesscaraboo"),
+'myth36':("The chair that trapped a queen",3.3,"Never sit on a gift from someone you threw off a mountain. 🪑🍷\n\nThis is Hephaestus and Hera, from Greek myth.","#mythology #greekmythology #hephaestus"),
+'hist36':("The warship that lasted twenty minutes",4.0,"They stopped the test. They did not stop the ship. 🚢💨\n\nThis is the Vasa, Stockholm, 1628.","#history #strangehistory #vasa"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
