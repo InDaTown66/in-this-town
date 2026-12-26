@@ -146,3 +146,11 @@ Levi slots are 14:00 and 20:00 UK, but only 20:00 on Wednesdays and Sundays (one
 - A hiccup is heard as "gasp" by the checker: that is right. Very short words in a guest recording had wrong times (three of the four "Hic"): measure the loudness of the recording before splitting it.
 - When one tapped thing has to fly past Levi, send it in an arc over his head (fpair in ep33/shots.js), or it hides the spoon.
 - Two episodes together: about 2,720 credits. A render takes about 4 minutes.
+
+## Added after episodes 35 and 36 (study these as the newest examples)
+- kit/more.js now also has: ghouse, tom, wcan (floor 35), mantis (`c` colour, `u` blade out, `br` breath, `ft` foot, `eye`), tell and gswing (ALWAYS use these for Read the Swing: gold ring and dashed gold line), rks (Rook with his swords out), fair, merry, helt, stt, bcar, ghst, hduck, fwk (floor 36), phorse, ostr, bear_, hidpock (the hidden pocket: only for viewers to spot, save it for episode 38).
+- Episode 37 starts from the end of 36: dark funfair, Nib says "No drop", Levi is frightened that his luck has run out. The counter is on 101 and does NOT wrap: put `drop_exception` in the log of 37 and 38 as well (check_canon.py lets the counter go past 100 when it is there). 37 should end on 199 (98 kills). Rook is with them. Levi has power 3, the spoon, the Parry and Read the Swing. The funfair bear can come along or stay behind: say which.
+- Rook's best closeup: at(540,2270,2.85,rook). Levi's: ti(540,2230,2.65). Smaller closeups leave the top half empty.
+- When a figure is thrown, turn it round its middle (translate by about +215 first), not round its feet, or it flies off the picture.
+- Guest recordings: the word times in the status file were wrong by up to half a second again. Measure the loud parts first and stretch the times to fit them.
+- Two episodes together: about 2,810 credits, about 30 minutes. The library page had about 1,002 MB of 1,074 MB used afterwards: room for about 7 more videos in all.

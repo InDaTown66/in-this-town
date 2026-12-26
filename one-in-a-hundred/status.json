@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 35,
+  "after_episode": 36,
   "power": 3,
   "weapon": "Mum's wooden spoon, the Parry and Read the Swing. No gear. The ladle (power 0) is in his coat",
-  "kills_since_drop": 96,
-  "next_floor": 36
+  "kills_since_drop": 101,
+  "next_floor": 37
  },
  "episodes": [
   {
@@ -506,9 +506,20 @@
     "tiktok": null,
     "youtube": null
    }
+  },
+  {
+   "n": 36,
+   "file": "ep36.mp4",
+   "approved": false,
+   "title": "Kill number 100. And NOTHING dropped",
+   "cover_ms": 2000,
+   "instagram_caption": "Ninety-seven. Ninety-eight. Ninety-nine. One hundred. And then... 🎡\n\nOne in a Hundred – Episode 36 of 60\nA prize every time, the sign said. So where's his?\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
- "making": {
-  "36": "started 2026-12-26 10:50 UK"
- }
+ "making": {}
 }
