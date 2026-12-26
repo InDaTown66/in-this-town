@@ -1,0 +1,346 @@
+{
+"lines": [
+[
+"h1",
+"T",
+"I'm on ninety-nine. And if I so much as step on a snail, I lose everything.",
+0.4
+],
+[
+"n0",
+"N",
+"Don't. Move.",
+0.7
+],
+[
+"s1",
+"T",
+"So, there's a door on floor forty. And it's very fussy.",
+0.5
+],
+[
+"s2",
+"T",
+"I said, knock knock.",
+0.4
+],
+[
+"v1",
+"V",
+"Who's there?",
+0.3
+],
+[
+"s3",
+"T",
+"Levi.",
+0.3
+],
+[
+"v2",
+"V",
+"Levi who?",
+0.3
+],
+[
+"n1",
+"N",
+"A hundred and eight thousand.",
+0.4
+],
+[
+"v3",
+"V",
+"Nine hundred thousand, or over. Goodbye.",
+0.7
+],
+[
+"s4",
+"T",
+"Now, this letter opener gets stronger with every monster I beat. But there was nobody left on floor thirty-nine.",
+0.5
+],
+[
+"r1",
+"R",
+"Then we go up.",
+0.4
+],
+[
+"s5",
+"T",
+"So we went back. Past everything I'd had to creep past with a spoon.",
+0.6
+],
+[
+"e1",
+"T",
+"Floor thirty-eight. Moths. And I already knew how to read a moth.",
+0.4
+],
+[
+"e2",
+"T",
+"Tap. Tap. Tap. And every time, it grew.",
+1.0
+],
+[
+"n2",
+"N",
+"Thirty-seven.",
+0.5
+],
+[
+"e3",
+"T",
+"And that's not a letter opener any more.",
+0.6
+],
+[
+"e4",
+"T",
+"Floor thirty-seven. It's lovely now.",
+0.4
+],
+[
+"c1",
+"C",
+"The sun's come out!",
+0.5
+],
+[
+"e5",
+"T",
+"Floor thirty-six. The horses remembered me.",
+1.0
+],
+[
+"n3",
+"N",
+"Forty-one.",
+0.5
+],
+[
+"e6",
+"T",
+"Floor thirty-five. And Rook has never forgotten about his sandwich.",
+0.4
+],
+[
+"r2",
+"R",
+"Those three.",
+0.9
+],
+[
+"n4",
+"N",
+"Forty-four.",
+0.5
+],
+[
+"t1",
+"T",
+"Floor thirty-four. And there was another train.",
+0.5
+],
+[
+"n5",
+"N",
+"The four fifteen. Power, four hundred and forty thousand.",
+0.4
+],
+[
+"t2",
+"T",
+"Last time, I needed an anchor, a ladle and a bridge. This time, I just held it out.",
+1.7
+],
+[
+"n6",
+"N",
+"Trains count as fifty. Ninety-four.",
+0.6
+],
+[
+"g1",
+"T",
+"Floor thirty-three. Shoes off.",
+1.3
+],
+[
+"g2",
+"T",
+"Floor thirty-two. There used to be some stairs here.",
+1.2
+],
+[
+"g3",
+"T",
+"Floor thirty-one. Slimes. You have to be gentle with slimes.",
+0.7
+],
+[
+"n7",
+"N",
+"Ninety-eight.",
+0.4
+],
+[
+"g4",
+"T",
+"And floor thirty. Just one Biter.",
+0.9
+],
+[
+"n8",
+"N",
+"Ninety-nine. Power, nine hundred thousand.",
+0.6
+],
+[
+"k1",
+"T",
+"I've never been so strong in my whole life.",
+0.5
+],
+[
+"n9",
+"N",
+"Now don't touch anything.",
+0.5
+],
+[
+"k2",
+"T",
+"Because when I get to a hundred, something drops. And then it goes straight back to being a letter opener.",
+0.6
+],
+[
+"k3",
+"T",
+"And that's when all the other Biters woke up.",
+0.4
+],
+[
+"c2",
+"C",
+"Run!",
+0.6
+],
+[
+"d1",
+"T",
+"Have you ever tried to not hit anything, with a sword as big as a bus?",
+0.5
+],
+[
+"d2",
+"T",
+"I jumped over the slimes. I said sorry to a horse. I've never worked so hard to keep a moth alive.",
+0.5
+],
+[
+"d3",
+"T",
+"And on floor thirty-three, everybody went on tiptoes. Even the Biters.",
+1.6
+],
+[
+"d4",
+"T",
+"And then, on the very last step, there was a snail.",
+0.6
+],
+[
+"n10",
+"N",
+"Power, one.",
+0.4
+],
+[
+"d5",
+"T",
+"And my foot was already on its way down.",
+1.2
+],
+[
+"m1",
+"M",
+"Hello, you.",
+0.4
+],
+[
+"d6",
+"T",
+"And Mab picked him up.",
+0.4
+],
+[
+"m2",
+"M",
+"He's called Gerald.",
+0.6
+],
+[
+"d7",
+"T",
+"So I put my foot down. And I said, knock knock.",
+0.4
+],
+[
+"v4",
+"V",
+"Who's there?",
+0.3
+],
+[
+"n11",
+"N",
+"Nine hundred thousand.",
+0.5
+],
+[
+"v5",
+"V",
+"Oh. Do come in.",
+1.0
+],
+[
+"v6",
+"V",
+"Not you.",
+0.6
+],
+[
+"z1",
+"T",
+"And floor forty was full of people. Thousands of them.",
+0.5
+],
+[
+"z2",
+"T",
+"And right at the front was the boy with two swords. And he only had one.",
+0.5
+],
+[
+"b1",
+"B",
+"Somebody's pinched my sword.",
+0.6
+],
+[
+"z3",
+"T",
+"I said, who else has lost something?",
+0.4
+],
+[
+"n12",
+"N",
+"Levi. Look at their hands.",
+3.4
+]
+]
+}

@@ -1,0 +1,51 @@
+h1|T|0.4|This is the loudest floor in the whole Stack. And I'm about to make it go completely silent.
+n0|N|0.7|What?
+s1|T|0.5|So, I was on two hundred and nine. And at two hundred and fifty, something happens that frightens Mister Tender.
+p1|S|0.4|I really wouldn't.
+s2|T|0.6|So obviously, I did.
+s3|T|0.5|Floor thirty-nine is a concert hall. And there's nobody playing the instruments. They're playing themselves.
+n1|N|0.4|The Orchestra. Power, five hundred thousand each.
+s4|T|0.4|I said, how many?
+n2|N|0.5|Forty-one. And a triangle.
+e1|T|0.5|And it's so loud, you can't hear a word anybody says.
+r1|R|0.4|Mind the trombone.
+e2|T|0.4|I said, what? A cinnamon bun?
+r2|R|1.3|Mind. The trombone.
+e3|T|0.9|Oh. The trombone.
+t1|T|0.5|And I landed at the very back. Next to the triangle.
+u1|U|0.5|Excuse me. I'm counting. I've only got one note.
+t2|T|0.4|I said, how long have you been waiting?
+u2|U|0.5|A hundred years.
+t3|T|0.4|I said, is it a good note?
+u3|U|0.9|It goes ting.
+f1|T|0.5|Now, you can't watch forty-one things at once. But they can't either. They all watch the stick.
+f2|T|0.5|So I stopped watching the trombone. And I watched the stick.
+f3|T|1.3|Stick goes left, trombone goes left. And I gave it a tap.
+n3|N|0.4|Two hundred and ten. No drop.
+f4|T|0.7|Nobody could hear him. So he wrote it down.
+r3|R|0.5|Levi. Look how they are sitting.
+f5|T|0.6|They were sitting in a circle.
+f6|T|3.6|And I've got just the boots for that.
+n4|N|0.7|Two hundred and forty-nine. I have run out of paper.
+b1|T|0.5|And that just left the Conductor. And he's the easiest one of all.
+b2|T|0.5|Because he tells everybody exactly what he's going to do. That's his job.
+b3|T|1.3|One. Two. Three. And on four, I gave him a tap.
+q1|T|1.4|And the whole floor went silent.
+q2|T|1.0|Two hundred and fifty. And nothing.
+u4|U|2.6|Oh! It's me!
+q3|T|0.4|And something fell out of the air. And right next to it, the air went all wrinkly.
+d1|D|0.5|I'll take that, thank you.
+p2|S|0.9|No. That one's his.
+d2|D|0.6|Ow.
+n5|N|0.9|Drop.
+k1|T|0.7|Two hundred and fifty monsters, I waited for this. And it's a letter opener.
+n6|N|0.4|The Hundredth Blade. Mythic. It gets stronger with every kill since your last drop.
+k2|T|0.4|I said, and how many's that?
+n7|N|0.8|None.
+k3|T|0.7|And then I got it. If he steals my drops, it gets stronger. And if he doesn't steal them, I get my drops.
+p3|S|0.6|That's why he goes pale.
+m1|M|0.7|That was the best ting I've ever heard.
+z1|T|0.5|So I went down to the next door. And I knocked.
+n8|N|0.5|It says, power, nine hundred thousand or over.
+z2|T|0.4|I said, and what have I got?
+n9|N|3.4|A hundred and eight thousand.

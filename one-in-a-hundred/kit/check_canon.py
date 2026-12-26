@@ -15,11 +15,12 @@ k=e['counter_start'];d=0
 for x in e['kills']:
     k+=x
     if k>=100 and not e.get('drop_exception'):k-=100;d+=1 # with a drop_exception the counter goes on past 100 (episodes 36 to 38, planned)
+if e.get('reset'):k=0 # a real drop after a run past 100 (episode 39): the counter goes to 0
 if k!=e['counter_end']:bad.append(f"kills add up to counter {k}, not {e['counter_end']}")
 if d!=len(e['drops']) and not e.get('drop_exception'):bad.append(f"{d} drops earned but {len(e['drops'])} listed (if the story breaks the rule on purpose, add drop_exception with the reason)")
 for g in e['gear_on']+e['drops']:
     if g not in C['gear']:bad.append(f'{g} is not described in "gear"')
-tot=3+sum(C['gear'][g]['power'] for g in e['gear_on'] if g in C['gear'])+sum(s['power'] for s in C['skills'].values() if s['from']<=n and not (s.get('to') and s['to']<n))
+tot=3+sum(C['gear'][g]['power']+C['gear'][g].get('per_kill',0)*e['counter_end'] for g in e['gear_on'] if g in C['gear'])+sum(s['power'] for s in C['skills'].values() if s['from']<=n and not (s.get('to') and s['to']<n))
 if tot!=e['power_end']:bad.append(f"3 + gear + skills = {tot}, but power_end is {e['power_end']}")
 slots=[C['gear'][g]['slot'] for g in e['gear_on'] if g in C['gear']]
 if len(slots)!=len(set(slots)):bad.append('two items in one slot')

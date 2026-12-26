@@ -95,9 +95,19 @@
    "name": "Tuppence (the collector)",
    "id": "SDARFhQygpPvpLh7Ad1B",
    "how": "nervous, awkward, very polite, a little crack in his voice, whispers when he is frightened. From episode 38."
+  },
+  "U": {
+   "name": "The Triangle",
+   "id": "M5t0724ORuAGCh3p3DUR",
+   "how": "small, polite, shy, very proud of his one note. From episode 39."
+  },
+  "V": {
+   "name": "The Knocker (the door of floor 40)",
+   "id": "xru6qZB94sJdkyqP12qN",
+   "how": "snooty English butler, bored, suddenly charming when your power is high enough. From episode 40."
   }
  },
- "guest_letters": "E F G H I J K O P Q S are taken. Next guests: U V W. Add them here with a voice id the first time they speak, and keep that voice for ever.",
+ "guest_letters": "E F G H I J K O P Q S U V are taken. Next guests: W X Y. Add them here with a voice id the first time they speak, and keep that voice for ever. (The boy with two swords is letter B.)",
  "looks": {
   "Levi": "always tib() from kit/lib.js: purple hat with cream bobble, red scarf, teal coat, yellow patch. New gear is drawn ON TOP and then stays on in every later episode until lost.",
   "Nib": "always nib(). Flies on the left near Levi.",
@@ -179,7 +189,13 @@
   "Moths": "moth() in kit/more.js. As big as a car, one big spotted wing, feathery feelers. c 0 brown, 1 purple, 2 green. fl 1 = feelers flat = it is about to dive. Floor 38, power 450,000 each. mball() are the giant mothballs.",
   "Tuppence": "tupp() in kit/more.js. The Bank's collector, voice S. About as big as Latch: grey mole face, pink nose, big round glasses, dark red cap, green suit made of nothing but pockets, white gloves. Shy and polite. Goes bright red (red 0-1).",
   "The hidden pocket up close": "zipgap() in kit/more.js: a gold zip in the air that opens like a mouth, dark with gold sparkles inside. hidpock() is the same thing small. Just before it opens, the air goes wrinkly.",
-  "Merry-go-round Boots": "hoofb() in kit/life.js: gold with a white star, pink and white striped cuff, red hoof. Drawn by tib() when window.HOOFS is set."
+  "Merry-go-round Boots": "hoofb() in kit/life.js: gold with a white star, pink and white striped cuff, red hoof. Drawn by tib() when window.HOOFS is set.",
+  "Floor 39": "hall39() in kit/more.js: a red and gold concert hall, rows of empty seats, a big ring of music stands round a small round stand for the Conductor. v 0 the whole hall, 1 on the stage, 2 the ring from above.",
+  "The Orchestra": "inst(k) in kit/more.js: instruments that play themselves, with eyes and teeth. k 0 trombone, 1 drum, 2 violin, 3 cymbals, 4 tuba, 5 trumpet. Floor 39, power 500,000 each. They all watch the Conductor's stick and never look at anything else: that is their tell.",
+  "The Conductor": "condr() in kit/more.js: a tall wooden metronome in a black tailcoat, with a white bow tie and a white stick. He never speaks. Floor 39, power 500,000. He beats one, two, three, four and always hits on four.",
+  "The Triangle": "trian() in kit/more.js, voice U. A little silver triangle with big eyes at the very back of the Orchestra. He waited a hundred years for his one note (bar two hundred and fifty). He is not a kill, he is a friend, and he still lives on floor 39.",
+  "The Knocker": "knck() in kit/more.js, voice V: the door of floor 40, dark green with a gold lion's face that holds the ring in its mouth and talks. A sign says POWER 900,000 OR OVER.",
+  "Gerald": "snail() in kit/more.js. A small snail, power one, blue shell. He was on the last step of floor 40. Mab carries him on her head from the end of episode 40."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -209,7 +225,7 @@
    "power": 0,
    "from": 1,
    "to": 1,
-   "does": "Mum's wooden spoon. Cracked at slime 50. He still keeps it in his coat. In episode 30 it was the only thing Mr Tender could not take: 'This one is not mine. It never dropped.' He gave it back. From episode 31 it is Levi's only weapon again (tspoon() in kit/more.js shows the crack).",
+   "does": "Mum's wooden spoon. Cracked at slime 50. He still keeps it in his coat. In episode 30 it was the only thing Mr Tender could not take: 'This one is not mine. It never dropped.' He gave it back. From episode 31 it is Levi's only weapon again (tspoon() in kit/more.js shows the crack). From episode 39 the spoon is back in his coat: the Hundredth Blade is his weapon. He still uses the spoon when he does not want to hurt anything.",
    "looks": "weapon(0)",
    "beats": "the big slime of floor 31, power 220,000, by being gentle (episode 31)"
   },
@@ -289,6 +305,17 @@
    "does": "They gallop as fast as a painted horse, but only round and round in a circle, with whatever is in the middle staying in the middle. They cannot run in a straight line, so you cannot run away in them. They stop when he stops wanting to run. They do not fly and they do not kick. In episode 38 Levi could not run away from Mr Tender's hand, so he ran round it, and tied its sleeve to a coat stand in a bow. They dropped from the big gold horse, kill number 100 in episode 36, and Tuppence kept them in his pocket because he wanted one go.",
    "looks": "hoofb() in kit/life.js. Put window.HOOFS=0; at the top of shots.js in every episode from 39 on. Then Levi always wears them.",
    "beats": "one of Mr Tender's four hands (tied up, not beaten)"
+  },
+  "Hundredth Blade": {
+   "rarity": "Mythic",
+   "slot": "weapon",
+   "power": 8000,
+   "per_kill": 8000,
+   "from": 39,
+   "to": null,
+   "does": "It is a letter opener that counts. Power 8,000 when nothing has been beaten since Levi's last drop, and 8,000 more for every kill on the counter (a boss counts as 50). So at 99 it is 800,000. It really grows: at 0 it is as long as a spoon, at 99 it is as long as a bus. It never gets heavier for Levi. It cuts straight through anything weaker than he is; stronger things still have to be tapped, read or tricked. The moment something drops for him, the counter goes to 0 and it is a letter opener again. That is why Mr Tender went pale at 250: if he steals Levi's drops, the counter never goes back and the blade gets stronger; if he does not steal them, Levi gets his drops. It has no off switch either: anything that dies on it counts, even a snail. (Remember this for episode 56: stopping on ninety-nine on purpose.)",
+   "looks": "hblade(k) in kit/more.js, k = kills on the counter 0 to 99: silver blade with red lines like a ruler (every tenth line longer), gold guard shaped like an envelope with a red wax seal, red handle. window.BLADE=t=>kills makes weapon(4) the right size.",
+   "beats": "thirty-seven moths, four painted horses, three Garden Mantises, the four fifteen train (440,000), four slimes, a Biter (episode 40)"
   }
  },
  "skills": {
@@ -501,9 +528,20 @@
   "Tuppence is the Bank's collector. He had kept one thing back: the Merry-go-round Boots from kill number 100. 'I only wanted one go.' So Levi's luck never ran out. 'It was in his pocket.' Levi made him say it properly: 'Delivery for Levi?'",
   "The boots were handed back, they did not drop, so the counter did not go back to 0. Levi's power is 100,000 (3 + 99,997).",
   "Mr Tender put a hand through the pocket: 'Those are mine, I think.' Levi ran round it in the boots and tied it to a coat stand in a bow. 'Ah.' It is the first time anybody has ever got anything back from him. Latch spat out Rook's bear, which is now stuck in the zip on floor 38, so that pocket cannot open. 'He's very good at being in the way.'",
-  "Episode 38 ends with Tuppence: 'He told me one thing. Never let that boy get to two hundred and fifty.' 'What happens at two hundred and fifty?' 'He won't say. He just goes pale.' Nib: 'You're on two hundred and nine.' Episode 39 starts right there. Rook is with them. What Tuppence does next has not been said yet."
+  "Episode 38 ends with Tuppence: 'He told me one thing. Never let that boy get to two hundred and fifty.' 'What happens at two hundred and fifty?' 'He won't say. He just goes pale.' Nib: 'You're on two hundred and nine.' Episode 39 starts right there. Rook is with them. What Tuppence does next has not been said yet.",
+  "Episode 39: floor 39 is a concert hall, the loudest floor in the Stack. The Orchestra's instruments play themselves (power 500,000 each). Rook said 'Mind the trombone' and Levi heard 'a cinnamon bun'. Nib had to write 'No drop' on paper.",
+  "The whole Orchestra watches the Conductor's stick, so Levi watched it too. Forty instruments and the Conductor, 41 kills, counter 250. The Merry-go-round Boots were just right because an orchestra sits in a circle: he ran round it with the spoon, like a stick along railings (39 kills in one lap).",
+  "At 250 the whole floor went silent and nothing happened. Then the Triangle, who had been counting for a hundred years, played his only note. Ting. And the Hundredth Blade dropped.",
+  "Mr Tender opened a new pocket and tried to take it himself ('I'll take that, thank you'). Tuppence zipped it shut on his fingers: 'No. That one's his.' Mr Tender said 'Ow.' Tuppence has now chosen Levi's side. He stays on floor 39 with the Triangle, where nobody will look for him.",
+  "The Hundredth Blade is a letter opener. Levi is a delivery boy, so it suits him. Nib said 'Drop' again.",
+  "Episode 39 ends at the door of floor 40: power 900,000 or over. Levi has 108,000.",
+  "Episode 40: the Knocker would not let Levi in ('Levi who?' 'A hundred and eight thousand.'), and nobody was left on floor 39, so they walked back up ten floors, past everything he had crept past with a spoon. Floor 38: 37 moths, tapped one by one, and the blade grew every time (power 404,000). Floor 37: the sun has come out since the umbrellas went. Floor 36: 4 painted horses. Floor 35: 3 mantises, for Rook's sandwich. Floor 34: a second train, the four fifteen, power 440,000, exactly on time; Levi just held the blade out and it split in two halves (a train counts as fifty). Floor 33: on tiptoes, Norman is still asleep. Floor 32: he cut a hole in the brick wall where the stairs used to be. Floor 31: 4 slimes, gently. Floor 30: one Biter. 99 kills, power exactly 900,000.",
+  "If he gets to a hundred something drops and the blade goes back to being a letter opener. So he had to walk all ten floors down again without beating anything, with all the other Biters chasing him. On floor 33 everybody went on tiptoes, even the Biters.",
+  "On the very last step was a snail, power one. Levi's foot was already on its way down. Mab picked the snail up. He is called Gerald, and he comes with them.",
+  "The Knocker let Levi in ('Oh. Do come in.') and shut the door on the Biters ('Not you.').",
+  "Episode 40 ends just inside floor 40: thousands of people, and at the front the boy with two swords, who only has one: 'Somebody's pinched my sword.' Every one of them holds up something with its other half missing (one glove, half a pair of scissors, a hat with no top). Nib: 'Levi. Look at their hands.' Episode 41 starts right there. The counter is on 99."
  ],
- "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Episode 27: 1 kill (100, Second Shadow drops, counter 0, power 100,000). Episode 28: 8 small ones and a boss (58). Plan: the boss in episode 29 counts 50, passes 100 and drops the Moonsplitter (Legendary weapon, replaces the Anchor's 14,000). For power to end on exactly 350,000 with Lightning Step still working, the Moonsplitter must be power 264,000. Episode 29: the grub (50) made 108, the Moonsplitter dropped, counter 8, power 350,000. Episode 30: 20 kills (28), no drop, all gear taken, power 3. Episode 31: a slime, no more than a few kills; the counter keeps going from 28 and must be past 100 with no drop in episode 36, 199 in 37 and about 250 in 39. Episode 31: 1 kill (29). Episode 32: 2 kills (31). Episode 33: 12 kills (43). Episode 34: 50 (93), no drop. Episode 35: a few kills at most (it must stay under 100). Episode 36: passes 100 and ends on 101 with NO drop. The rule book check will ask for drop_exception there: Mr Tender is still stealing (do not wrap the counter to 0; the bar may show more than 100). Episode 35: 3 kills (96). Episode 36: 5 kills (101), no drop, drop_exception used: from here the counter does not wrap until the next real drop (episode 39). Episode 37 should end on 199. Episode 37: 98 kills (199), no drop. Episode 38: 10 kills (209), no drop; the Merry-go-round Boots from kill 100 are handed back, which is a return and not a drop, so the counter goes on. Episode 39: 41 more kills make 250, then the real drop. For power to end on exactly 900,000 in episode 40 with the boots still on (100,000), the Hundredth Blade must reach power 800,000 by then.",
+ "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Episode 27: 1 kill (100, Second Shadow drops, counter 0, power 100,000). Episode 28: 8 small ones and a boss (58). Plan: the boss in episode 29 counts 50, passes 100 and drops the Moonsplitter (Legendary weapon, replaces the Anchor's 14,000). For power to end on exactly 350,000 with Lightning Step still working, the Moonsplitter must be power 264,000. Episode 29: the grub (50) made 108, the Moonsplitter dropped, counter 8, power 350,000. Episode 30: 20 kills (28), no drop, all gear taken, power 3. Episode 31: a slime, no more than a few kills; the counter keeps going from 28 and must be past 100 with no drop in episode 36, 199 in 37 and about 250 in 39. Episode 31: 1 kill (29). Episode 32: 2 kills (31). Episode 33: 12 kills (43). Episode 34: 50 (93), no drop. Episode 35: a few kills at most (it must stay under 100). Episode 36: passes 100 and ends on 101 with NO drop. The rule book check will ask for drop_exception there: Mr Tender is still stealing (do not wrap the counter to 0; the bar may show more than 100). Episode 35: 3 kills (96). Episode 36: 5 kills (101), no drop, drop_exception used: from here the counter does not wrap until the next real drop (episode 39). Episode 37 should end on 199. Episode 37: 98 kills (199), no drop. Episode 38: 10 kills (209), no drop; the Merry-go-round Boots from kill 100 are handed back, which is a return and not a drop, so the counter goes on. Episode 39: 41 more kills make 250, then the real drop. For power to end on exactly 900,000 in episode 40 with the boots still on (100,000), the Hundredth Blade must reach power 800,000 by then. Episode 39: 41 kills made 250, then the Hundredth Blade dropped and the counter went to 0, power 108,000 (100,000 + 8,000). Episode 40: 99 kills, no drop, counter 99, power 900,000 (the blade is 8,000 + 8,000 for each kill). From here power goes up by 8,000 with every kill and falls when something drops: work it out every time (kit/check_canon.py does). The next kill is number 100, so something must drop (plan: Tide Boots in episode 43; episodes 41 and 42 need no kills, or the drop has to come sooner).",
  "log": [
   {
    "ep": 1,
@@ -1200,6 +1238,47 @@
     "Merry-go-round Boots"
    ],
    "drop_exception": "Planned for 38: the collector takes the drop. The Merry-go-round Boots are the stolen drop from kill 100 handed back, which is a return and not a new drop, so the counter goes on until the real drop at 250 (episode 39)."
+  },
+  {
+   "ep": 39,
+   "power_start": 100000,
+   "power_end": 108000,
+   "counter_start": 209,
+   "counter_end": 0,
+   "kills": [
+    1,
+    39,
+    1
+   ],
+   "drops": [
+    "Hundredth Blade"
+   ],
+   "gear_on": [
+    "Merry-go-round Boots",
+    "Hundredth Blade"
+   ],
+   "drop_exception": "Planned for 39: the counter had gone past 100 because the drops were being stolen. At 250 the real drop comes and the counter goes to 0.",
+   "reset": true
+  },
+  {
+   "ep": 40,
+   "power_start": 108000,
+   "power_end": 900000,
+   "counter_start": 0,
+   "counter_end": 99,
+   "kills": [
+    37,
+    4,
+    3,
+    50,
+    4,
+    1
+   ],
+   "drops": [],
+   "gear_on": [
+    "Merry-go-round Boots",
+    "Hundredth Blade"
+   ]
   }
  ]
 }

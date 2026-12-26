@@ -1,0 +1,57 @@
+h1|T|0.4|I'm on ninety-nine. And if I so much as step on a snail, I lose everything.
+n0|N|0.7|Don't. Move.
+s1|T|0.5|So, there's a door on floor forty. And it's very fussy.
+s2|T|0.4|I said, knock knock.
+v1|V|0.3|Who's there?
+s3|T|0.3|Levi.
+v2|V|0.3|Levi who?
+n1|N|0.4|A hundred and eight thousand.
+v3|V|0.7|Nine hundred thousand, or over. Goodbye.
+s4|T|0.5|Now, this letter opener gets stronger with every monster I beat. But there was nobody left on floor thirty-nine.
+r1|R|0.4|Then we go up.
+s5|T|0.6|So we went back. Past everything I'd had to creep past with a spoon.
+e1|T|0.4|Floor thirty-eight. Moths. And I already knew how to read a moth.
+e2|T|1.0|Tap. Tap. Tap. And every time, it grew.
+n2|N|0.5|Thirty-seven.
+e3|T|0.6|And that's not a letter opener any more.
+e4|T|0.4|Floor thirty-seven. It's lovely now.
+c1|C|0.5|The sun's come out!
+e5|T|1.0|Floor thirty-six. The horses remembered me.
+n3|N|0.5|Forty-one.
+e6|T|0.4|Floor thirty-five. And Rook has never forgotten about his sandwich.
+r2|R|0.9|Those three.
+n4|N|0.5|Forty-four.
+t1|T|0.5|Floor thirty-four. And there was another train.
+n5|N|0.4|The four fifteen. Power, four hundred and forty thousand.
+t2|T|1.7|Last time, I needed an anchor, a ladle and a bridge. This time, I just held it out.
+n6|N|0.6|Trains count as fifty. Ninety-four.
+g1|T|1.3|Floor thirty-three. Shoes off.
+g2|T|1.2|Floor thirty-two. There used to be some stairs here.
+g3|T|0.7|Floor thirty-one. Slimes. You have to be gentle with slimes.
+n7|N|0.4|Ninety-eight.
+g4|T|0.9|And floor thirty. Just one Biter.
+n8|N|0.6|Ninety-nine. Power, nine hundred thousand.
+k1|T|0.5|I've never been so strong in my whole life.
+n9|N|0.5|Now don't touch anything.
+k2|T|0.6|Because when I get to a hundred, something drops. And then it goes straight back to being a letter opener.
+k3|T|0.4|And that's when all the other Biters woke up.
+c2|C|0.6|Run!
+d1|T|0.5|Have you ever tried to not hit anything, with a sword as big as a bus?
+d2|T|0.5|I jumped over the slimes. I said sorry to a horse. I've never worked so hard to keep a moth alive.
+d3|T|1.6|And on floor thirty-three, everybody went on tiptoes. Even the Biters.
+d4|T|0.6|And then, on the very last step, there was a snail.
+n10|N|0.4|Power, one.
+d5|T|1.2|And my foot was already on its way down.
+m1|M|0.4|Hello, you.
+d6|T|0.4|And Mab picked him up.
+m2|M|0.6|He's called Gerald.
+d7|T|0.4|So I put my foot down. And I said, knock knock.
+v4|V|0.3|Who's there?
+n11|N|0.5|Nine hundred thousand.
+v5|V|1.0|Oh. Do come in.
+v6|V|0.6|Not you.
+z1|T|0.5|And floor forty was full of people. Thousands of them.
+z2|T|0.5|And right at the front was the boy with two swords. And he only had one.
+b1|B|0.6|Somebody's pinched my sword.
+z3|T|0.4|I said, who else has lost something?
+n12|N|3.4|Levi. Look at their hands.
