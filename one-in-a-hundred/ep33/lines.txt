@@ -1,0 +1,42 @@
+h1|T|0.3|If this giant wakes up, he's going to eat us.
+h2|T|0.45|And Latch has got the hiccups.
+c1|C|0.9|Hic!
+s1|T|0.4|There was a brick wall behind us. And a giant in front of us, asleep on the only stairs. And one of his eyes was open.
+s2|T|0.9|So we all stood very, very still.
+s3|T|0.4|And it shut again.
+n1|N|0.4|Norman. Power, nine hundred thousand.
+s4|T|0.5|I've got power three.
+e1|T|0.4|He'd been awake for a hundred years. He can't sleep without the ticking. So when the clock upstairs stopped, that was it. And then today, somebody mended it.
+n2|N|0.3|That was you.
+e2|T|0.6|Yes. I know it was me.
+e3|T|0.9|I came down here to wake somebody up. And now I had to make sure that somebody didn't.
+a1|T|0.4|So we took our shoes off. And we climbed over his nose.
+a2|T|0.5|His head was on the stairs. And the rest of him was floor thirty-three.
+a3|T|0.8|When he breathed in, his tummy went up like a hill. And when he breathed out, we all fell down it.
+c2|C|0.6|Hic!
+a4|T|0.7|So I put a sock in it. He's got loads.
+f1|T|0.5|And then his pyjamas moved.
+n3|N|0.4|Fleas. Power, forty thousand each.
+f2|T|0.5|They were as big as dogs. There were twelve of them. And I had to fight them without making a noise.
+f3|T|3.4|So I did it on tiptoes.
+f4|T|0.5|A flea can jump really hard. But it can't change its mind. So I just showed it where to go.
+f5|T|1.0|And where it was going was the other flea.
+n4|N|0.4|Forty-three. No drop.
+f6|T|0.7|And I said, shh.
+k1|T|0.4|So we got all the way down to his toes. And there was the door. And next to the door, there was his alarm clock.
+n5|N|0.5|It goes off in ten seconds.
+k2|T|0.5|I couldn't reach the button. I couldn't hit it. And then Latch spat out his sock.
+c3|C|0.9|I'm quite hungry, actually.
+k3|T|1.1|And he swallowed it. The whole clock. And then it went off.
+k4|T|0.8|He shook. He went round and round the room. But he kept his mouth shut. And in the end, it stopped.
+k5|T|0.7|And it was lovely and quiet.
+c4|C|1.0|Hic.
+q1|Q|0.8|Is it morning?
+g1|T|0.6|His eye was as big as a door. And I was in the middle of it.
+g2|T|0.5|And I thought about my mum. When I was little and I woke up in the night, she just sat there, and tapped on my bed.
+g3|T|1.9|So I got my spoon. Tick. Tock.
+g4|T|0.7|And I said, no. It's still night time. Go back to sleep.
+q2|Q|0.9|Oh, good. Night night.
+g5|T|0.9|One day, I'm going to do that the other way round.
+z1|T|0.5|So we shut the door, really gently. And we'd done it. And then Latch went a funny colour.
+c5|C|3.3|Levi? Something's coming back up.

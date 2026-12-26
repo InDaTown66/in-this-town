@@ -1,0 +1,40 @@
+h1|T|0.4|Latch is going to be sick. And I think he's swallowed a thunderstorm.
+c1|C|0.6|I feel all crackly.
+s1|T|0.4|Floor thirty-four is a railway station. And the only way out is through the tunnel. So in we went.
+s2|T|0.4|And I said, look. There's a light at the end of it.
+n1|N|0.8|That's not the end of it.
+s3|T|0.6|It was a train. And it had teeth.
+n2|N|0.4|The Late Train. Power, five hundred thousand.
+s4|T|0.5|It's a hundred years late. And it's really, really cross about it.
+e1|T|1.5|Now, I can parry a hammer. So I thought, how hard can a train be?
+e2|T|0.5|Quite hard, it turns out.
+e3|T|0.6|It took me all the way round the floor, stuck on the front like a fly. And then I fell off, right back where I started.
+n3|N|0.4|It's coming round again. You've got one minute.
+l1|T|0.4|And Latch went, hic. And out came a sock. And another sock. And half a sandwich. And the alarm clock.
+m1|M|0.4|Is he meant to do that?
+c2|C|0.9|Stand back. There's a big one coming.
+l2|T|1.1|And out came my anchor.
+l2b|T|0.5|So for about ten seconds, I had power fourteen thousand and three. I'd missed that.
+l3|T|0.5|I gave it to him to look after. And then I lost everything, and I forgot.
+l4|T|0.4|I said, Latch, how come Mister Tender didn't take it?
+c3|C|0.8|He never looked in me. Nobody ever does.
+l5|T|0.8|I said, you're the best chest in the whole world.
+p1|T|0.5|But it only works once. One big drop. And I didn't drop it on the train.
+p2|T|1.2|I dropped it on the track.
+p3|T|0.6|And the track went up, like a ski jump. And a train has to go where the track goes.
+t1|T|1.4|So it took off.
+t2|T|0.5|And it was brilliant. And then I saw where it was going to land.
+n4|N|0.4|On us, Levi.
+c4|C|0.4|Hic!
+t3|T|0.8|And out came my ladle.
+t4|T|0.6|It was humming. I think it was pleased to see me.
+t5|T|0.5|And I remembered. Lightning only wants to go home. But if you're up in the air, and you're not touching anything, it can't get out.
+t6|T|3.6|So I swung it. One last time.
+t7|T|1.0|And it rained bits of train for about a minute.
+n5|N|0.6|Ninety-three. No drop.
+x1|T|0.6|And then the ladle stopped humming. All the lightning had gone home.
+x2|T|0.9|So now it's just a ladle. But it's a good ladle.
+z1|R|0.6|I found breakfast.
+z2|T|0.7|It was Rook. And he looked at my spoon. And he looked at my coat. And he put his sandwich down.
+z3|T|0.6|He never puts his sandwich down.
+z4|R|3.9|Levi. Who did this?

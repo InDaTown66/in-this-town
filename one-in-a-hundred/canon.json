@@ -85,9 +85,14 @@
    "name": "Auntie Plum",
    "id": "xIzR6egd3S3LJZbVW0c1",
    "how": "warm, cooing old lady, delighted by everything small. Never means any harm. From episode 25."
+  },
+  "Q": {
+   "name": "Norman (the giant)",
+   "id": "UmQN7jS1Ee8B1czsUtQh",
+   "how": "very deep, very slow, half asleep, gentle. Never cross. From episode 33."
   }
  },
- "guest_letters": "E F G H I J K O P are taken. Next guests: Q S U V W. Add them here with a voice id the first time they speak, and keep that voice for ever.",
+ "guest_letters": "E F G H I J K O P Q are taken. Next guests: S U V W. Add them here with a voice id the first time they speak, and keep that voice for ever.",
  "looks": {
   "Levi": "always tib() from kit/lib.js: purple hat with cream bobble, red scarf, teal coat, yellow patch. New gear is drawn ON TOP and then stays on in every later episode until lost.",
   "Nib": "always nib(). Flies on the left near Levi.",
@@ -147,7 +152,11 @@
   "Floor 32": "clockin() in kit/more.js: the inside of a clock. Dark blue-green walls, brass wheels (bcog()), wooden floor. dial() is the clock face; from inside, the numbers are the wrong way round.",
   "The Strikers": "striker() in kit/more.js, hammers are hamr(). Two painted tin men, one red (c:0) and one blue (c:1), tall hats with a gold star, big black moustaches, a wind-up key in the back. Power 300,000 each. Floor 32.",
   "The cuckoo": "cuckoo() in kit/more.js. Blue-green bird with a pink crest. Lives in a little house in the clock on floor 32 and does not like visitors.",
-  "The giant on the stairs": "gsleep() in kit/more.js. A huge shaggy purple head with a pink snout, two small tusks and big ears, asleep on the stairs down to floor 33. At the very end of episode 32 one yellow eye opens a tiny bit (e:'peep')."
+  "Norman": "gsleep() in kit/more.js: the giant on the stairs from the end of episode 32. Purple shaggy head, pink snout, two tusks. e:'open' (op 0-1) awake, e:'doze'. His eye close up is neye(), his name on his pyjama pocket is npocket(), voice Q. Blue and white striped pyjamas. Power 900,000. Gentle and very sleepy.",
+  "Floor 33": "nbed() in kit/more.js: Norman's bedroom, night-blue wallpaper with stars (nstars()). His head is on the stairs and the rest of him is the floor. v 0 all of it, 1 on top of his tummy (stand people at tumy(x,br)), 2 his toes and the door.",
+  "Fleas": "flea() in kit/more.js. Brown, stripy, as big as dogs, long back legs. Floor 33, power 40,000 each.",
+  "Norman's alarm clock": "alrm() in kit/more.js. Red, two gold bells.",
+  "Latch's sock": "sockp() in kit/more.js (pink; other colours for the others)."
  },
  "rules": [
   "Levi: 1 kill in 100 drops loot. Everyone else: 1 in 10.",
@@ -167,7 +176,7 @@
    "power": 840,
    "from": 1,
    "to": 16,
-   "does": "Hums, sparks and has no off switch. One big swing calls down one lightning strike. The strike does nothing to metal enemies: they drink it, glow gold and get faster. While metal things are charged, the ladle pulls all nearby metal towards it. If the ladle touches something that runs into the ground, all the charge flies out through it ('lightning isn't angry, it just wants to go home'). Levi learned that last part in episode 2 and can use it again. In episode 3 Latch spat it through a wardrobe of power 1,100, a wall and a man's sandwich. In episode 10 Levi learned the opposite trick: if the enemy is in mid-air and touching nothing, the lightning cannot go home, so it all stays inside. That is how it beat the Mine Mother (power 9,000). Wood does not carry it: lightning only makes a wooden gate warm (episode 14). Lightning bounces off mirrors and comes back (episode 15). At the end of episode 16 Levi gave it to Latch to look after: it is inside him, unharmed, and he can spit it out once (planned for episode 34).",
+   "does": "Hums, sparks and has no off switch. One big swing calls down one lightning strike. The strike does nothing to metal enemies: they drink it, glow gold and get faster. While metal things are charged, the ladle pulls all nearby metal towards it. If the ladle touches something that runs into the ground, all the charge flies out through it ('lightning isn't angry, it just wants to go home'). Levi learned that last part in episode 2 and can use it again. In episode 3 Latch spat it through a wardrobe of power 1,100, a wall and a man's sandwich. In episode 10 Levi learned the opposite trick: if the enemy is in mid-air and touching nothing, the lightning cannot go home, so it all stays inside. That is how it beat the Mine Mother (power 9,000). Wood does not carry it: lightning only makes a wooden gate warm (episode 14). Lightning bounces off mirrors and comes back (episode 15). At the end of episode 16 Levi gave it to Latch to look after: it is inside him, unharmed, and he can spit it out once.",
    "looks": "weapon(1): gold ladle, blue bowl with a lightning bolt",
    "beats": "one hit killed the Slime King, power 800"
   },
@@ -414,7 +423,14 @@
   "Levi hid in a cupboard that was the cuckoo's house. She threw him out.",
   "Levi said 'He took everything. I've got nothing left.' Nib said 'You've got your hands. They've been swinging things for thirty-one floors. I counted.' At nine o'clock his hand tapped a hammer aside without thinking: that was the Parry. 'It's just like posting letters.'",
   "At twelve he tapped eleven hammers away, then stood in the middle and sent the last two into each other. 2 kills, 31, no drop. Power still 3.",
-  "At the end of episode 32 the stairs up have gone (a brick wall), so they cannot go back, and a giant is asleep on the stairs down. Nib: 'Something's asleep on those.' Episode 33 starts right there. One of its eyes opened a little."
+  "At the end of episode 32 the stairs up have gone (a brick wall), so they cannot go back, and a giant is asleep on the stairs down. Nib: 'Something's asleep on those.' Episode 33 starts right there. One of its eyes opened a little.",
+  "Episode 33: the giant is called Norman. He had been awake for a hundred years because he cannot sleep without the ticking, and the clock on floor 32 had stopped. Levi mended it, so Norman had only just fallen asleep. The open eye at the end of episode 32 shut again.",
+  "Levi: 'I came down here to wake somebody up. And now I had to make sure that somebody didn't.'",
+  "Latch had the hiccups. Levi put a sock in him. They took their shoes off and walked over Norman from nose to toes.",
+  "The fleas on floor 33 (power 40,000 each, twelve of them) cannot change direction once they have jumped, so Levi tapped each one aside with the Parry into the next one, in silence. 12 kills, 43, no drop. Power 3.",
+  "Norman's alarm clock was about to go off. Latch swallowed it whole and kept his mouth shut while it rang.",
+  "Norman woke up at one small hiccup and asked 'Is it morning?' Levi's mum used to sit and tap on his bed when he woke in the night, so Levi tapped tick, tock with his spoon and told him it was still night. Norman said 'Oh, good. Night night.' He is not a kill. Levi about his mum: 'One day, I'm going to do that the other way round.'",
+  "Episode 33 ends just through the door to the stairs: Latch goes a funny colour and says 'Levi? Something's coming back up.' There is lightning in his mouth."
  ],
  "counter_plan": "Episode 2: 41 kills (50 to 91). Episode 3: up to 98. Episode 4: ends stuck on 99. Episode 5: 100th kill drops Bat Boots (Epic), back to 0. Episode 7: 63 kills. Episode 10: boss counts 50, passes 100, Miner's Lamp Hat drops, power ends on exactly 6,200. Later power marks are in the series plan and must be hit exactly. Episode 11: 3 kills (47). Episode 12: 22 kills (69). Episode 13: 31 kills, Rabbit Gloves drop, back to 0, power 7,840. For episode 16 to end on exactly 21,000 the Anchor of the Sky must be power 14,000 (it replaces the ladle's 840). Episode 14: 8 kills (8). Episode 15: 44 kills (52). Episode 16: 50 (102, Anchor drops, counter 2, power 21,000). Episode 17: 20 (22). Episode 18: 33 (55). Episode 19: none (55). Episode 20: 50 (105, Champion's Coat drops, counter 5, power 48,000). Episode 21: 18 kills (23). Episode 22: 70 (93). Episode 23: 4 kills (97), set power Lightning Step, power 60,000. Episode 24: 1 kill (98). Episode 25: 1 kill (99). Episode 26: none (99). Episode 27: 1 kill (100, Second Shadow drops, counter 0, power 100,000). Episode 28: 8 small ones and a boss (58). Plan: the boss in episode 29 counts 50, passes 100 and drops the Moonsplitter (Legendary weapon, replaces the Anchor's 14,000). For power to end on exactly 350,000 with Lightning Step still working, the Moonsplitter must be power 264,000. Episode 29: the grub (50) made 108, the Moonsplitter dropped, counter 8, power 350,000. Episode 30: 20 kills (28), no drop, all gear taken, power 3. Episode 31: a slime, no more than a few kills; the counter keeps going from 28 and must be past 100 with no drop in episode 36, 199 in 37 and about 250 in 39. Episode 31: 1 kill (29). Episode 32: 2 kills (31).",
  "log": [
@@ -1018,6 +1034,35 @@
    "kills": [
     1,
     1
+   ],
+   "drops": [],
+   "gear_on": []
+  },
+  {
+   "ep": 33,
+   "power_start": 3,
+   "power_end": 3,
+   "counter_start": 31,
+   "counter_end": 43,
+   "kills": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "drops": [],
+   "gear_on": []
+  },
+  {
+   "ep": 34,
+   "power_start": 3,
+   "power_end": 3,
+   "counter_start": 43,
+   "counter_end": 93,
+   "kills": [
+    50
    ],
    "drops": [],
    "gear_on": []

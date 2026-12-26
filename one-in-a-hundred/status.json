@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 32,
+  "after_episode": 33,
   "power": 3,
-  "weapon": "Mum's wooden spoon. No gear: Mr Tender took everything in episode 30. The ladle and the anchor are safe inside Latch",
-  "kills_since_drop": 31,
-  "next_floor": 33
+  "weapon": "Mum's wooden spoon, and the Parry. No gear. The ladle and the anchor are inside Latch",
+  "kills_since_drop": 43,
+  "next_floor": 34
  },
  "episodes": [
   {
@@ -467,10 +467,22 @@
     "tiktok": null,
     "youtube": null
    }
+  },
+  {
+   "n": 33,
+   "file": "ep33.mp4",
+   "approved": false,
+   "title": "DON'T wake him up. And somebody's got HICCUPS",
+   "cover_ms": 123300,
+   "instagram_caption": "If this giant wakes up, he's going to eat us. And Latch has got the hiccups. 🤫\n\nOne in a Hundred – Episode 33 of 60\nA whole fight. In total silence. On tiptoes.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
  "making": {
-  "33": "started 2026-12-26 04:50 UK",
   "34": "started 2026-12-26 04:50 UK"
  }
 }
