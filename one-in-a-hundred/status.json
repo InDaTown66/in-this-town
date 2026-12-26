@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 36,
+  "after_episode": 37,
   "power": 3,
   "weapon": "Mum's wooden spoon, the Parry and Read the Swing. No gear. The ladle (power 0) is in his coat",
-  "kills_since_drop": 101,
-  "next_floor": 37
+  "kills_since_drop": 199,
+  "next_floor": 38
  },
  "episodes": [
   {
@@ -519,10 +519,22 @@
     "tiktok": null,
     "youtube": null
    }
+  },
+  {
+   "n": 37,
+   "file": "ep37.mp4",
+   "approved": false,
+   "title": "98 UMBRELLAS want him dead. He's got a spoon",
+   "cover_ms": 2900,
+   "instagram_caption": "199 monsters. Not one drop. And now it's raining. Indoors. ☔\n\nOne in a Hundred – Episode 37 of 60\nEvery door is number 13. Every umbrella wants a fight.\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
  "making": {
-  "37": "started 2026-12-26 16:55 UK",
   "38": "started 2026-12-26 16:55 UK"
  }
 }
