@@ -1,10 +1,10 @@
 {
  "state": {
-  "after_episode": 37,
-  "power": 3,
-  "weapon": "Mum's wooden spoon, the Parry and Read the Swing. No gear. The ladle (power 0) is in his coat",
-  "kills_since_drop": 199,
-  "next_floor": 38
+  "after_episode": 38,
+  "power": 100000,
+  "weapon": "Mum's wooden spoon, the Parry and Read the Swing. Gear: Merry-go-round Boots (99,997). The ladle (power 0) is in his coat",
+  "kills_since_drop": 209,
+  "next_floor": 39
  },
  "episodes": [
   {
@@ -532,9 +532,20 @@
     "tiktok": null,
     "youtube": null
    }
+  },
+  {
+   "n": 38,
+   "file": "ep38.mp4",
+   "approved": false,
+   "title": "He finally CAUGHT the thief. He's wearing nothing but pockets",
+   "cover_ms": 94600,
+   "instagram_caption": "Somebody's been stealing his loot since he was six. Today he grabbed the hand. 🤏👢\n\nOne in a Hundred – Episode 38 of 60\nDelivery for Levi!\n\nFollow for the next floor ⚔️\n\n#animation #rpg #loot #gaming #story",
+   "posted": {
+    "instagram": null,
+    "tiktok": null,
+    "youtube": null
+   }
   }
  ],
- "making": {
-  "38": "started 2026-12-26 16:55 UK"
- }
+ "making": {}
 }

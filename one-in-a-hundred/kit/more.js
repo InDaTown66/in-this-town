@@ -254,7 +254,7 @@ const champ=(t,o={})=>{const n=o.n??1,N=Math.round(84*n),L=o.arml||[-330,-470,-3
 const margaret=(o={})=>{guy({coat:'#c97a9f',cd:'#a35a80',pants:'#6a4a6a',hs:'long',hair:'#d9d5de',skin:'#f0cdb0',specs:1,e:'happy',...o});P('M-60 -430 L-68 -494 L-30 -462 L0 -506 L30 -462 L68 -494 L60 -430Z','#ffc94a',7)};
 //@gcard
 // loot card for anything: gcard(t,t0,'LEGENDARY!','NAME','Power +1','Dropped by: x',draw,colour)
-const gcard=(t,t0,rar,name,pow,by,f,c='#ffc94a',odds='ODDS: 1 IN 1,000')=>{const u=back((t-t0)*3.4);if(t<t0)return;X.save();X.translate(540,760);X.scale(u,u);X.rotate(.03*sin(t*2.4));rays(0,0,c,18,t*.35,.13);rr(-380,-420,760,800,36,'#fbeccb',11);rr(-380,-420,760,132,36,c,11);tx(rar,0,-352,82,K);rr(-260,-260,520,350,28,'#39305e',8);X.save();X.beginPath();X.roundRect(-256,-256,512,342,26);X.clip();f();X.restore();tx(name,0,142,name.length>15?56:62,K);tx(pow,0,212,50,'#2f9d6e');tx(by,0,274,34,'#6a5a73');rr(-250,308,500,50,25,'#c93f4b',6);tx(odds,0,335,32,'#fff');X.restore()};
+const gcard=(t,t0,rar,name,pow,by,f,c='#ffc94a',odds='ODDS: 1 IN 1,000')=>{const u=back((t-t0)*3.4);if(t<t0)return;X.save();X.translate(540,760);X.scale(u,u);X.rotate(.03*sin(t*2.4));rays(0,0,c,18,t*.35,.13);rr(-380,-420,760,800,36,'#fbeccb',11);rr(-380,-420,760,132,36,c,11);tx(rar,0,-352,82,K);rr(-260,-260,520,350,28,'#39305e',8);X.save();X.beginPath();X.roundRect(-256,-256,512,342,26);X.clip();f();X.restore();tx(name,0,142,name.length>18?48:name.length>15?56:62,K);tx(pow,0,212,50,'#2f9d6e');tx(by,0,274,34,'#6a5a73');rr(-250,308,500,50,25,'#c93f4b',6);tx(odds,0,335,32,'#fff');X.restore()};
 
 //@edge
 // like P but with any outline colour: edge(path, fill, outline, width)

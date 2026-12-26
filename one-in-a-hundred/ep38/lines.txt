@@ -1,0 +1,50 @@
+h1|T|0.4|Somebody's been stealing my loot since I was six. And I've just grabbed his hand.
+p0|S|0.7|Could you let go, please?
+s1|T|0.4|So, Nib had heard a zip. And I thought, that's easy. We'll just look for a zip.
+s2|T|0.7|Floor thirty-eight is a cloakroom.
+n1|N|0.5|That's about a million zips.
+s3|T|0.4|The coats are as big as churches. And they've all got pockets.
+c1|C|0.6|I found a toffee!
+e1|T|0.5|And where you get coats, you get moths.
+n2|N|0.5|Moths. Power, four hundred and fifty thousand each.
+e2|T|0.9|One of them ate a whole coat. Buttons and everything.
+f1|T|0.5|But a moth's easy to read. Just before it dives, its feelers go flat.
+f2|T|1.2|So I gave it a tap, into the mothballs.
+n3|N|0.5|Two hundred. No drop.
+f3|T|1.4|And I said, shh. Listen.
+f4|T|0.5|And there was no zip. Because that one really was nothing.
+g1|T|0.5|Everybody gets one in ten. So nine times, it's nothing. And then one time, it's something, and somebody takes it.
+r1|R|0.6|Then do not watch the moth. Watch the thief.
+g2|T|0.7|And Rook's right. Everybody tells you, just before they do it. Even a thief.
+f5|T|0.6|So I did eight more moths. And I listened.
+n4|N|0.5|Two hundred and eight. Nothing.
+f6|T|1.0|And I didn't even look at the last one. I looked at the air.
+f7|T|0.7|And something gold fell out. And right next to it, the air went all wrinkly.
+f8|T|0.6|And a little hand came out. And I didn't grab the gold thing. I grabbed the hand.
+p1|S|0.5|Oh dear. Oh dear, oh dear.
+k1|T|0.4|He was about as big as Latch. And he was wearing nothing but pockets.
+p2|S|0.6|I'm Tuppence. I'm the collector.
+k2|T|0.4|I said, give it back.
+p3|S|0.6|I can't. It goes straight up the tube.
+k3|T|0.4|I said, what, all of them?
+p4|S|0.9|Well. Not all of them.
+k4|T|0.5|And he went bright red. And he got out a pair of boots.
+p5|S|0.7|They're from number one hundred. I only wanted one go.
+k5|T|0.8|So it did drop. My luck never ran out. It was in his pocket.
+k6|T|0.5|And I said, right. That's a delivery. So say it properly.
+p6|S|0.8|Delivery for Levi?
+n5|N|0.5|Merry-go-round Boots. Legendary. Your power's one hundred thousand.
+p7|S|0.7|They only go round in circles.
+d1|T|0.5|And then the pocket opened again. And it wasn't him.
+q1|D|0.7|Those are mine, I think.
+d2|T|0.5|Now, you can't run away in a circle.
+d3|T|1.9|So I didn't run away. I ran round him.
+q2|D|0.7|Ah.
+c2|C|0.8|Sorry, bear!
+d4|T|0.7|And Rook's right about that bear. He's very good at being in the way.
+p8|S|0.5|Nobody's ever got one back before.
+z1|T|0.5|And then Tuppence went very quiet.
+p9|S|0.6|He told me one thing. Never let that boy get to two hundred and fifty.
+z2|T|0.5|I said, why? What happens at two hundred and fifty?
+p10|S|0.6|He won't say. He just goes pale.
+n6|N|3.4|You're on two hundred and nine.

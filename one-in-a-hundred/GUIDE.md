@@ -154,3 +154,13 @@ Levi slots are 14:00 and 20:00 UK, but only 20:00 on Wednesdays and Sundays (one
 - When a figure is thrown, turn it round its middle (translate by about +215 first), not round its feet, or it flies off the picture.
 - Guest recordings: the word times in the status file were wrong by up to half a second again. Measure the loud parts first and stretch the times to fit them.
 - Two episodes together: about 2,810 credits, about 30 minutes. The library page had about 1,002 MB of 1,074 MB used afterwards: room for about 7 more videos in all.
+
+
+## Added after episodes 37 and 38 (study these as the newest examples)
+- From Episode 39 on, start shots.js with `window.HOOFS=0;` (Merry-go-round Boots, gallop only in a circle). Levi has POWER 100,000, those boots, the spoon, the Parry and Read the Swing. No other gear.
+- kit/more.js now also has: umb (umbrellas; `big:1`), ustreet and udoor (floor 37), gcoat, gzip, gzip2, cloak (floor 38), moth, mball, tupp (Tuppence, voice S), zipgap (the pocket close up; `front:1` = the lower lip in front of something). kit/life.js has hoofb (the boots). `duel` in ep37 and `dive` in ep38 are the pattern for one tap with a tell.
+- Episode 39 starts on the last line of 38: Nib, "You're on two hundred and nine." The counter does NOT wrap: 41 more kills make exactly 250 and then the real drop, the Hundredth Blade (Mythic). Rook and Tuppence are there. The bear is stuck in the zip on floor 38. Change endcard() when he gets the blade. The hats and thunder of a "silent floor" are in the plan.
+- `python3 kit/addep.py` adds one episode to the live library list without touching the other records.
+- To check only a few lines after a sound change, run check_words.py on those lines (a full check takes about 7 minutes).
+- A heart beat or wind on the start of a word hid "luck". Shots with X.transform fail: use rotate or scale.
+- Two episodes together: about 2,980 credits. SPACE: the library page is nearly full (see list_assets). About one more video fits after episode 38.
