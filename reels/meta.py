@@ -74,6 +74,10 @@ M={
 'hist37':("The bomb steered by pigeons",4.4,"Three pigeons. One bomb. The tests went well. Nobody took it seriously. 🐦💣\n\nThis is Project Pigeon, America, the Second World War.","#history #strangehistory #ww2"),
 'myth38':("The frog who drank all the water",20.0,"He drank every river. Then somebody had to make him laugh. 🐸💧\n\nThis is Tiddalik, a story of the Gunaikurnai people of south-east Australia.","#mythology #aboriginalstories #tiddalik"),
 'hist38':("The day spaghetti grew on trees",5.2,"Millions watched. Hundreds rang in. Some wanted to grow their own. 🍝🌳\n\nThis is the BBC spaghetti tree, 1 April 1957.","#history #strangehistory #aprilfools"),
+'myth39':("She picked her husband by his feet",4.7,"She could marry any god she liked. But she could only see their feet. 🦶❄️\n\nThis is Skadi and Njord, from the Norse myths.","#mythology #norsemythology #skadi"),
+'hist39':("The clowns who beat up the firemen",3.3,"The clowns won the fight. Then the firemen came back with axes. 🤡🚒\n\nThis is the Toronto circus riot, July 1855.","#history #strangehistory #toronto"),
+'myth40':("The man who said no to living forever",1.6,"All he had to do was take one bite. 🍞✨\n\nThis is Adapa, one of the oldest stories in the world, from Mesopotamia.","#mythology #mesopotamia #adapa"),
+'hist40':("The carrot lie your nan still believes",1.9,"Carrots won't give you night vision. Britain just had a very big secret. 🥕✈️\n\nThis is the Second World War carrot story.","#history #strangehistory #ww2"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
