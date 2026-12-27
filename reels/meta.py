@@ -85,7 +85,7 @@ M={
 'myth43':("The bear who became a woman by eating garlic",1.0,"A bear and a tiger were set a challenge. Garlic, herbs, and no sunlight. 🐻🧄\n\nThis is the story of Dangun, the old legend of how Korea began.","#mythology #koreanmythology #dangun"),
 'hist43':("The sea battle that hit the soup",28.75,"One shot was fired. The soup never stood a chance. 🍲💥\n\nThis is the Kettle War, 1784, between the Dutch and the Holy Roman Emperor.","#history #strangehistory #kettlewar"),
 'myth44':("The hero whose granny was a giant bird",18.4,"He was left on a mountain for having white hair. Then something with wings found him. 🪶🏔️\n\nThis is Zal and the Simurgh, from the Persian Book of Kings, the Shahnameh.","#mythology #persianmythology #simurgh"),
-'hist44':("When people rented pineapples",3.0,"Too dear to eat. Perfect to show off with. 🍍🧐\n\nThis is Britain in the 1700s, when one pineapple could cost as much as a new coach.","#history #strangehistory #pineapple"),
+'hist44':("When people rented pineapples",3.85,"Too dear to eat. Perfect to show off with. 🍍🧐\n\nThis is Britain in the 1700s, when one pineapple could cost as much as a new coach.","#history #strangehistory #pineapple"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
