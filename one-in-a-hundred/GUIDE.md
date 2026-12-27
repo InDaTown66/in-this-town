@@ -12,6 +12,15 @@ Story, characters and all 60 episode ideas: Claude Doc https://claude.ai/artifac
 Every episode: a hook in the first 3 seconds, one floor, one clear new enemy, at least two fights, running jokes, a cliffhanger line, then the end card (title, EPISODE N OF 60, "Floor N+1 is next").
 All characters, names, music and jokes must be original. No real brands, people, songs or known characters.
 
+## What the numbers say (27 December, from the daily check; first six episodes)
+Early signs, not proof. For NEW episodes only; do not remake finished ones.
+- The openings work: keep the same kind of first line (a strange problem, already happening). Do not give away how the episode ends in the first line, as Episode 6 did.
+- People stay past the start, then drift off in the middle. The episodes with the most silent gaps in the first 70 seconds held people least; Episode 1, the quickest talker, held them best.
+- So keep the first 70 seconds moving: no more than about 4 pauses over .8 seconds there, and save the long pauses for the big hit and the ending. Never cut words off or speed up the voice to do it: shorten the gap after a line, or add a joke or something happening on screen.
+- Give people a new reason to stay about every 15 to 20 seconds: a new danger, a surprise, a drop, or a question answered with a bigger one. First real fight or danger before about 40 seconds.
+- Length is not the problem so far (the longest episode held people best). Keep the length rule above.
+- Check before rendering: count the gaps between lines in lines.json (next line's `s` minus this line's `e`).
+
 ## Keeping it consistent (the user asked for this specially)
 `canon.json` is the rulebook: fixed voices, looks, loot rules, what every weapon and skill does, facts, and a log of power, kills and gear for every episode. Read ALL of it, and the last two episodes' script.json, before writing a word.
 - Use ONLY the voice in canon.json for each character, always eleven_v4. Never swap a voice. If one stops working, do not record: tell the user.
