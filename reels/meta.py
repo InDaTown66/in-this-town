@@ -82,6 +82,10 @@ M={
 'hist41':("The army that came home with an extra man",5.8,"Eighty men went to war. Eighty one came back. 🎖️🏔️\n\nThis is Liechtenstein's army, 1866. Nobody is quite sure who the extra man was.","#history #strangehistory #liechtenstein"),
 'myth42':("Something ate six of our moons",4,"There used to be seven moons. Keep a saucepan ready. 🌕🐉\n\nThis is Bakunawa, the moon eater, a story from the Visayas in the Philippines.","#mythology #philippinemythology #bakunawa"),
 'hist42':("They blew up a whale with dynamite",5.9,"The plan was half a ton of dynamite. The plan was bad. 🐋💥\n\nThis is the exploding whale of Florence, Oregon, November 1970.","#history #strangehistory #oregon"),
+'myth43':("The bear who became a woman by eating garlic",1.0,"A bear and a tiger were set a challenge. Garlic, herbs, and no sunlight. 🐻🧄\n\nThis is the story of Dangun, the old legend of how Korea began.","#mythology #koreanmythology #dangun"),
+'hist43':("The sea battle that hit the soup",28.75,"One shot was fired. The soup never stood a chance. 🍲💥\n\nThis is the Kettle War, 1784, between the Dutch and the Holy Roman Emperor.","#history #strangehistory #kettlewar"),
+'myth44':("The hero whose granny was a giant bird",18.4,"He was left on a mountain for having white hair. Then something with wings found him. 🪶🏔️\n\nThis is Zal and the Simurgh, from the Persian Book of Kings, the Shahnameh.","#mythology #persianmythology #simurgh"),
+'hist44':("When people rented pineapples",3.0,"Too dear to eat. Perfect to show off with. 🍍🧐\n\nThis is Britain in the 1700s, when one pineapple could cost as much as a new coach.","#history #strangehistory #pineapple"),
 }
 def rec(k):
     t,c,cap,tag=M[k];m=k[0]=='m'
