@@ -174,3 +174,8 @@ Levi slots are 14:00 and 20:00 UK, but only 20:00 on Wednesdays and Sundays (one
 - Episode 41 starts on the last line of 40: Nib, "Look at their hands." Thousands of people, all holding half of something (`half_(k)`, `camp40()`), and the boy with two swords has one.
 - kit/more.js now also has: hall39, inst (six instruments), notes_, condr and stick_, trian, tring (sound rings), bun, paper_ (Nib's notes), knck and lionk (the door of floor 40), snail, bus_, half_, camp40. kit/autosnd.py has new music `orch` (brass march) and sounds ting, trom, parp, stab.
 - Two episodes together: about 3,020 credits.
+
+## Run of 27 December, 04:48
+- The page storage was still full (1,069 of 1,074 MB), so nothing new was made. Episodes 39 and 40 were sent to the user in the chat of that run. He was asked whether the old big copies of posted videos may be removed: do nothing there until he says yes.
+- His yes for episodes 23 to 38 is recorded, with posting times up to 13 January 20:00.
+- After recording a yes, also set that video to "scheduled" in the live library.json, as was done for episodes 23 to 38.
