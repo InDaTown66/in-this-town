@@ -8,6 +8,15 @@ How to make one: check the facts in proper sources first (say "some reports say"
 
 Files to post are on the videos branch in reels/. status.json holds captions, times and what is posted.
 
+## What the numbers say (28 December, from the daily check; first six judged videos on each account)
+Early signs, not proof. For NEW videos only; do not remake finished ones. This is about the OPENING only.
+- On both accounts too many people leave in the first few seconds, and most of the rest go within about 15 seconds.
+- **Strange history:** put the whole surprise in the FIRST sentence. "A pig was put on trial for murder" held people best at the start. Openings that kept the surprise for sentence two (two cities went to war / it was about a bucket; soldiers fought some birds / the birds won) lost more.
+- **Mythology:** the two best starts gave people something they already know, then a part they do not ("Everyone knows Midas and the gold. Fewer people know he had the ears of a donkey"). The openings that only corrected something ("wasn't born a monster", "never had a box", "isn't in the story") lost more. Say the strange thing that IS true, not what is not.
+- Second sentence: make the strange thing bigger or stranger. Leave the name, the date, the country and the source ("this is a story from...") until after that, but still say them early, and still credit the people the story belongs to.
+- By about 10 seconds, give a second surprise or an open question, so there is a reason to stay past the set-up.
+- The opening must still be true and match the facts: say "some reports say" where it is disputed. Never oversell.
+
 ## Library and approval
 The user's Episode library page (artifact slug fedc2388-396d-43d5-bddf-60d61b0d5966) holds every video of every account. On 24 December he asked to approve videos there. His clicks are documents in its database, collection `reviews`, id = video id (ep08, myth01, hist01): `{status:"yes"|"changes", note, rev, at}`. Only he can write there from the page. Claude must NEVER write, change or delete anything in `reviews`. A yes counts only if its `rev` equals the video's `rev` in library.json. "changes" means do not post.
 To add a video: `bash reels/library_copy.sh in.mp4 out.mp4 <cover seconds> poster.jpg` (720p, about 10 MB). Upload the mp4 with upload_asset (it goes in the page's file storage, 1 GB in all; the page's own files are nearly full at 256 MB, so never add videos with publish_files). Publish p/<id>.jpg and the updated library.json with publish_files, mode patch, base_version from list_files. In library.json use the asset's url ("/_blob/...") as `video`. Fields: id, account (levi, myths, history), n, title, seconds, status (needs-yes, scheduled, posted), post_at (UK "YYYY-MM-DD HH:MM"), caption, video, poster, rev. After a post, set status to "posted" and post_at to the real time with edit_version on path library.json. If a video is remade, raise its `rev` by 1, so an old yes no longer counts. Always read the live library.json first with read_file. Never change index.html.
